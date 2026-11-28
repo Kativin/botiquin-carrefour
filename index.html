@@ -103,6 +103,17 @@ td.nou{color:#b45309;font-style:italic}
 tr.nf td{color:var(--mut);background:#fff7f7}
 .bimg{width:56px;height:56px;object-fit:contain;background:#fff;border-radius:6px}
 #printArea{display:none}
+.dtp{background:#fff;border:1px solid var(--bd);border-radius:12px;margin:0 auto 16px;max-width:1250px;overflow:hidden}
+.dth{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(90deg,#1e3a8a,#2563eb);color:#fff;padding:10px 14px}.dth b{font-size:15px}.dth span{font-size:12px;opacity:.85}
+.dtt{width:100%;border-collapse:collapse;font-size:13px}.dtt th{background:#f1f5fb;position:static;font-size:12px}.dtt td{border-bottom:1px solid #e6eaf2;padding:5px 8px;vertical-align:middle;white-space:normal}
+.dtt tbody tr:nth-child(even) td{background:#f9fbfe}
+.dfo img{width:48px;height:48px;object-fit:contain;display:block}.dmo{font:700 13px Consolas,monospace}
+.dbt{width:200px}.dbt .bc{width:190px;height:44px;display:block}.dbt .bc rect{fill:#000}.dbt .bcn{font:700 10px Consolas,monospace;letter-spacing:2px;text-align:center}
+.dde{font-weight:600;min-width:180px}.dof{color:#dc2626;font-weight:700}
+.dsk span{display:inline-block;min-width:34px;text-align:center;font-weight:800;color:#fff;border-radius:10px;padding:2px 8px;-webkit-print-color-adjust:exact;print-color-adjust:exact}.dsk .nd{display:block;color:#dc2626;font-weight:700}
+.dub{font:600 11px Consolas,monospace;color:#334155}.dub i{color:#b45309;font-family:inherit}
+#printArea .dtp{break-inside:auto;border-radius:0;max-width:none;margin:0 0 6mm}#printArea .dtp+.dtp{break-before:page}#printArea .dtt tr{break-inside:avoid}#printArea .dtt td{border:1px solid #d7deea}
+#printArea .dth{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .dpg{position:relative;margin:0 auto 16px;max-width:1200px;box-shadow:0 2px 10px rgba(0,0,0,.12);background:#fff}.dpg img{display:block;width:100%}
 .dbc{position:absolute;background:#fff;padding:1px 1px 0;box-sizing:border-box;display:flex;flex-direction:column;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .dbc .bc{flex:1;width:100%;height:auto;min-height:0}.dbc .bc rect{fill:#000}.dbc .bcn{font:700 6.5px/1.1 Consolas,monospace;text-align:center;letter-spacing:.5px}
@@ -285,7 +296,7 @@ tr.nf td{color:var(--mut);background:#fff7f7}
   <div class="tile" data-go="out"><span class="ver">v2.5<span class="pop"><b>Novedades v2.5</b><i>Balizas: añadir secciones extra de cualquier sector</i><i>Balizas con diseño nuevo y «Palet 1 de N»</i><i>Botón Balizas Palets: etiquetas de palet en PDF, una hoja por palet</i><i>Desplegable para elegir un surtido guardado en ⚙; fotos en Botiquín/Foto</i><i>Si un artículo no está en el surtido, el stock sale de UNIDADES_STOCK del listado</i><i>1ª página con 14 tarjetas: la cabecera ocupa el hueco de una fila</i><i>Carga sola el surtido guardado en la carpeta de fotos, con fecha y secciones</i><i>Se puede analizar solo con el listado (stock de UNIDADES_STOCK)</i><i>16 tarjetas por página desde la 2ª página</i><i>1ª página con 12 tarjetas y cabecera de preparación</i><i>Casillas Nº preparación / Nº pedido y Nº palets total</i><i>Carpeta de fotos configurable (⚙ en el inicio)</i><i>ID y sector/sección en dos líneas</i><i>Casillas Preparado y Controlado</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><b>Listado Outlet</b><small>Artículos outlet por centro con stock y ubicación</small></div>
   <div class="tile" data-go="map"><span class="ver">v2.9<span class="pop"><b>Novedades v2.9</b><i>Avisa si el script de Google no está actualizado para borrar</i><i>Reportes online configurados de serie en todos los dispositivos</i><i>Eliminar reportes del historial (también online)</i><i>Segundo método de conexión para ordenadores con cuenta de Google de empresa</i><i>Conexión con Google más compatible con iPhone (requiere actualizar el script)</i><i>Acepta direcciones de cuentas de empresa y explica el error</i><i>Si no hay conexión, el reporte se guarda y se sube después</i><i>Botón «Probar conexión» en ⚙</i><i>En el móvil la pantalla ya no se amplía al escribir</i><i>Pantalla más limpia para el móvil: todo en un paso</i><i>Generar reporte abajo; al pulsarlo se limpian los campos</i><i>Quitada la ubicación y la lectura del texto</i><i>Generar reporte vacía la lista y lo guarda (online si está configurado)</i><i>Reportes en el ordenador: marcar Hecho e imprimir</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 17h3v4h-3"/></svg></div><b>Reporte Mapeo</b><small>Captura QR de ubicaciones y reporte para chequear</small></div>
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i><i>Compara dos surtidos (.xls o .xlsx)</i><i>Filtros múltiples por sección y familia</i><i>Reportes con imágenes y códigos de barras de lo que tiene una tienda y no la otra</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
-  <div class="tile" data-go="dos"><span class="ver">v1.1<span class="pop"><b>Novedades v1.1</b><i>Códigos de barras justo sobre el EAN y stock en una columna alineada</i><i>Lee los EAN de un PDF (también dentro de imágenes)</i><i>Pone el código de barras y el stock sobre el propio PDF</i><i>Imprimir el PDF con códigos y stock</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 12v6M11 12v6M12.5 12v6M14.5 12v6M16 12v6"/></svg></div><b>Dossier con Stock</b><small>Códigos de barras y stock sobre un PDF</small></div>
+  <div class="tile" data-go="dos"><span class="ver">v2.0<span class="pop"><b>Novedades v2.0</b><i>Tablas rehechas: foto, código de barras grande, artículo, precios, stock y ubicación</i><i>Opción de ver el PDF original con los códigos</i><i>Códigos de barras justo sobre el EAN y stock en una columna alineada</i><i>Lee los EAN de un PDF (también dentro de imágenes)</i><i>Pone el código de barras y el stock sobre el propio PDF</i><i>Imprimir el PDF con códigos y stock</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 12v6M11 12v6M12.5 12v6M14.5 12v6M16 12v6"/></svg></div><b>Dossier con Stock</b><small>Códigos de barras y stock sobre un PDF</small></div>
  </div>
 </section>
 <main id="app-dif" style="display:none">
@@ -457,7 +468,7 @@ tr.nf td{color:var(--mut);background:#fff7f7}
   <div class="bar" style="flex-direction:column;align-items:center;gap:6px"><button class="btn" id="dgo" disabled>Analizar PDF</button><small style="color:var(--mut)" id="dmsg">Se leen los EAN (y los códigos SMS) del PDF, también los que están dentro de imágenes</small></div>
  </section>
  <section id="dres" class="hidden">
-  <div class="filters"><button class="btn sec" id="dback">📂 Cargar otros archivos</button><span class="msg" id="dcnt"></span><button class="btn" id="dprint">🖨 Imprimir</button></div>
+  <div class="filters"><button class="btn sec" id="dback">📂 Cargar otros archivos</button><div class="seg" id="dview"><button data-v="tabla" class="on">📋 Tablas nuevas</button><button data-v="pdf">📄 PDF original</button></div><span class="msg" id="dcnt"></span><button class="btn" id="dprint">🖨 Imprimir</button></div>
   <div id="dpages"></div>
  </section>
 </main>
@@ -1687,28 +1698,48 @@ $('dgo').onclick=async()=>{const btn=$('dgo');btn.disabled=true;RES=[];const N=P
    const words=[];
    // 1) texto real del PDF
    const tc=await page.getTextContent();
+   const tit=[],all=[];for(const it of tc.items){const m=pdfjsLib.Util.transform(vp.transform,it.transform);all.push({s:it.str,x:m[4],y:m[5]});if(m[5]<vp.height*.2&&it.str.trim())tit.push(it.str.trim())}
+   const lineOf=y=>all.filter(a=>Math.abs(a.y-y)<SC*6).sort((a,b)=>a.x-b.x).map(a=>a.s).join(' ');
    for(const it of tc.items){const t=it.str.replace(/\s/g,'');if(!/\d{6,}/.test(t))continue;
     const m=pdfjsLib.Util.transform(vp.transform,it.transform),h=Math.hypot(m[2],m[3]),w=it.width*SC;
-    words.push({t,x0:m[4],y0:m[5]-h,x1:m[4]+w,y1:m[5],line:null})}
+    words.push({t,x0:m[4],y0:m[5]-h,x1:m[4]+w,y1:m[5],line:null,ltxt:lineOf(m[5])})}
    // 2) si no hay códigos como texto, OCR de la página (tablas pegadas como imagen)
    if(!words.some(w=>eanOK(w.t.replace(/\D/g,''))||/^\d{6}$/.test(w.t))){ocrUsed=true;
     const W=await getOCR();const r=await W.recognize(cv,{},{blocks:true});
     const lines=[];(r.data.blocks||[]).forEach(b=>(b.paragraphs||[]).forEach(pa=>(pa.lines||[]).forEach(l=>lines.push(l))));
-    for(const l of lines)for(const w of (l.words||[])){const t=w.text.replace(/[^\d]/g,'');if(t.length>=6)words.push({t,x0:w.bbox.x0,y0:w.bbox.y0,x1:w.bbox.x1,y1:w.bbox.y1,line:l.bbox})}}
+    for(const l of lines)for(const w of (l.words||[])){const t=w.text.replace(/[^\d]/g,'');if(t.length>=6)words.push({t,x0:w.bbox.x0,y0:w.bbox.y0,x1:w.bbox.x1,y1:w.bbox.y1,line:l.bbox,ltxt:l.text})}}
    const marks=[];
    for(const w of words){const d=w.t.replace(/\D/g,'');let o=null,kind='';
     if(eanOK(d)){o=SUR.get(ek(d))||{ean:d,miss:true};kind='ean'}
     else if(/^\d{6}$/.test(d)&&SMS.has(d)){o=SMS.get(d);kind='sms'}
     if(!o)continue;if(kind==='sms'&&words.some(v=>v!==w&&Math.abs((v.y0+v.y1)/2-(w.y0+w.y1)/2)<(w.y1-w.y0)*.6&&eanOK(v.t.replace(/\D/g,''))))continue; // la fila ya tiene EAN
     marks.push({...w,o,kind});found++}
-   RES.push({img:cv.toDataURL('image/jpeg',.82),W:cv.width,H:cv.height,marks});
+   RES.push({img:cv.toDataURL('image/jpeg',.82),W:cv.width,H:cv.height,marks,title:[...new Set(tit)].join(' · ').replace(/\s+/g,' ').trim()});
   }
   render();$('dload').classList.add('hidden');$('dres').classList.remove('hidden');
   $('dcnt').textContent=found+' códigos encontrados en '+N+' páginas · '+RES.reduce((a,p)=>a+p.marks.filter(m=>m.o.miss).length,0)+' no están en el surtido';
  }catch(x){$('dmsg').textContent='⚠ '+x.message}
  btn.disabled=false;$('dmsg').textContent='Se leen los EAN (y los códigos SMS) del PDF, también los que están dentro de imágenes'};
 const pc=(v,T)=>(v/T*100).toFixed(3)+'%';
-function render(){
+let VIEW='tabla';
+const prices=t=>{const tk=String(t||'').replace(/[|_]/g,' ').replace(/\s+€/g,'€').split(/\s+/),out=[];
+ for(const x of tk){let m=x.match(/^(\d{1,3})[.,](\d{1,2})€?$/);if(m){out.push(m[1]+','+m[2].padEnd(2,'0'));continue}
+  m=x.match(/^(\d{1,2})(\d{2})€$/);if(m)out.push(m[1]+','+m[2])}
+ return out.slice(-2)};
+function renderTab(){
+ $('dpages').innerHTML=RES.map((pg,i)=>{if(!pg.marks.length)return '';
+  const rows=[...pg.marks].sort((a,b)=>a.y0-b.y0);
+  return `<div class="dtp"><div class="dth"><b>${esc(pg.title||'Página '+(i+1))}</b><span>Pág. ${i+1} · ${rows.length} artículos</span></div>
+   <table class="dtt"><thead><tr><th>Foto</th><th>SMS / ID</th><th>Código de barras</th><th>Artículo</th><th>PVP</th><th>PVP oferta</th><th>Stock</th><th>Ubicación</th></tr></thead><tbody>
+   ${rows.map(m=>{const o=m.o,pr=prices(m.ltxt),id=o.id||'',sms=/1000$/.test(id)?id.slice(0,-4):(m.kind==='sms'?m.t:'');
+    const des=o.des||String(m.ltxt||'').replace(/\b\d{6,}\b/g,'').replace(/\d{1,4}[.,]\d{1,2}\s*€?/g,'').replace(/[|_]/g,' ').replace(/\s+/g,' ').trim();
+    const st=o.miss?'<span class="dno">No en surtido</span>':`<span class="${o.stk>0?'dok':'d0'}">${o.stk}</span>${o.nd?`<small class="nd">ND ${o.nd}</small>`:''}`;
+    return `<tr><td class="dfo">${sms?`<img src="${window.BOT.photoURL(sms)}" onerror="this.style.visibility='hidden'">`:''}</td><td class="dmo">${esc(sms||'—')}</td>
+     <td class="dbt">${window.BOT.ean13svg(o.ean)}</td><td class="dde">${esc(des)}</td><td class="num">${pr[0]?pr[0]+' €':''}</td><td class="num dof">${pr[1]?pr[1]+' €':''}</td><td class="dsk">${st}</td>
+     <td class="dub">${o.ubis&&o.ubis.length?o.ubis.slice(0,3).map(esc).join('<br>'):(o.miss?'':'<i>Art. no ubicado</i>')}</td></tr>`}).join('')}
+   </tbody></table></div>`}).join('')||'<div class="info" style="text-align:center;padding:30px">No se ha encontrado ningún EAN en el PDF</div>';
+}
+function render(){if(VIEW==='tabla')return renderTab();
  $('dpages').innerHTML=RES.map((pg,i)=>{if(!pg.marks.length)return '';
   // alto de fila: separación típica entre códigos consecutivos de la página
   const cys=pg.marks.map(m=>(m.y0+m.y1)/2).sort((a,b)=>a-b),gaps=[];for(let k=1;k<cys.length;k++){const g=cys[k]-cys[k-1];if(g>(pg.marks[0].y1-pg.marks[0].y0))gaps.push(g)}
@@ -1721,6 +1752,7 @@ function render(){
    return `<div class="dbc" style="left:${pc(cx-bw/2,pg.W)};top:${pc(cy-bh/2,pg.H)};width:${pc(bw,pg.W)};height:${pc(bh,pg.H)}">${window.BOT.ean13svg(m.o.ean).replace('class="bc"','class="bc" preserveAspectRatio="none"')}</div>
     <div class="dst" style="left:${pc(sx,pg.W)};top:${pc(cy,pg.H)}">${st}</div>`}).join('')}<span class="dpn">Pág. ${i+1}</span></div>`}).join('')||'<div class="info" style="text-align:center;padding:30px">No se ha encontrado ningún EAN en el PDF</div>';
 }
+document.querySelectorAll('#dview button').forEach(b=>b.onclick=()=>{VIEW=b.dataset.v;document.querySelectorAll('#dview button').forEach(x=>x.classList.toggle('on',x===b));render()});
 $('dback').onclick=()=>{$('dres').classList.add('hidden');$('dload').classList.remove('hidden')};
 $('dprint').onclick=()=>{$('pgsz').textContent='@media print{@page{size:A4 landscape;margin:5mm}}';
  $('printArea').innerHTML=$('dpages').innerHTML;window.print()};
