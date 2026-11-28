@@ -103,6 +103,18 @@ td.nou{color:#b45309;font-style:italic}
 tr.nf td{color:var(--mut);background:#fff7f7}
 .bimg{width:56px;height:56px;object-fit:contain;background:#fff;border-radius:6px}
 #printArea{display:none}
+.fov{position:absolute;overflow:visible}
+.ftab{background:#fff;box-sizing:border-box;font-family:"Segoe UI",Arial,sans-serif;color:#0f172a}
+.ftab table{width:100%;height:100%;border-collapse:collapse;table-layout:fixed;font-size:inherit}.ftab td{font-size:inherit}
+.ftab th{background:#1e3a8a;color:#fff;font-size:.8em;font-weight:800;letter-spacing:.03em;padding:0 .4em;position:static;border:1px solid #1e3a8a;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.ftab td{border:1px solid #cbd5e1;padding:.15em .4em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;vertical-align:middle}
+.ftab tbody tr:nth-child(even) td{background:#f1f5fb;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.ffo img{height:calc(var(--rh) - .4em);width:100%;object-fit:contain;display:block}
+.fmo{font-family:Consolas,monospace;font-weight:700;text-align:center}
+.fbt{padding:.15em .6em!important}.fbt .bc{display:block;width:100%;height:calc(var(--rh)*.62)}.fbt .bc rect{fill:#000}.fbt .bcn{font:700 .62em/1 Consolas,monospace;letter-spacing:.15em;text-align:center}
+.fde{font-weight:700}.fnu{text-align:right;font-weight:600}.fof{color:#dc2626;font-weight:800}
+.fsk{text-align:center}.fsk span{display:inline-block;min-width:2em;border-radius:1em;color:#fff;font-weight:900;padding:.05em .4em;-webkit-print-color-adjust:exact;print-color-adjust:exact}.fsk small{display:block;color:#dc2626;font-weight:800;font-size:.7em}
+.fub{font:700 .68em Consolas,monospace;color:#334155}
 .dtp{background:#fff;border:1px solid var(--bd);border-radius:12px;margin:0 auto 16px;max-width:1250px;overflow:hidden}
 .dth{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(90deg,#1e3a8a,#2563eb);color:#fff;padding:10px 14px}.dth b{font-size:15px}.dth span{font-size:12px;opacity:.85}
 .dtt{width:100%;border-collapse:collapse;font-size:13px}.dtt th{background:#f1f5fb;position:static;font-size:12px}.dtt td{border-bottom:1px solid #e6eaf2;padding:5px 8px;vertical-align:middle;white-space:normal}
@@ -296,7 +308,7 @@ tr.nf td{color:var(--mut);background:#fff7f7}
   <div class="tile" data-go="out"><span class="ver">v2.5<span class="pop"><b>Novedades v2.5</b><i>Balizas: añadir secciones extra de cualquier sector</i><i>Balizas con diseño nuevo y «Palet 1 de N»</i><i>Botón Balizas Palets: etiquetas de palet en PDF, una hoja por palet</i><i>Desplegable para elegir un surtido guardado en ⚙; fotos en Botiquín/Foto</i><i>Si un artículo no está en el surtido, el stock sale de UNIDADES_STOCK del listado</i><i>1ª página con 14 tarjetas: la cabecera ocupa el hueco de una fila</i><i>Carga sola el surtido guardado en la carpeta de fotos, con fecha y secciones</i><i>Se puede analizar solo con el listado (stock de UNIDADES_STOCK)</i><i>16 tarjetas por página desde la 2ª página</i><i>1ª página con 12 tarjetas y cabecera de preparación</i><i>Casillas Nº preparación / Nº pedido y Nº palets total</i><i>Carpeta de fotos configurable (⚙ en el inicio)</i><i>ID y sector/sección en dos líneas</i><i>Casillas Preparado y Controlado</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><b>Listado Outlet</b><small>Artículos outlet por centro con stock y ubicación</small></div>
   <div class="tile" data-go="map"><span class="ver">v2.9<span class="pop"><b>Novedades v2.9</b><i>Avisa si el script de Google no está actualizado para borrar</i><i>Reportes online configurados de serie en todos los dispositivos</i><i>Eliminar reportes del historial (también online)</i><i>Segundo método de conexión para ordenadores con cuenta de Google de empresa</i><i>Conexión con Google más compatible con iPhone (requiere actualizar el script)</i><i>Acepta direcciones de cuentas de empresa y explica el error</i><i>Si no hay conexión, el reporte se guarda y se sube después</i><i>Botón «Probar conexión» en ⚙</i><i>En el móvil la pantalla ya no se amplía al escribir</i><i>Pantalla más limpia para el móvil: todo en un paso</i><i>Generar reporte abajo; al pulsarlo se limpian los campos</i><i>Quitada la ubicación y la lectura del texto</i><i>Generar reporte vacía la lista y lo guarda (online si está configurado)</i><i>Reportes en el ordenador: marcar Hecho e imprimir</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 17h3v4h-3"/></svg></div><b>Reporte Mapeo</b><small>Captura QR de ubicaciones y reporte para chequear</small></div>
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i><i>Compara dos surtidos (.xls o .xlsx)</i><i>Filtros múltiples por sección y familia</i><i>Reportes con imágenes y códigos de barras de lo que tiene una tienda y no la otra</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
-  <div class="tile" data-go="dos"><span class="ver">v2.0<span class="pop"><b>Novedades v2.0</b><i>Tablas rehechas: foto, código de barras grande, artículo, precios, stock y ubicación</i><i>Opción de ver el PDF original con los códigos</i><i>Códigos de barras justo sobre el EAN y stock en una columna alineada</i><i>Lee los EAN de un PDF (también dentro de imágenes)</i><i>Pone el código de barras y el stock sobre el propio PDF</i><i>Imprimir el PDF con códigos y stock</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 12v6M11 12v6M12.5 12v6M14.5 12v6M16 12v6"/></svg></div><b>Dossier con Stock</b><small>Códigos de barras y stock sobre un PDF</small></div>
+  <div class="tile" data-go="dos"><span class="ver">v2.1<span class="pop"><b>Novedades v2.1</b><i>Dossier completo: todas las páginas, con las tablas sustituidas por las rehechas</i><i>Tablas rehechas: foto, código de barras grande, artículo, precios, stock y ubicación</i><i>Opción de ver el PDF original con los códigos</i><i>Códigos de barras justo sobre el EAN y stock en una columna alineada</i><i>Lee los EAN de un PDF (también dentro de imágenes)</i><i>Pone el código de barras y el stock sobre el propio PDF</i><i>Imprimir el PDF con códigos y stock</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 12v6M11 12v6M12.5 12v6M14.5 12v6M16 12v6"/></svg></div><b>Dossier con Stock</b><small>Códigos de barras y stock sobre un PDF</small></div>
  </div>
 </section>
 <main id="app-dif" style="display:none">
@@ -468,7 +480,7 @@ tr.nf td{color:var(--mut);background:#fff7f7}
   <div class="bar" style="flex-direction:column;align-items:center;gap:6px"><button class="btn" id="dgo" disabled>Analizar PDF</button><small style="color:var(--mut)" id="dmsg">Se leen los EAN (y los códigos SMS) del PDF, también los que están dentro de imágenes</small></div>
  </section>
  <section id="dres" class="hidden">
-  <div class="filters"><button class="btn sec" id="dback">📂 Cargar otros archivos</button><div class="seg" id="dview"><button data-v="tabla" class="on">📋 Tablas nuevas</button><button data-v="pdf">📄 PDF original</button></div><span class="msg" id="dcnt"></span><button class="btn" id="dprint">🖨 Imprimir</button></div>
+  <div class="filters"><button class="btn sec" id="dback">📂 Cargar otros archivos</button><div class="seg" id="dview"><button data-v="completo" class="on">📘 Dossier completo</button><button data-v="tabla">📋 Solo tablas</button><button data-v="pdf">📄 PDF con códigos</button></div><span class="msg" id="dcnt"></span><button class="btn" id="dprint">🖨 Imprimir</button></div>
   <div id="dpages"></div>
  </section>
 </main>
@@ -1721,7 +1733,7 @@ $('dgo').onclick=async()=>{const btn=$('dgo');btn.disabled=true;RES=[];const N=P
  }catch(x){$('dmsg').textContent='⚠ '+x.message}
  btn.disabled=false;$('dmsg').textContent='Se leen los EAN (y los códigos SMS) del PDF, también los que están dentro de imágenes'};
 const pc=(v,T)=>(v/T*100).toFixed(3)+'%';
-let VIEW='tabla';
+let VIEW='completo';
 const prices=t=>{const tk=String(t||'').replace(/[|_]/g,' ').replace(/\s+€/g,'€').split(/\s+/),out=[];
  for(const x of tk){let m=x.match(/^(\d{1,3})[.,](\d{1,2})€?$/);if(m){out.push(m[1]+','+m[2].padEnd(2,'0'));continue}
   m=x.match(/^(\d{1,2})(\d{2})€$/);if(m)out.push(m[1]+','+m[2])}
@@ -1739,7 +1751,25 @@ function renderTab(){
      <td class="dub">${o.ubis&&o.ubis.length?o.ubis.slice(0,3).map(esc).join('<br>'):(o.miss?'':'<i>Art. no ubicado</i>')}</td></tr>`}).join('')}
    </tbody></table></div>`}).join('')||'<div class="info" style="text-align:center;padding:30px">No se ha encontrado ningún EAN en el PDF</div>';
 }
-function render(){if(VIEW==='tabla')return renderTab();
+/* dossier completo: todas las páginas; donde hay tabla se sustituye por la rehecha */
+function renderFull(){
+ $('dpages').innerHTML=RES.map((pg,i)=>{let ov='';
+  if(pg.marks.length){const rows=[...pg.marks].sort((a,b)=>a.y0-b.y0);
+   const cys=rows.map(m=>(m.y0+m.y1)/2),gaps=[];for(let k=1;k<cys.length;k++){const g=cys[k]-cys[k-1];if(g>(rows[0].y1-rows[0].y0))gaps.push(g)}
+   gaps.sort((a,b)=>a-b);const rowH=gaps.length?gaps[Math.floor(gaps.length/2)]:pg.H*.05;
+   const ew=rows.reduce((a,m)=>a+(m.x1-m.x0),0)/rows.length,x0=Math.max(0,Math.min(...rows.map(m=>m.x0))-ew*2.25),x1=Math.min(pg.W,Math.max(...rows.map(m=>m.line?m.line.x1:m.x1+pg.W*.3))+pg.W*.06);
+   const y0=Math.max(0,Math.min(...rows.map(m=>m.y0))-rowH*1.45),y1=Math.min(pg.H*.94,Math.max(...rows.map(m=>m.y1))+rowH*.45);
+   const RW=x1-x0,RH=y1-y0,rh=RH/(rows.length+1),fs=Math.max(10,Math.min(rh*.3,RW/60));
+   const tr=rows.map(m=>{const o=m.o,pr=prices(m.ltxt),id=o.id||'',sms=/1000$/.test(id)?id.slice(0,-4):(m.kind==='sms'?m.t:'');
+    const des=o.des||String(m.ltxt||'').replace(/\b\d{6,}\b/g,'').replace(/\d{1,4}[.,]\d{1,2}\s*€?/g,'').replace(/[|_]/g,' ').replace(/\s+/g,' ').trim();
+    const st=o.miss?'<span class="dno">—</span>':`<span class="${o.stk>0?'dok':'d0'}">${o.stk}</span>`;
+    return `<tr style="height:${rh}px"><td class="ffo">${sms?`<img src="${window.BOT.photoURL(sms)}" onerror="this.style.visibility='hidden'">`:''}</td><td class="fmo">${esc(sms)}</td><td class="fbt">${window.BOT.ean13svg(o.ean).replace('class="bc"','class="bc" preserveAspectRatio="none"')}</td>
+     <td class="fde">${esc(des)}</td><td class="fnu">${pr[0]?pr[0]+'€':''}</td><td class="fnu fof">${pr[1]?pr[1]+'€':''}</td><td class="fsk">${st}${o.nd?`<small>ND ${o.nd}</small>`:''}</td><td class="fub">${o.ubis&&o.ubis.length?esc(o.ubis[0])+(o.ubis.length>1?' +'+(o.ubis.length-1):''):''}</td></tr>`}).join('');
+   ov=`<svg class="fov" viewBox="0 0 ${RW} ${RH}" preserveAspectRatio="none" style="left:${pc(x0,pg.W)};top:${pc(y0,pg.H)};width:${pc(RW,pg.W)};height:${pc(RH,pg.H)}"><foreignObject x="0" y="0" width="${RW}" height="${RH}">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="ftab" style="width:${RW}px;height:${RH}px;font-size:${fs}px;--rh:${rh}px"><table><thead><tr style="height:${rh}px"><th style="width:7%">FOTO</th><th style="width:9%">SMS</th><th style="width:20%">CÓDIGO DE BARRAS</th><th>ARTÍCULO</th><th style="width:8%">PVP</th><th style="width:8%">OFERTA</th><th style="width:7%">STOCK</th><th style="width:13%">UBICACIÓN</th></tr></thead><tbody>${tr}</tbody></table></div></foreignObject></svg>`}
+  return `<div class="dpg"><img src="${pg.img}">${ov}<span class="dpn">Pág. ${i+1}</span></div>`}).join('');
+}
+function render(){if(VIEW==='tabla')return renderTab();if(VIEW==='completo')return renderFull();
  $('dpages').innerHTML=RES.map((pg,i)=>{if(!pg.marks.length)return '';
   // alto de fila: separación típica entre códigos consecutivos de la página
   const cys=pg.marks.map(m=>(m.y0+m.y1)/2).sort((a,b)=>a-b),gaps=[];for(let k=1;k<cys.length;k++){const g=cys[k]-cys[k-1];if(g>(pg.marks[0].y1-pg.marks[0].y0))gaps.push(g)}
