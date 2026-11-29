@@ -29,6 +29,7 @@ body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;background:var(--bg);c
 .sz{border:1.5px dashed #c5cde0;border-radius:10px;padding:8px 10px;cursor:pointer;font-size:12px;background:#fff;transition:.15s;position:relative}
 .sz:hover,.sz.over{border-color:var(--pri);background:#eef3ff}.sz.ok{border-style:solid;border-color:var(--grn);background:#f0fdf4}.sz.err{border-color:var(--red);background:#fef2f2}
 .szw{grid-column:1/-1}
+.sz.ok.aged{border-style:solid;border-color:hsl(var(--h),65%,45%);background:hsl(var(--h),75%,95%)}.sz.ok.aged .st{color:hsl(var(--h),70%,28%)}.sz .age{font-weight:700}
 .sz b{display:block;font-size:12.5px;color:var(--ink)}.sz .st{color:var(--mut);font-size:11px;margin-top:2px;min-height:14px}.sz.ok .st{color:#15803d}
 .sz .bar2{height:4px;background:#e3e8f3;border-radius:3px;overflow:hidden;margin-top:4px;display:none}.sz .bar2 i{display:block;height:100%;width:0;background:var(--pri)}
 .spick{display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:10px}.spick select{max-width:100%;padding:7px 10px;border:1px solid var(--bd);border-radius:8px;font-size:13px;background:#fff;cursor:pointer}
@@ -1163,9 +1164,16 @@ const savedSurt=async ask=>{if(!fsOK)return null;const b=await baseDir(false);
 const SURT=[{"k": "pgc", "n": "PGC", "s": [["10", "Líquidos"], ["11", "DPH"], ["13", "Parafarmacia"], ["14", "Alimentación Seca"], ["15", "PLS"]]}, {"k": "fre", "n": "Frescos", "s": [["20", "Charcutería"], ["21", "Pescadería"], ["22", "Frutería"], ["23", "Panadería"], ["24", "Carnicería"], ["26", "Platos Preparados"]]}, {"k": "baz", "n": "Bazar", "s": [["*", "Sector completo"], ["30", "Bricolaje"], ["31", "Casa Hogar"], ["32", "Cultura"], ["33", "Deportes Juguetes"], ["34", "Jardín"], ["35", "Automóvil"]]}, {"k": "ele", "n": "Electrofoto", "s": [["*", "Sector completo"], ["40", "Gran Aparato"], ["41", "PAE"], ["42", "Fotografía"], ["43", "Sonido"], ["44", "Imagen"], ["45", "Ofimática"]]}, {"k": "tex", "n": "Textil", "s": [["60", "Zapatos"], ["61", "Bebé Puericultura"], ["62", "Niño"], ["63", "Mujer"], ["64", "Hombre"], ["65", "Hogar"], ["67", "Permanente"]]}];
 const fileFor=(g,c,n)=>c==='*'?'Surtido_'+g.n+'_completo.xlsx':'Surtido_'+c+'_'+n.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^A-Za-z0-9]+/g,'_')+'.xlsx';
 const zid=(g,c)=>g.k+'_'+(c==='*'?'all':c);
+/* antigüedad del surtido: verde (recién cargado) → rojo (30 días o más) */
+function ageInfo(z){let d=null;const m=String(z.date||'').match(/(\d{1,2})\/(\d{1,2})\/(\d{4})/);
+ if(m)d=new Date(+m[3],+m[2]-1,+m[1]);else if(z.t)d=new Date(z.t);
+ if(!d||isNaN(d))return {h:120,txt:''};
+ const days=Math.max(0,Math.floor((Date.now()-d.getTime())/864e5)),f=Math.min(days,30)/30;
+ return {h:Math.round(120*(1-f)),txt:days===0?'De hoy':days===1?'Hace 1 día':'Hace '+days+' días'+(days>=30?' · actualízalo':'')}}
 function renderSurt(){kv('surts').catch(()=>null).then(m=>{m=m||{};
  $('sgrid').innerHTML=SURT.map(g=>`<div class="sgrp"><h4>${g.n}</h4><div class="sgr">${g.s.map(([c,n])=>{const z=m[zid(g,c)];
-  return `<div class="sz${z?' ok':''}" data-z="${zid(g,c)}"><b>${c==='*'?'':c+' · '}${n}</b><div class="st">${z?'✔ '+(z.date||'')+' · '+z.n+' art.':'Pulsa o arrastra'}</div><div class="bar2"><i></i></div><input type="file" accept=".xlsx,.xls" style="display:none"></div>`}).join('')}</div></div>`).join('');
+  const ag=z?ageInfo(z):null;
+  return `<div class="sz${z?' ok aged':''}" data-z="${zid(g,c)}"${ag?` style="--h:${ag.h}"`:''}><b>${c==='*'?'':c+' · '}${n}</b><div class="st">${z?'✔ '+(z.date||'')+' · '+z.n+' art.<br><span class="age">'+ag.txt+'</span>':'Pulsa o arrastra'}</div><div class="bar2"><i></i></div><input type="file" accept=".xlsx,.xls" style="display:none"></div>`}).join('')}</div></div>`).join('');
  $('sgrid').querySelectorAll('.sz').forEach(el=>{const inp=el.querySelector('input');
   el.onclick=()=>inp.click();inp.onclick=e=>e.stopPropagation();inp.onchange=()=>{inp.files[0]&&loadSurt(inp.files[0],el.dataset.z);inp.value=''};
   el.ondragover=e=>{e.preventDefault();el.classList.add('over')};el.ondragleave=()=>el.classList.remove('over');
