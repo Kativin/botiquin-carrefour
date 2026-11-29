@@ -310,7 +310,7 @@ tr.nf td{color:var(--mut);background:#fff7f7}
  <div style="text-align:right;margin-top:14px"><button class="btn sec" data-close="surm">Cerrar</button></div>
 </div></div>
 <div id="capm" class="modal hidden"><div class="mbox mwide">
- <h3>📋 Cargar Capturas Inventarios</h3><p class="info">Se guarda una copia optimizada en la carpeta <b>Surtidos</b>. Un reporte con varias secciones va a <b>Inventario General</b>.</p>
+ <h3>📋 Cargar Capturas Inventarios</h3><p class="info">Se guarda una copia optimizada en la carpeta <b>Surtidos</b>. Los inventarios generales van a <b>Alimentación</b> (10, 11, 13, 14, 15) o <b>NoAli</b> (30, 31, 35, 60-65, 67) según sus secciones.</p>
  <div class="zone sall" id="call"><b>⬇ Arrastra aquí uno o varios reportes de capturas</b><div class="fn">Se colocan solos según su «Sección Comercial». También puedes pulsar en cada casilla.</div><input type="file" accept=".xlsx,.xls" multiple></div>
  <div id="cgrid"></div>
  <div style="text-align:right;margin-top:14px"><button class="btn sec" data-close="capm">Cerrar</button></div>
@@ -1254,12 +1254,13 @@ function runGen(buf,opts,mk,prog){return new Promise((res,rej)=>{const w=new Wor
  w.onmessage=m=>{const d=m.data;if(d.t){prog&&prog(d.p,d.t+' '+d.p+'%');return}w.terminate();d.err?rej(new Error(d.err)):res(d)};
  w.onerror=e=>{e.preventDefault&&e.preventDefault();w.terminate();rej(new Error('No se pudo leer el Excel'))};w.postMessage({buf,opts,mk})})}
 /* ---- capturas de inventario por sección ---- */
-const CAPZ=[{"k": "gen", "n": "Inventario General", "s": [["*", "Inventario General (varias secciones)"]]}, {"k": "fre", "n": "Frescos", "s": [["F", "Frescos (varias secciones)"]]}, {"k": "cbaz", "n": "Bazar", "s": [["32", "Cultura"], ["33", "Deportes Juguetes"], ["34", "Jardín"]]}, {"k": "cele", "n": "Electro", "s": [["41,42", "PAE y Fotografía"], ["40,45", "Gran Aparato y Ofimática"], ["43,44", "Sonido e Imagen"]]}];
+const CAPZ=[{"k": "gen", "n": "Inventario General", "s": [["GA", "Inventario General Alimentación (10, 11, 13, 14, 15)"], ["GN", "Inventario General NoAli (30, 31, 35, 60-65, 67)"]]}, {"k": "fre", "n": "Frescos", "s": [["F", "Frescos (varias secciones)"]]}, {"k": "cbaz", "n": "Bazar", "s": [["32", "Cultura"], ["33", "Deportes Juguetes"], ["34", "Jardín"]]}, {"k": "cele", "n": "Electro", "s": [["41,42", "PAE y Fotografía"], ["40,45", "Gran Aparato y Ofimática"], ["43,44", "Sonido e Imagen"]]}];
 const COPTS={headerKeys:['contador'],keep:['fecha','seccion comercial','zona','pasillo','lote','ean','designacion articulo','contador','cantidad contada']};
 const czid=(g,c)=>g.k+'_'+(c==='*'?'all':c.replace(/,/g,'_'));
-const cwide=c=>c==='*'||c==='F';
-const codesOf=c=>c==='*'?null:c==='F'?null:c.split(',');
-const cfile=(g,c,n)=>c==='*'?'Capturas_Inventario_General.xlsx':c==='F'?'Capturas_Frescos.xlsx':'Capturas_'+c.replace(/,/g,'_')+'_'+n.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9]+/g,'_')+'.xlsx';
+const GRP={GA:['10','11','13','14','15'],GN:['30','31','35','60','61','62','63','64','65','67']};
+const cwide=c=>c==='GA'||c==='GN'||c==='F';
+const codesOf=c=>GRP[c]||(c==='F'?null:c.split(','));
+const cfile=(g,c,n)=>c==='GA'?'Capturas_Inventario_General_Alimentacion.xlsx':c==='GN'?'Capturas_Inventario_General_NoAli.xlsx':c==='F'?'Capturas_Frescos.xlsx':'Capturas_'+c.replace(/,/g,'_')+'_'+n.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9]+/g,'_')+'.xlsx';
 const czone=id=>{for(const g of CAPZ)for(const [c,n] of g.s)if(czid(g,c)===id)return {g,c,n};return null};
 function capInfo(aoa){const h=aoa[0].map(x=>String(x).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim());
  const si=h.indexOf('seccion comercial'),fi=h.indexOf('fecha');const sec=new Map();let date='';
@@ -1283,10 +1284,10 @@ async function doCap(file,target){const msgAll=t=>$('call').querySelector('.fn')
   show(5,'Leyendo…');const d=await runGen(await file.arrayBuffer(),COPTS,true,show);const inf=capInfo(d.aoa);
   if(!target){const cs=inf.codes;
    if(cs.length&&cs.every(c=>c[0]==='2'))target='fre_F'; // todas de Frescos
-   else for(const g of CAPZ)for(const [c] of g.s){const k=codesOf(c);if(k&&cs.length&&cs.every(x=>k.includes(x)))target=czid(g,c)}
-   if(!target)target='gen_all';el=$('cgrid').querySelector(`[data-z="${target}"]`)}
+   else for(const g of CAPZ)for(const [c] of g.s){const k=codesOf(c);if(!target&&k&&cs.length&&cs.every(x=>k.includes(x))&&!(GRP[c]&&cs.length===1&&CAPZ.some(h=>h.s.some(([d])=>d!==c&&!GRP[d]&&d!=='F'&&d.split(',').includes(cs[0])))))target=czid(g,c)}
+   if(!target)throw new Error('no encaja en ningún apartado (secciones '+(cs.join(', ')||'?')+'): Alimentación solo admite 10, 11, 13, 14 y 15 y NoAli 30, 31, 35, 60-65 y 67');el=$('cgrid').querySelector(`[data-z="${target}"]`)}
   const zi=czone(target),zk=codesOf(zi.c);
-  if(zk&&inf.codes.length&&!inf.codes.every(x=>zk.includes(x)))throw new Error('el reporte es de la sección '+inf.codes.join(', ')+', no de '+zi.c.replace(',',' y '));
+  if(zk&&inf.codes.length&&!inf.codes.every(x=>zk.includes(x)))throw new Error('el reporte tiene las secciones '+inf.codes.join(', ')+', que no corresponden a «'+zi.n+'»');
   if(zi.c==='F'&&inf.codes.length&&!inf.codes.every(x=>x[0]==='2'))throw new Error('el reporte tiene secciones que no son de Frescos ('+inf.codes.join(', ')+')');
   const name=cfile(zi.g,zi.c,zi.n);const w=await (await dir.getFileHandle(name,{create:true})).createWritable();await w.write(d.copy);await w.close();
   const m=(await kv('caps').catch(()=>null))||{};m[target]={date:inf.date,n:d.aoa.length-1,file:name,secs:inf.secs,t:Date.now()};await kv('caps',m);
@@ -1303,7 +1304,7 @@ async function rescanCap(){const dir=await surtDir(false);if(!dir)return;const m
  z.ondragover=e=>{e.preventDefault();z.classList.add('over')};z.ondragleave=()=>z.classList.remove('over');
  z.ondrop=e=>{e.preventDefault();z.classList.remove('over');[...e.dataTransfer.files].forEach(f=>loadCap(f,null))}}
 const listCaps=async()=>{const m=(await kv('caps').catch(()=>null))||{};const L=[];
- for(const g of CAPZ)for(const [c,n] of g.s){const z=m[czid(g,c)];if(z)L.push({file:z.file,label:c==='*'?'Inventario General':c==='F'?'Frescos':c.replace(',',' y ')+' · '+n,date:z.date,n:z.n})}return L};
+ for(const g of CAPZ)for(const [c,n] of g.s){const z=m[czid(g,c)];if(z)L.push({file:z.file,label:c==='GA'?'Inventario General Alimentación':c==='GN'?'Inventario General NoAli':c==='F'?'Frescos':c.replace(',',' y ')+' · '+n,date:z.date,n:z.n})}return L};
 window.BOT={listCaps,getCap:f=>getSurt(f),listSurts,getSurt,savedSurt,surtDir,photosFor,photoCache,photoURL,ean13svg,id10:id=>id?String(id).slice(-10).padStart(10,'0'):''};
 $('bprint').onclick=()=>printRep(false);
 $('bprinti').onclick=()=>printRep(true);
