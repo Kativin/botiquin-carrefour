@@ -34,7 +34,10 @@ body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;background:var(--bg);c
 .sz .bar2{height:4px;background:#e3e8f3;border-radius:3px;overflow:hidden;margin-top:4px;display:none}.sz .bar2 i{display:block;height:100%;width:0;background:var(--pri)}
 .spick{display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:10px}.spick select{max-width:100%;padding:7px 10px;border:1px solid var(--bd);border-radius:8px;font-size:13px;background:#fff;cursor:pointer}
 .basew{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap;background:#fff7ed;border:1.5px solid #fdba74;color:#7c2d12;border-radius:14px;padding:14px 18px;margin-bottom:20px}.basew.hidden{display:none}.basew b{display:block;font-size:15px}.basew span{font-size:13px}
-.bcz{margin-top:12px;padding:12px;cursor:pointer}.bcz .fn{margin-top:4px}
+.bzrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}.bzrow .zone{padding:14px 10px}.bzrow .zone h3,.bzrow .zone b{font-size:14px}.bzrow svg{width:36px;height:36px}
+.bcz{padding:12px;cursor:pointer;display:flex;flex-direction:column;justify-content:center}
+@media (max-width:760px){.bzrow{grid-template-columns:1fr}}.bcz .fn{margin-top:4px}
+.hb3{background:#fff;color:#1e40af;margin-left:8px;padding:8px 12px;font-size:13px}.hb3:disabled{opacity:.5}
 .hb2{background:rgba(255,255,255,.95);color:#1e40af;margin-right:8px;padding:8px 12px;font-size:13px}
 @media (max-width:760px){.hb2{display:none!important}}
 .tile{position:relative}.tile .ver .pop{display:none;position:absolute;top:24px;right:0;width:250px;background:#1d2433;color:#fff;text-align:left;font-weight:400;font-size:12px;border-radius:10px;padding:10px 12px;box-shadow:0 10px 24px rgba(0,0,0,.25);z-index:5;cursor:default}
@@ -93,11 +96,12 @@ td.wrap{white-space:normal;vertical-align:top;line-height:1.5;min-width:90px;max
 .chk{cursor:pointer}
 .hidden{display:none}
 .msg{margin-left:auto;font-size:13px;color:var(--mut)}
-.bgrid{display:grid;grid-template-columns:1fr 1.3fr;gap:18px;margin-bottom:16px}
+.bgrid{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;margin-bottom:16px}
 .card{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:16px}
 .ct{margin:0 0 10px;font-size:15px}
 .info{font-size:13px;color:var(--mut);margin-top:8px}
 .info b{color:var(--ink)}
+.frow th{background:#fff;padding:4px 6px}.bfi{width:100%;min-width:60px;padding:4px 6px;border:1px solid var(--bd);border-radius:6px;font-size:12px;font-weight:400}
 #beans{width:100%;min-height:150px;border:1px solid var(--bd);border-radius:10px;padding:10px;font:13px/1.5 Consolas,monospace;resize:vertical}
 td.nd{color:var(--red);font-weight:700}
 .okp{background:#dcfce7;color:#15803d;font-weight:700;border-radius:10px;padding:2px 9px;font-size:12px}.pdp{background:#fef3c7;color:#92400e;border-radius:10px;padding:2px 9px;font-size:12px}
@@ -266,6 +270,7 @@ tr.nf td{color:var(--mut);background:#fff7f7}
 <div><h1 id="htitle">Botiquín Todo en Uno Carrefour</h1><span id="hsub">Herramientas de tienda</span></div>
 <button class="btn hb2" id="hsur" style="margin-left:auto">📦 Cargar surtidos</button><button class="btn hb2" id="hcap">📋 Cargar Capturas Inventarios</button>
 <button id="cfg" class="hbtn" title="Configuración" style="margin-left:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+<button class="btn hb3" id="bprint" style="margin-left:auto;display:none">🖨 Reporte PDF</button><button class="btn hb3" id="bprinti" style="display:none">🖼 Reporte con imágenes</button>
 <button class="btn" id="obal" style="margin-left:auto;display:none;background:#fff;color:#1e40af">🏷 Balizas Palets</button>
 <button class="btn" id="reload" style="margin-left:10px;display:none;background:#fff;color:#1e40af">📂 Cargar documentos</button>
 </header>
@@ -320,7 +325,7 @@ tr.nf td{color:var(--mut);background:#fff7f7}
  <div id="basew" class="basew hidden"><div><b id="basewt">⚠ Falta seleccionar la carpeta del Botiquín</b><span id="basews">Elígela antes de empezar: ahí se guardan los surtidos y las fotos (T:\!RafaBazar\Botiquín Carrefour).</span></div><button class="btn" id="basewb">📁 Seleccionar carpeta</button></div>
  <div class="grid">
   <div class="tile" data-go="dif"><span class="ver">v1.7<span class="pop"><b>Novedades v1.7</b><i>Desplegable para elegir capturas guardadas</i><i>Desplegable para elegir un surtido guardado en ⚙</i><i>Carga solo el surtido guardado en la carpeta de fotos, con fecha y secciones</i><i>Solo es obligatorio el documento 1</i><i>Lector rápido de Excel grandes</i><i>Barra de progreso al cargar</i><i>Control del nombre de cada archivo</i><i>Filtro de artículos contados a 0</i><i>PDF con columna Recuento</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg></div><b>Diferencias Inventario</b><small>Cruce de diferencias, surtido y capturas</small></div>
-  <div class="tile" data-go="bus"><span class="ver">v3.5<span class="pop"><b>Novedades v3.5</b><i>Desplegable para elegir capturas guardadas</i><i>Reporte de capturas opcional: cantidad contada y pasillo por EAN</i><i>La copia del surtido se guarda con el nombre de su sección (p. ej. Surtido_30_Bricolaje)</i><i>Botón para ordenar en cada columna</i><i>Desplegable para elegir un surtido guardado en ⚙; fotos en Botiquín/Foto</i><i>El surtido se guarda también en la carpeta de ⚙ y se recupera desde ahí</i><i>Imágenes más grandes en las tarjetas</i><i>Quitada la elección de carpeta del HTML (las fotos van a la carpeta de ⚙)</i><i>El surtido se guarda en el navegador, sin copia en Excel</i><i>Carpeta de fotos configurable (⚙ en el inicio)</i><i>Tarjetas con stock 0 en rojo</i><i>Designación visible en el PDF con imágenes</i><i>Surtido guardado: se puede buscar al abrir</i><i>Secciones del surtido en pantalla</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M8.5 9v4M11 9v4M13.5 9v4"/></svg></div><b>Buscador v2</b><small>Búsqueda de EAN en el surtido</small></div>
+  <div class="tile" data-go="bus"><span class="ver">v3.6<span class="pop"><b>Novedades v3.6</b><i>Filtros por columna (también en los reportes)</i><i>Surtido y capturas lado a lado; botones de reporte arriba</i><i>Desplegable para elegir capturas guardadas</i><i>Reporte de capturas opcional: cantidad contada y pasillo por EAN</i><i>La copia del surtido se guarda con el nombre de su sección (p. ej. Surtido_30_Bricolaje)</i><i>Botón para ordenar en cada columna</i><i>Desplegable para elegir un surtido guardado en ⚙; fotos en Botiquín/Foto</i><i>El surtido se guarda también en la carpeta de ⚙ y se recupera desde ahí</i><i>Imágenes más grandes en las tarjetas</i><i>Quitada la elección de carpeta del HTML (las fotos van a la carpeta de ⚙)</i><i>El surtido se guarda en el navegador, sin copia en Excel</i><i>Carpeta de fotos configurable (⚙ en el inicio)</i><i>Tarjetas con stock 0 en rojo</i><i>Designación visible en el PDF con imágenes</i><i>Surtido guardado: se puede buscar al abrir</i><i>Secciones del surtido en pantalla</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M8.5 9v4M11 9v4M13.5 9v4"/></svg></div><b>Buscador v2</b><small>Búsqueda de EAN en el surtido</small></div>
   <div class="tile" data-go="out"><span class="ver">v2.5<span class="pop"><b>Novedades v2.5</b><i>Balizas: añadir secciones extra de cualquier sector</i><i>Balizas con diseño nuevo y «Palet 1 de N»</i><i>Botón Balizas Palets: etiquetas de palet en PDF, una hoja por palet</i><i>Desplegable para elegir un surtido guardado en ⚙; fotos en Botiquín/Foto</i><i>Si un artículo no está en el surtido, el stock sale de UNIDADES_STOCK del listado</i><i>1ª página con 14 tarjetas: la cabecera ocupa el hueco de una fila</i><i>Carga sola el surtido guardado en la carpeta de fotos, con fecha y secciones</i><i>Se puede analizar solo con el listado (stock de UNIDADES_STOCK)</i><i>16 tarjetas por página desde la 2ª página</i><i>1ª página con 12 tarjetas y cabecera de preparación</i><i>Casillas Nº preparación / Nº pedido y Nº palets total</i><i>Carpeta de fotos configurable (⚙ en el inicio)</i><i>ID y sector/sección en dos líneas</i><i>Casillas Preparado y Controlado</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><b>Listado Outlet</b><small>Artículos outlet por centro con stock y ubicación</small></div>
   <div class="tile" data-go="map"><span class="ver">v2.9<span class="pop"><b>Novedades v2.9</b><i>Avisa si el script de Google no está actualizado para borrar</i><i>Reportes online configurados de serie en todos los dispositivos</i><i>Eliminar reportes del historial (también online)</i><i>Segundo método de conexión para ordenadores con cuenta de Google de empresa</i><i>Conexión con Google más compatible con iPhone (requiere actualizar el script)</i><i>Acepta direcciones de cuentas de empresa y explica el error</i><i>Si no hay conexión, el reporte se guarda y se sube después</i><i>Botón «Probar conexión» en ⚙</i><i>En el móvil la pantalla ya no se amplía al escribir</i><i>Pantalla más limpia para el móvil: todo en un paso</i><i>Generar reporte abajo; al pulsarlo se limpian los campos</i><i>Quitada la ubicación y la lectura del texto</i><i>Generar reporte vacía la lista y lo guarda (online si está configurado)</i><i>Reportes en el ordenador: marcar Hecho e imprimir</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 17h3v4h-3"/></svg></div><b>Reporte Mapeo</b><small>Captura QR de ubicaciones y reporte para chequear</small></div>
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i><i>Compara dos surtidos (.xls o .xlsx)</i><i>Filtros múltiples por sección y familia</i><i>Reportes con imágenes y códigos de barras de lo que tiene una tienda y no la otra</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
@@ -366,15 +371,17 @@ tr.nf td{color:var(--mut);background:#fff7f7}
 <main id="app-bus" style="display:none">
  <div class="bgrid">
   <div class="card">
-   <h3 class="ct">1 · Informe de surtido</h3>
+   <h3 class="ct">1 · Surtido y capturas</h3>
+   <div class="bzrow">
    <div class="zone" id="bzone"><span class="n">📄</span>
     <svg viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="1.6"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M12 11v5M9.5 13.5 12 11l2.5 2.5"/></svg>
     <h3>Cargar informe de surtido</h3><div class="fn">Arrastra aquí o pulsa la carpeta (nombre con "REPORT_SURT")</div>
     <div class="pb"><i></i></div><div class="pt"></div>
     <input type="file" accept=".xlsx,.xls">
    </div>
+   <div class="zone bcz" id="bcap"><svg viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="1.6" style="margin:0 auto 6px"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v3h6V3M9 11h6M9 15h4"/></svg><b>Reporte de capturas (opcional)</b><div class="fn">Arrastra aquí o pulsa (nombre con "Inventario-") para ver la cantidad contada y el pasillo</div><div class="pb"><i></i></div><div class="pt"></div><input type="file" accept=".xlsx,.xls"></div>
+   </div>
    <div class="info" id="binfo">Sin surtido guardado.</div>
-   <div class="zone bcz" id="bcap"><b>📋 Reporte de capturas (opcional)</b><div class="fn">Arrastra aquí o pulsa (nombre con "Inventario-") para ver la cantidad contada y el pasillo</div><div class="pb"><i></i></div><div class="pt"></div><input type="file" accept=".xlsx,.xls"></div>
   </div>
   <div class="card">
    <h3 class="ct">2 · Códigos EAN a buscar</h3>
@@ -388,10 +395,9 @@ tr.nf td{color:var(--mut);background:#fff7f7}
  </div>
  <section id="bres" class="hidden">
   <div class="filters">
-   <span style="font-size:13px;color:var(--mut)">Marca o desmarca en la cabecera las columnas que salen en el reporte</span>
+   <span style="font-size:13px;color:var(--mut)">Casilla = columna en el reporte · ⇅ ordenar · fila de filtros (admite &gt;0, &lt;5, =0)</span>
    <span class="msg" id="bcnt"></span>
-   <button class="btn sec" id="bprint">🖨 Reporte PDF</button>
-   <button class="btn" id="bprinti">🖼 Reporte PDF con imágenes</button>
+   <button class="btn sec" id="bfclr" style="display:none">✕ Quitar filtros</button>
   </div>
   <div class="tw"><table><thead id="bth"></thead><tbody id="btb"></tbody></table></div>
  </section>
@@ -520,6 +526,7 @@ const show=v=>{
  document.getElementById('htitle').textContent=TT[v][0];document.getElementById('hsub').textContent=TT[v][1];
  document.getElementById('reload').style.visibility=v==='dif'?'visible':'hidden';
  document.getElementById('obal').style.display=v==='out'?'inline-block':'none';
+ document.getElementById('bprint').style.display=document.getElementById('bprinti').style.display=v==='bus'?'inline-block':'none';
  document.title=v==='menu'?TT.menu[0]:TT[v][0]+' · Botiquín';
  window.scrollTo(0,0);
 };
@@ -1054,22 +1061,33 @@ const cell=(r,k)=>{
   case 'img':{const n=photoN(r.id);return `<img class="bimg" data-n="${n}" src="${photoCache[n]||photoURL(n)}" onerror="this.outerHTML='<a class=&quot;nof&quot; href=&quot;'+this.src+'&quot; target=&quot;_blank&quot; title=&quot;'+this.src+'&quot;>Sin foto</a>'">`}
   default:return r[k]??''}};
 const cls=(r,k)=>k==='cc'?'num':k==='pas'?'cap':k==='stknd'?'nd num':k==='ubi'&&!r.ubi&&!r.nf?'nou':['pmp','pvp','pvpa','pcb','stk'].includes(k)?'num':'';
-let bSort=null;
-const sortedRes=()=>{if(!bSort)return result;const d=bSort[0]==='-'?-1:1,k=bSort.replace('-','');
+let bSort=null;const bFil={};
+const plain=(r,k)=>{const v=k==='ubi'?(r.ubi||(r.nf?'':'Art. no ubicado')):k==='pas'?(r.pas||[]).join(' '):k==='id'?String(r.id||''):k==='ean'?String(r.ean||''):k==='des'&&r.nf?'No encontrado':r[k];return v==null?'':v};
+const passF=r=>Object.entries(bFil).every(([k,f])=>{f=f.trim();if(!f)return true;const v=plain(r,k);
+ const m=f.match(/^(>=|<=|>|<|=)\s*(-?[\d.,]+)$/);if(m){const n=parseFloat(String(v).replace(',','.')),q=parseFloat(m[2].replace(',','.'));if(isNaN(n))return false;
+  return m[1]==='>'?n>q:m[1]==='<'?n<q:m[1]==='>='?n>=q:m[1]==='<='?n<=q:n===q}
+ return String(v).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().includes(f.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase())});
+const sortedRes=()=>{const base=result.filter(passF);if(!bSort)return base;const d=bSort[0]==='-'?-1:1,k=bSort.replace('-','');
  const val=r=>k==='ubi'?(r.ubi||''):k==='id'||k==='ean'?String(r[k]||''):r[k];
- return [...result].sort((a,b)=>{if(a.nf!==b.nf)return a.nf?1:-1;const p=val(a),q=val(b);const np=parseFloat(String(p).replace(',','.')),nq=parseFloat(String(q).replace(',','.'));
+ return [...base].sort((a,b)=>{if(a.nf!==b.nf)return a.nf?1:-1;const p=val(a),q=val(b);const np=parseFloat(String(p).replace(',','.')),nq=parseFloat(String(q).replace(',','.'));
   return(!isNaN(np)&&!isNaN(nq)&&!/[a-z]/i.test(p+q)?np-nq:String(p??'').localeCompare(String(q??''),'es',{numeric:true}))*d})};
 function tableHTML(screen){
  const c=screen?BCOLS.filter(c=>c[0]!=='img'||$('bimg').checked):cols();
  const off=k=>screen&&!colOn[k]?' off':'';
  const sb=k=>k==='img'?'':`<button class="sbt${bSort===k||bSort==='-'+k?' on':''}" data-s="${k}" title="Ordenar">${bSort===k?'▲':bSort==='-'+k?'▼':'⇅'}</button>`;
- return {th:'<tr>'+c.map(x=>screen?`<th class="hc${off(x[0])}"><span class="sth"><label><input type="checkbox" data-c="${x[0]}" ${colOn[x[0]]?'checked':''}> ${x[1]}</label>${sb(x[0])}</span></th>`:`<th>${x[1]}</th>`).join('')+'</tr>',
+const frow=screen?'<tr class="frow">'+c.map(x=>x[0]==='img'?'<th></th>':`<th><input class="bfi" data-f="${x[0]}" value="${(bFil[x[0]]||'').replace(/"/g,'&quot;')}" placeholder="Filtrar…"></th>`).join('')+'</tr>':'';
+ return {th:'<tr>'+c.map(x=>screen?`<th class="hc${off(x[0])}"><span class="sth"><label><input type="checkbox" data-c="${x[0]}" ${colOn[x[0]]?'checked':''}> ${x[1]}</label>${sb(x[0])}</span></th>`:`<th>${x[1]}</th>`).join('')+'</tr>'+frow,
   tb:sortedRes().map(r=>`<tr class="${r.nf?'nf':''}">`+c.map(x=>`<td class="${cls(r,x[0])}${off(x[0])}">${cell(r,x[0])}</td>`).join('')+'</tr>').join('')};
 }
+function renderBody(){$('btb').innerHTML=tableHTML(true).tb;cntB()}
+function cntB(){const v=sortedRes(),nf=result.filter(r=>r.nf).length,act=Object.values(bFil).some(x=>x&&x.trim());
+ $('bcnt').textContent=result.length+' códigos · '+(result.length-nf)+' encontrados'+(nf?' · '+nf+' no encontrados':'')+(act?' · '+v.length+' tras filtrar':'');$('bfclr').style.display=act?'':'none'}
+$('bfclr').onclick=()=>{for(const k in bFil)delete bFil[k];renderB()};
 function renderB(){const t=tableHTML(true);$('bth').innerHTML=t.th;$('btb').innerHTML=t.tb;
+ $('bth').querySelectorAll('.bfi').forEach(i=>{i.oninput=()=>{bFil[i.dataset.f]=i.value;renderBody()};i.onclick=e=>e.stopPropagation()});
  $('bth').querySelectorAll('[data-s]').forEach(b=>b.onclick=e=>{e.preventDefault();const k=b.dataset.s;bSort=bSort===k?'-'+k:k;renderB()});
- $('bth').querySelectorAll('input').forEach(i=>i.onchange=()=>{colOn[i.dataset.c]=i.checked;renderB()});
- const nf=result.filter(r=>r.nf).length;$('bcnt').textContent=result.length+' códigos · '+(result.length-nf)+' encontrados'+(nf?' · '+nf+' no encontrados':'')}
+ $('bth').querySelectorAll('input[data-c]').forEach(i=>i.onchange=()=>{colOn[i.dataset.c]=i.checked;renderB()});
+ cntB()}
 
 /* ---- fotos: primero carpeta Foto, si no, web y se guarda copia ---- */
 /* Foto: primero carpeta Foto (junto al HTML); si no está, se descarga de la web y se guarda como Foto/<n>.jpg */
@@ -1113,7 +1131,7 @@ function ean13svg(code){
 }
 const eur=v=>{const n=typeof v==='number'?v:parseFloat(String(v).replace(',','.'));return isNaN(n)?String(v??''):n.toFixed(2).replace('.',',')};
 function cardsHTML(){
- const list=result.filter(r=>!r.nf),pages=[];for(let i=0;i<list.length;i+=14)pages.push(list.slice(i,i+14));
+ const list=sortedRes().filter(r=>!r.nf),pages=[];for(let i=0;i<list.length;i+=14)pages.push(list.slice(i,i+14));
  return pages.map(pg=>'<div class="cards">'+pg.map(r=>{
   const n=photoN(r.id),img=photoCache[n]||photoURL(n);
   const oferta=r.pvpa!==''&&r.pvp!==''&&+r.pvpa>+r.pvp;
@@ -1314,8 +1332,8 @@ async function rescanCap(){const dir=await surtDir(false);if(!dir)return;const m
 const listCaps=async()=>{const m=(await kv('caps').catch(()=>null))||{};const L=[];
  for(const g of CAPZ)for(const [c,n] of g.s){const z=m[czid(g,c)];if(z)L.push({file:z.file,label:c==='GA'?'Inventario General Alimentación':c==='GN'?'Inventario General NoAli':c==='F'?'Frescos':c.replace(',',' y ')+' · '+n,date:z.date,n:z.n})}return L};
 window.BOT={listCaps,getCap:f=>getSurt(f),listSurts,getSurt,savedSurt,surtDir,photosFor,photoCache,photoURL,ean13svg,id10:id=>id?String(id).slice(-10).padStart(10,'0'):''};
-$('bprint').onclick=()=>printRep(false);
-$('bprinti').onclick=()=>printRep(true);
+$('bprint').onclick=()=>{if(!result.length){$('beans').focus();return}printRep(false)};
+$('bprinti').onclick=()=>{if(!result.length){$('beans').focus();return}printRep(true)};
 })();
 </script>
 <script>
