@@ -102,7 +102,8 @@ td.wrap{white-space:normal;vertical-align:top;line-height:1.5;min-width:90px;max
 .ct{margin:0 0 10px;font-size:15px}
 .info{font-size:13px;color:var(--mut);margin-top:8px}
 .info b{color:var(--ink)}
-.frow th{background:#fff;padding:4px 6px}.bfb{width:100%;min-width:70px;padding:4px 6px;border:1px solid var(--bd);border-radius:6px;background:#fff;font-size:11.5px;cursor:pointer;text-align:left;white-space:nowrap;color:var(--mut)}.bfb.on{background:#eef3ff;border-color:var(--pri);color:#1e40af;font-weight:700}
+.frow th{background:#fff;padding:4px 6px}.bfb{padding:2px 6px;border:1px solid var(--bd);border-radius:6px;background:#fff;font-size:11px;cursor:pointer;white-space:nowrap;color:var(--mut);line-height:1.2}
+.fso{display:flex;flex-direction:column;border-bottom:1px solid #eef1f6;padding:4px 0}.fso a{padding:6px 12px;font-size:13px;cursor:pointer;color:var(--ink)}.fso a:hover{background:#f3f6fd}.fso a.on{color:var(--pri);font-weight:700}.bfb.on{background:#eef3ff;border-color:var(--pri);color:#1e40af;font-weight:700}
 .fpop{position:fixed;z-index:60;width:270px;max-height:360px;display:flex;flex-direction:column}.fpop.hidden{display:none}.fpop .fls{overflow:auto}.fpop .fsr{margin:6px 10px;padding:6px 8px;border:1px solid var(--bd);border-radius:6px;font-size:13px}.fpop small{color:var(--mut)}.bfi{width:100%;min-width:60px;padding:4px 6px;border:1px solid var(--bd);border-radius:6px;font-size:12px;font-weight:400}
 #beans{width:100%;min-height:150px;border:1px solid var(--bd);border-radius:10px;padding:10px;font:13px/1.5 Consolas,monospace;resize:vertical}
 td.nd{color:var(--red);font-weight:700}
@@ -327,7 +328,7 @@ tr.nf td{color:var(--mut);background:#fff7f7}
  <div id="basew" class="basew hidden"><div><b id="basewt">⚠ Falta seleccionar la carpeta del Botiquín</b><span id="basews">Elígela antes de empezar: ahí se guardan los surtidos y las fotos (T:\!RafaBazar\Botiquín Carrefour).</span></div><button class="btn" id="basewb">📁 Seleccionar carpeta</button></div>
  <div class="grid">
   <div class="tile" data-go="dif"><span class="ver">v1.7<span class="pop"><b>Novedades v1.7</b><i>Desplegable para elegir capturas guardadas</i><i>Desplegable para elegir un surtido guardado en ⚙</i><i>Carga solo el surtido guardado en la carpeta de fotos, con fecha y secciones</i><i>Solo es obligatorio el documento 1</i><i>Lector rápido de Excel grandes</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg></div><b>Diferencias Inventario</b><small>Cruce de diferencias, surtido y capturas</small></div>
-  <div class="tile" data-go="bus"><span class="ver">v3.7<span class="pop"><b>Novedades v3.7</b><i>Filtros con desplegable de valores para marcar o desmarcar</i><i>Filtros por columna (también en los reportes)</i><i>Surtido y capturas lado a lado; botones de reporte arriba</i><i>Desplegable para elegir capturas guardadas</i><i>Reporte de capturas opcional: cantidad contada y pasillo por EAN</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M8.5 9v4M11 9v4M13.5 9v4"/></svg></div><b>Buscador v2</b><small>Búsqueda de EAN en el surtido</small></div>
+  <div class="tile" data-go="bus"><span class="ver">v3.8<span class="pop"><b>Novedades v3.8</b><i>Flecha ▾ en cada columna: ordenar y filtrar en el mismo menú</i><i>Filtros con desplegable de valores para marcar o desmarcar</i><i>Filtros por columna (también en los reportes)</i><i>Surtido y capturas lado a lado; botones de reporte arriba</i><i>Desplegable para elegir capturas guardadas</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M8.5 9v4M11 9v4M13.5 9v4"/></svg></div><b>Buscador v2</b><small>Búsqueda de EAN en el surtido</small></div>
   <div class="tile" data-go="out"><span class="ver">v2.5<span class="pop"><b>Novedades v2.5</b><i>Balizas: añadir secciones extra de cualquier sector</i><i>Balizas con diseño nuevo y «Palet 1 de N»</i><i>Botón Balizas Palets: etiquetas de palet en PDF, una hoja por palet</i><i>Desplegable para elegir un surtido guardado en ⚙; fotos en Botiquín/Foto</i><i>Si un artículo no está en el surtido, el stock sale de UNIDADES_STOCK del listado</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><b>Listado Outlet</b><small>Artículos outlet por centro con stock y ubicación</small></div>
   <div class="tile" data-go="map"><span class="ver">v2.9<span class="pop"><b>Novedades v2.9</b><i>Avisa si el script de Google no está actualizado para borrar</i><i>Reportes online configurados de serie en todos los dispositivos</i><i>Eliminar reportes del historial (también online)</i><i>Segundo método de conexión para ordenadores con cuenta de Google de empresa</i><i>Conexión con Google más compatible con iPhone (requiere actualizar el script)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 17h3v4h-3"/></svg></div><b>Reporte Mapeo</b><small>Captura QR de ubicaciones y reporte para chequear</small></div>
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
@@ -397,7 +398,7 @@ tr.nf td{color:var(--mut);background:#fff7f7}
  </div>
  <section id="bres" class="hidden">
   <div class="filters">
-   <span style="font-size:13px;color:var(--mut)">Casilla = columna en el reporte · ⇅ ordenar · ▾ filtrar por valores</span>
+   <span style="font-size:13px;color:var(--mut)">Casilla = columna en el reporte · ▾ ordenar y filtrar</span>
    <span class="msg" id="bcnt"></span>
    <button class="btn sec" id="bfclr" style="display:none">✕ Quitar filtros</button>
   </div>
@@ -1077,8 +1078,8 @@ const sortedRes=()=>{const base=result.filter(passF);if(!bSort)return base;const
 function tableHTML(screen){
  const c=screen?BCOLS.filter(c=>c[0]!=='img'||$('bimg').checked):cols();
  const off=k=>screen&&!colOn[k]?' off':'';
- const sb=k=>k==='img'?'':`<button class="sbt${bSort===k||bSort==='-'+k?' on':''}" data-s="${k}" title="Ordenar">${bSort===k?'▲':bSort==='-'+k?'▼':'⇅'}</button>`;
-const frow=screen?'<tr class="frow">'+c.map(x=>x[0]==='img'?'<th></th>':`<th><button class="bfb${bFil[x[0]]&&bFil[x[0]].size?' on':''}" data-f="${x[0]}">${bFil[x[0]]&&bFil[x[0]].size?'Filtrado ('+bFil[x[0]].size+' ocultos)':'Todos'} ▾</button></th>`).join('')+'</tr>':'';
+ const sb=k=>k==='img'?'':`<button class="bfb${(bFil[k]&&bFil[k].size)||bSort===k||bSort==='-'+k?' on':''}" data-f="${k}" title="Ordenar y filtrar">${bSort===k?'▲':bSort==='-'+k?'▼':''}${bFil[k]&&bFil[k].size?'⧩':''}▾</button>`;
+const frow='';
  return {th:'<tr>'+c.map(x=>screen?`<th class="hc${off(x[0])}"><span class="sth"><label><input type="checkbox" data-c="${x[0]}" ${colOn[x[0]]?'checked':''}> ${x[1]}</label>${sb(x[0])}</span></th>`:`<th>${x[1]}</th>`).join('')+'</tr>'+frow,
   tb:sortedRes().map(r=>`<tr class="${r.nf?'nf':''}">`+c.map(x=>`<td class="${cls(r,x[0])}${off(x[0])}">${cell(r,x[0])}</td>`).join('')+'</tr>').join('')};
 }
@@ -1093,16 +1094,16 @@ function openFil(btn){const k=btn.dataset.f,set=bFil[k]||(bFil[k]=new Set());
  const cnt=new Map();result.forEach(r=>vals(r,k).forEach(v=>cnt.set(v,(cnt.get(v)||0)+1)));
  const L=[...cnt.keys()].sort((a,b)=>String(a).localeCompare(String(b),'es',{numeric:true}));
  const esc2=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
- fpop.innerHTML=`<input class="fsr" placeholder="Buscar valor…"><div class="msa"><a data-a="1">Marcar todos</a> · <a data-a="0">Desmarcar todos</a></div><div class="fls">${L.map(v=>`<label><input type="checkbox" value="${esc2(v)}" ${set.has(v)?'':'checked'}> ${esc2(v)} <small>(${cnt.get(v)})</small></label>`).join('')}</div>`;
+ fpop.innerHTML=`<div class="fso"><a data-o="asc"${bSort===k?' class="on"':''}>↑ Ordenar ascendente (A→Z, 0→9)</a><a data-o="desc"${bSort==='-'+k?' class="on"':''}>↓ Ordenar descendente (Z→A, 9→0)</a>${bSort===k||bSort==='-'+k?'<a data-o="none">✕ Quitar orden</a>':''}</div><input class="fsr" placeholder="Buscar valor…"><div class="msa"><a data-a="1">Marcar todos</a> · <a data-a="0">Desmarcar todos</a></div><div class="fls">${L.map(v=>`<label><input type="checkbox" value="${esc2(v)}" ${set.has(v)?'':'checked'}> ${esc2(v)} <small>(${cnt.get(v)})</small></label>`).join('')}</div>`;
  const r=btn.getBoundingClientRect();fpop.style.left=Math.min(r.left,innerWidth-280)+'px';fpop.style.top=(r.bottom+4)+'px';fpop.classList.remove('hidden');
- const apply=()=>{const txt=set.size?'Filtrado ('+set.size+' ocultos)':'Todos';btn.textContent=txt+' ▾';btn.classList.toggle('on',!!set.size);renderBody()};
+ fpop.querySelectorAll('[data-o]').forEach(a=>a.onclick=()=>{bSort=a.dataset.o==='asc'?k:a.dataset.o==='desc'?'-'+k:null;fpop.classList.add('hidden');renderB()});
+ const apply=()=>{renderBody();const nb=$('bth').querySelector(`[data-f="${k}"]`);if(nb){const on=set.size||bSort===k||bSort==='-'+k;nb.classList.toggle('on',!!on);nb.textContent=(bSort===k?'▲':bSort==='-'+k?'▼':'')+(set.size?'⧩':'')+'▾'}};
  fpop.querySelectorAll('.fls input').forEach(c=>c.onchange=()=>{c.checked?set.delete(c.value):set.add(c.value);apply()});
  fpop.querySelectorAll('[data-a]').forEach(a=>a.onclick=()=>{fpop.querySelectorAll('.fls input').forEach(c=>{if(c.closest('label').style.display==='none')return;c.checked=a.dataset.a==='1';c.checked?set.delete(c.value):set.add(c.value)});apply()});
  fpop.querySelector('.fsr').oninput=e=>{const q=e.target.value.toLowerCase();fpop.querySelectorAll('.fls label').forEach(l=>l.style.display=l.textContent.toLowerCase().includes(q)?'':'none')};
  fpop.querySelector('.fsr').focus()}
 function renderB(){const t=tableHTML(true);$('bth').innerHTML=t.th;$('btb').innerHTML=t.tb;
  $('bth').querySelectorAll('.bfb').forEach(b=>b.onclick=e=>{e.preventDefault();e.stopPropagation();openFil(b)});
- $('bth').querySelectorAll('[data-s]').forEach(b=>b.onclick=e=>{e.preventDefault();const k=b.dataset.s;bSort=bSort===k?'-'+k:k;renderB()});
  $('bth').querySelectorAll('input[data-c]').forEach(i=>i.onchange=()=>{colOn[i.dataset.c]=i.checked;renderB()});
  cntB()}
 
