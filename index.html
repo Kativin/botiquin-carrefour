@@ -1254,10 +1254,12 @@ function runGen(buf,opts,mk,prog){return new Promise((res,rej)=>{const w=new Wor
  w.onmessage=m=>{const d=m.data;if(d.t){prog&&prog(d.p,d.t+' '+d.p+'%');return}w.terminate();d.err?rej(new Error(d.err)):res(d)};
  w.onerror=e=>{e.preventDefault&&e.preventDefault();w.terminate();rej(new Error('No se pudo leer el Excel'))};w.postMessage({buf,opts,mk})})}
 /* ---- capturas de inventario por sección ---- */
-const CAPZ=[{"k": "gen", "n": "Inventario General", "s": [["*", "Inventario General (varias secciones)"]]}, {"k": "cbaz", "n": "Bazar", "s": [["32", "Cultura"], ["33", "Deportes Juguetes"], ["34", "Jardín"]]}, {"k": "cele", "n": "Electro", "s": [["40", "Gran Aparato"], ["41", "PAE"], ["42", "Fotografía"], ["43", "Sonido"], ["44", "Imagen"], ["45", "Ofimática"]]}];
+const CAPZ=[{"k": "gen", "n": "Inventario General", "s": [["*", "Inventario General (varias secciones)"]]}, {"k": "fre", "n": "Frescos", "s": [["F", "Frescos (varias secciones)"]]}, {"k": "cbaz", "n": "Bazar", "s": [["32", "Cultura"], ["33", "Deportes Juguetes"], ["34", "Jardín"]]}, {"k": "cele", "n": "Electro", "s": [["41,42", "PAE y Fotografía"], ["40,45", "Gran Aparato y Ofimática"], ["43,44", "Sonido e Imagen"]]}];
 const COPTS={headerKeys:['contador'],keep:['fecha','seccion comercial','zona','pasillo','lote','ean','designacion articulo','contador','cantidad contada']};
-const czid=(g,c)=>g.k+'_'+(c==='*'?'all':c);
-const cfile=(g,c,n)=>c==='*'?'Capturas_Inventario_General.xlsx':'Capturas_'+c+'_'+n.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9]+/g,'_')+'.xlsx';
+const czid=(g,c)=>g.k+'_'+(c==='*'?'all':c.replace(/,/g,'_'));
+const cwide=c=>c==='*'||c==='F';
+const codesOf=c=>c==='*'?null:c==='F'?null:c.split(',');
+const cfile=(g,c,n)=>c==='*'?'Capturas_Inventario_General.xlsx':c==='F'?'Capturas_Frescos.xlsx':'Capturas_'+c.replace(/,/g,'_')+'_'+n.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9]+/g,'_')+'.xlsx';
 const czone=id=>{for(const g of CAPZ)for(const [c,n] of g.s)if(czid(g,c)===id)return {g,c,n};return null};
 function capInfo(aoa){const h=aoa[0].map(x=>String(x).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim());
  const si=h.indexOf('seccion comercial'),fi=h.indexOf('fecha');const sec=new Map();let date='';
@@ -1265,7 +1267,7 @@ function capInfo(aoa){const h=aoa[0].map(x=>String(x).normalize('NFD').replace(/
  return {codes:[...sec.keys()],secs:[...sec.values()],date}}
 function renderCap(){kv('caps').catch(()=>null).then(m=>{m=m||{};
  $('cgrid').innerHTML=CAPZ.map(g=>`<div class="sgrp"><h4>${g.n}</h4><div class="sgr">${g.s.map(([c,n])=>{const z=m[czid(g,c)];
-  return `<div class="sz${z?' ok':''}${c==='*'?' szw':''}" data-z="${czid(g,c)}"><b>${c==='*'?'':c+' · '}${n}</b><div class="st">${z?'✔ '+(z.date||'')+' · '+z.n+' capturas'+(c==='*'&&z.secs?'<br>Secciones: '+esc(z.secs.join(', ')):''):'Pulsa o arrastra'}</div><div class="bar2"><i></i></div><input type="file" accept=".xlsx,.xls" style="display:none"></div>`}).join('')}</div></div>`).join('');
+  return `<div class="sz${z?' ok':''}${cwide(c)?' szw':''}" data-z="${czid(g,c)}"><b>${cwide(c)?'':c.replace(',',' y ')+' · '}${n}</b><div class="st">${z?'✔ '+(z.date||'')+' · '+z.n+' capturas'+(cwide(c)&&z.secs?'<br>Secciones: '+esc(z.secs.join(', ')):''):'Pulsa o arrastra'}</div><div class="bar2"><i></i></div><input type="file" accept=".xlsx,.xls" style="display:none"></div>`}).join('')}</div></div>`).join('');
  $('cgrid').querySelectorAll('.sz').forEach(el=>{const inp=el.querySelector('input');
   el.onclick=()=>inp.click();inp.onclick=e=>e.stopPropagation();inp.onchange=()=>{inp.files[0]&&loadCap(inp.files[0],el.dataset.z);inp.value=''};
   el.ondragover=e=>{e.preventDefault();el.classList.add('over')};el.ondragleave=()=>el.classList.remove('over');
@@ -1279,9 +1281,13 @@ async function doCap(file,target){const msgAll=t=>$('call').querySelector('.fn')
  const show=(p,t)=>{if(!el){msgAll(esc(file.name)+' · '+t);return}el.classList.remove('ok','err');const b=el.querySelector('.bar2');b.style.display='block';if(p!=null)b.querySelector('i').style.width=p+'%';el.querySelector('.st').textContent=t};
  try{const dir=await surtDir();if(!dir)throw new Error('elige antes la carpeta del Botiquín en ⚙');
   show(5,'Leyendo…');const d=await runGen(await file.arrayBuffer(),COPTS,true,show);const inf=capInfo(d.aoa);
-  if(!target){if(inf.codes.length===1){for(const g of CAPZ)for(const [c] of g.s)if(c===inf.codes[0])target=czid(g,c)}
+  if(!target){const cs=inf.codes;
+   if(cs.length&&cs.every(c=>c[0]==='2'))target='fre_F'; // todas de Frescos
+   else for(const g of CAPZ)for(const [c] of g.s){const k=codesOf(c);if(k&&cs.length&&cs.every(x=>k.includes(x)))target=czid(g,c)}
    if(!target)target='gen_all';el=$('cgrid').querySelector(`[data-z="${target}"]`)}
-  const zi=czone(target);if(zi.c!=='*'&&inf.codes.length&&!inf.codes.includes(zi.c))throw new Error('el reporte es de la sección '+inf.codes.join(', ')+', no de la '+zi.c);
+  const zi=czone(target),zk=codesOf(zi.c);
+  if(zk&&inf.codes.length&&!inf.codes.every(x=>zk.includes(x)))throw new Error('el reporte es de la sección '+inf.codes.join(', ')+', no de '+zi.c.replace(',',' y '));
+  if(zi.c==='F'&&inf.codes.length&&!inf.codes.every(x=>x[0]==='2'))throw new Error('el reporte tiene secciones que no son de Frescos ('+inf.codes.join(', ')+')');
   const name=cfile(zi.g,zi.c,zi.n);const w=await (await dir.getFileHandle(name,{create:true})).createWritable();await w.write(d.copy);await w.close();
   const m=(await kv('caps').catch(()=>null))||{};m[target]={date:inf.date,n:d.aoa.length-1,file:name,secs:inf.secs,t:Date.now()};await kv('caps',m);
   renderCap();window.dispatchEvent(new Event('botcaps'));msgAll('✔ '+esc(file.name)+' guardado como <b>Surtidos/'+name+'</b>'+(inf.date?' · '+inf.date:''));
@@ -1297,7 +1303,7 @@ async function rescanCap(){const dir=await surtDir(false);if(!dir)return;const m
  z.ondragover=e=>{e.preventDefault();z.classList.add('over')};z.ondragleave=()=>z.classList.remove('over');
  z.ondrop=e=>{e.preventDefault();z.classList.remove('over');[...e.dataTransfer.files].forEach(f=>loadCap(f,null))}}
 const listCaps=async()=>{const m=(await kv('caps').catch(()=>null))||{};const L=[];
- for(const g of CAPZ)for(const [c,n] of g.s){const z=m[czid(g,c)];if(z)L.push({file:z.file,label:c==='*'?'Inventario General':c+' · '+n,date:z.date,n:z.n})}return L};
+ for(const g of CAPZ)for(const [c,n] of g.s){const z=m[czid(g,c)];if(z)L.push({file:z.file,label:c==='*'?'Inventario General':c==='F'?'Frescos':c.replace(',',' y ')+' · '+n,date:z.date,n:z.n})}return L};
 window.BOT={listCaps,getCap:f=>getSurt(f),listSurts,getSurt,savedSurt,surtDir,photosFor,photoCache,photoURL,ean13svg,id10:id=>id?String(id).slice(-10).padStart(10,'0'):''};
 $('bprint').onclick=()=>printRep(false);
 $('bprinti').onclick=()=>printRep(true);
