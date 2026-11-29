@@ -28,11 +28,14 @@ body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;background:var(--bg);c
 .sgr{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
 .sz{border:1.5px dashed #c5cde0;border-radius:10px;padding:8px 10px;cursor:pointer;font-size:12px;background:#fff;transition:.15s;position:relative}
 .sz:hover,.sz.over{border-color:var(--pri);background:#eef3ff}.sz.ok{border-style:solid;border-color:var(--grn);background:#f0fdf4}.sz.err{border-color:var(--red);background:#fef2f2}
+.szw{grid-column:1/-1}
 .sz b{display:block;font-size:12.5px;color:var(--ink)}.sz .st{color:var(--mut);font-size:11px;margin-top:2px;min-height:14px}.sz.ok .st{color:#15803d}
 .sz .bar2{height:4px;background:#e3e8f3;border-radius:3px;overflow:hidden;margin-top:4px;display:none}.sz .bar2 i{display:block;height:100%;width:0;background:var(--pri)}
 .spick{display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:10px}.spick select{max-width:100%;padding:7px 10px;border:1px solid var(--bd);border-radius:8px;font-size:13px;background:#fff;cursor:pointer}
 .basew{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap;background:#fff7ed;border:1.5px solid #fdba74;color:#7c2d12;border-radius:14px;padding:14px 18px;margin-bottom:20px}.basew.hidden{display:none}.basew b{display:block;font-size:15px}.basew span{font-size:13px}
 .bcz{margin-top:12px;padding:12px;cursor:pointer}.bcz .fn{margin-top:4px}
+.hb2{background:rgba(255,255,255,.95);color:#1e40af;margin-right:8px;padding:8px 12px;font-size:13px}
+@media (max-width:760px){.hb2{display:none!important}}
 .tile{position:relative}.tile .ver .pop{display:none;position:absolute;top:24px;right:0;width:250px;background:#1d2433;color:#fff;text-align:left;font-weight:400;font-size:12px;border-radius:10px;padding:10px 12px;box-shadow:0 10px 24px rgba(0,0,0,.25);z-index:5;cursor:default}
 .tile .ver .pop b{display:block;margin-bottom:6px}.tile .ver .pop i{display:block;font-style:normal;padding:2px 0 2px 12px;position:relative}.tile .ver .pop i:before{content:'•';position:absolute;left:0}
 .tile .ver:hover .pop{display:block}
@@ -260,7 +263,8 @@ tr.nf td{color:var(--mut);background:#fff7f7}
 <button id="home" class="hbtn" title="Volver al menú" style="display:none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg></button>
 <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M12 10v7M8.5 13.5h7"/></svg>
 <div><h1 id="htitle">Botiquín Todo en Uno Carrefour</h1><span id="hsub">Herramientas de tienda</span></div>
-<button id="cfg" class="hbtn" title="Configuración" style="margin-left:auto"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+<button class="btn hb2" id="hsur" style="margin-left:auto">📦 Cargar surtidos</button><button class="btn hb2" id="hcap">📋 Cargar Capturas Inventarios</button>
+<button id="cfg" class="hbtn" title="Configuración" style="margin-left:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
 <button class="btn" id="obal" style="margin-left:auto;display:none;background:#fff;color:#1e40af">🏷 Balizas Palets</button>
 <button class="btn" id="reload" style="margin-left:10px;display:none;background:#fff;color:#1e40af">📂 Cargar documentos</button>
 </header>
@@ -270,9 +274,6 @@ tr.nf td{color:var(--mut);background:#fff7f7}
  <p class="info" id="cfgfoto">Sin carpeta: elige una vez <b>T:\!RafaBazar\Botiquín Carrefour</b>.</p>
  <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="cfgpick">📁 Elegir carpeta del Botiquín</button></div>
  <p class="info">Dentro se usan las carpetas <b>Foto</b> (fotos de artículos, ID.jpg) y <b>Surtidos</b> (copias optimizadas). Se crean solas si no existen.</p>
- <div class="f" style="color:var(--ink);font-size:14px;font-weight:600;margin-top:16px">Surtidos por sección</div>
- <div class="zone sall" id="sall"><b>⬇ Arrastra aquí uno o varios Report_Surtido</b><div class="fn">Se colocan solos en su sección según su «Código Sección». También puedes pulsar en cada sección.</div><input type="file" accept=".xlsx,.xls" multiple></div>
- <div id="sgrid"></div>
  <div class="f" style="color:var(--ink);font-size:14px;font-weight:600;margin-top:16px">Reportes online (Reporte Mapeo)</div>
  <div style="display:flex;gap:8px;align-items:center;margin-top:6px"><button class="btn sec" id="cfgtest">Probar conexión</button><span class="info" id="cfgtres" style="margin:0"></span></div>
  <p class="info">Configurado de serie: el móvil y el ordenador comparten los reportes sin hacer nada.</p>
@@ -301,11 +302,24 @@ tr.nf td{color:var(--mut);background:#fff7f7}
   </div>
  </div>
 </div></div>
+<div id="surm" class="modal hidden"><div class="mbox mwide">
+ <h3>📦 Cargar surtidos</h3><p class="info" id="surbase"></p>
+ 
+ <div class="zone sall" id="sall"><b>⬇ Arrastra aquí uno o varios Report_Surtido</b><div class="fn">Se colocan solos en su sección según su «Código Sección». También puedes pulsar en cada sección.</div><input type="file" accept=".xlsx,.xls" multiple></div>
+ <div id="sgrid"></div>
+ <div style="text-align:right;margin-top:14px"><button class="btn sec" data-close="surm">Cerrar</button></div>
+</div></div>
+<div id="capm" class="modal hidden"><div class="mbox mwide">
+ <h3>📋 Cargar Capturas Inventarios</h3><p class="info">Se guarda una copia optimizada en la carpeta <b>Surtidos</b>. Un reporte con varias secciones va a <b>Inventario General</b>.</p>
+ <div class="zone sall" id="call"><b>⬇ Arrastra aquí uno o varios reportes de capturas</b><div class="fn">Se colocan solos según su «Sección Comercial». También puedes pulsar en cada casilla.</div><input type="file" accept=".xlsx,.xls" multiple></div>
+ <div id="cgrid"></div>
+ <div style="text-align:right;margin-top:14px"><button class="btn sec" data-close="capm">Cerrar</button></div>
+</div></div>
 <section id="menu">
  <div id="basew" class="basew hidden"><div><b id="basewt">⚠ Falta seleccionar la carpeta del Botiquín</b><span id="basews">Elígela antes de empezar: ahí se guardan los surtidos y las fotos (T:\!RafaBazar\Botiquín Carrefour).</span></div><button class="btn" id="basewb">📁 Seleccionar carpeta</button></div>
  <div class="grid">
-  <div class="tile" data-go="dif"><span class="ver">v1.6<span class="pop"><b>Novedades v1.6</b><i>Desplegable para elegir un surtido guardado en ⚙</i><i>Carga solo el surtido guardado en la carpeta de fotos, con fecha y secciones</i><i>Solo es obligatorio el documento 1</i><i>Lector rápido de Excel grandes</i><i>Barra de progreso al cargar</i><i>Control del nombre de cada archivo</i><i>Filtro de artículos contados a 0</i><i>PDF con columna Recuento</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg></div><b>Diferencias Inventario</b><small>Cruce de diferencias, surtido y capturas</small></div>
-  <div class="tile" data-go="bus"><span class="ver">v3.4<span class="pop"><b>Novedades v3.4</b><i>Reporte de capturas opcional: cantidad contada y pasillo por EAN</i><i>La copia del surtido se guarda con el nombre de su sección (p. ej. Surtido_30_Bricolaje)</i><i>Botón para ordenar en cada columna</i><i>Desplegable para elegir un surtido guardado en ⚙; fotos en Botiquín/Foto</i><i>El surtido se guarda también en la carpeta de ⚙ y se recupera desde ahí</i><i>Imágenes más grandes en las tarjetas</i><i>Quitada la elección de carpeta del HTML (las fotos van a la carpeta de ⚙)</i><i>El surtido se guarda en el navegador, sin copia en Excel</i><i>Carpeta de fotos configurable (⚙ en el inicio)</i><i>Tarjetas con stock 0 en rojo</i><i>Designación visible en el PDF con imágenes</i><i>Surtido guardado: se puede buscar al abrir</i><i>Secciones del surtido en pantalla</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M8.5 9v4M11 9v4M13.5 9v4"/></svg></div><b>Buscador v2</b><small>Búsqueda de EAN en el surtido</small></div>
+  <div class="tile" data-go="dif"><span class="ver">v1.7<span class="pop"><b>Novedades v1.7</b><i>Desplegable para elegir capturas guardadas</i><i>Desplegable para elegir un surtido guardado en ⚙</i><i>Carga solo el surtido guardado en la carpeta de fotos, con fecha y secciones</i><i>Solo es obligatorio el documento 1</i><i>Lector rápido de Excel grandes</i><i>Barra de progreso al cargar</i><i>Control del nombre de cada archivo</i><i>Filtro de artículos contados a 0</i><i>PDF con columna Recuento</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg></div><b>Diferencias Inventario</b><small>Cruce de diferencias, surtido y capturas</small></div>
+  <div class="tile" data-go="bus"><span class="ver">v3.5<span class="pop"><b>Novedades v3.5</b><i>Desplegable para elegir capturas guardadas</i><i>Reporte de capturas opcional: cantidad contada y pasillo por EAN</i><i>La copia del surtido se guarda con el nombre de su sección (p. ej. Surtido_30_Bricolaje)</i><i>Botón para ordenar en cada columna</i><i>Desplegable para elegir un surtido guardado en ⚙; fotos en Botiquín/Foto</i><i>El surtido se guarda también en la carpeta de ⚙ y se recupera desde ahí</i><i>Imágenes más grandes en las tarjetas</i><i>Quitada la elección de carpeta del HTML (las fotos van a la carpeta de ⚙)</i><i>El surtido se guarda en el navegador, sin copia en Excel</i><i>Carpeta de fotos configurable (⚙ en el inicio)</i><i>Tarjetas con stock 0 en rojo</i><i>Designación visible en el PDF con imágenes</i><i>Surtido guardado: se puede buscar al abrir</i><i>Secciones del surtido en pantalla</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M8.5 9v4M11 9v4M13.5 9v4"/></svg></div><b>Buscador v2</b><small>Búsqueda de EAN en el surtido</small></div>
   <div class="tile" data-go="out"><span class="ver">v2.5<span class="pop"><b>Novedades v2.5</b><i>Balizas: añadir secciones extra de cualquier sector</i><i>Balizas con diseño nuevo y «Palet 1 de N»</i><i>Botón Balizas Palets: etiquetas de palet en PDF, una hoja por palet</i><i>Desplegable para elegir un surtido guardado en ⚙; fotos en Botiquín/Foto</i><i>Si un artículo no está en el surtido, el stock sale de UNIDADES_STOCK del listado</i><i>1ª página con 14 tarjetas: la cabecera ocupa el hueco de una fila</i><i>Carga sola el surtido guardado en la carpeta de fotos, con fecha y secciones</i><i>Se puede analizar solo con el listado (stock de UNIDADES_STOCK)</i><i>16 tarjetas por página desde la 2ª página</i><i>1ª página con 12 tarjetas y cabecera de preparación</i><i>Casillas Nº preparación / Nº pedido y Nº palets total</i><i>Carpeta de fotos configurable (⚙ en el inicio)</i><i>ID y sector/sección en dos líneas</i><i>Casillas Preparado y Controlado</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><b>Listado Outlet</b><small>Artículos outlet por centro con stock y ubicación</small></div>
   <div class="tile" data-go="map"><span class="ver">v2.9<span class="pop"><b>Novedades v2.9</b><i>Avisa si el script de Google no está actualizado para borrar</i><i>Reportes online configurados de serie en todos los dispositivos</i><i>Eliminar reportes del historial (también online)</i><i>Segundo método de conexión para ordenadores con cuenta de Google de empresa</i><i>Conexión con Google más compatible con iPhone (requiere actualizar el script)</i><i>Acepta direcciones de cuentas de empresa y explica el error</i><i>Si no hay conexión, el reporte se guarda y se sube después</i><i>Botón «Probar conexión» en ⚙</i><i>En el móvil la pantalla ya no se amplía al escribir</i><i>Pantalla más limpia para el móvil: todo en un paso</i><i>Generar reporte abajo; al pulsarlo se limpian los campos</i><i>Quitada la ubicación y la lectura del texto</i><i>Generar reporte vacía la lista y lo guarda (online si está configurado)</i><i>Reportes en el ordenador: marcar Hecho e imprimir</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 17h3v4h-3"/></svg></div><b>Reporte Mapeo</b><small>Captura QR de ubicaciones y reporte para chequear</small></div>
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i><i>Compara dos surtidos (.xls o .xlsx)</i><i>Filtros múltiples por sección y familia</i><i>Reportes con imágenes y códigos de barras de lo que tiene una tienda y no la otra</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
@@ -501,6 +515,7 @@ const show=v=>{
  document.getElementById('app-dos').style.display=v==='dos'?'':'none';
  document.getElementById('home').style.display=v==='menu'?'none':'flex';
  document.getElementById('cfg').style.display=v==='menu'?'flex':'none';
+ document.getElementById('hsur').style.display=document.getElementById('hcap').style.display=v==='menu'?'inline-block':'none';
  document.getElementById('htitle').textContent=TT[v][0];document.getElementById('hsub').textContent=TT[v][1];
  document.getElementById('reload').style.visibility=v==='dif'?'visible':'hidden';
  document.getElementById('obal').style.display=v==='out'?'inline-block':'none';
@@ -646,6 +661,16 @@ function surtPicker(zoneEl,onPick){
   try{const file=await BOT.getSurt(f);info.textContent='';onPick(file,label)}catch(x){info.textContent='⚠ '+x.message}sel.value=''};
  setTimeout(fill,300);window.addEventListener('botsurts',fill);
 }
+function capPicker(zoneEl,onPick){
+ const w=document.createElement('div');w.className='spick';w.onclick=e=>e.stopPropagation();
+ w.innerHTML='<select><option value="">📋 Usar unas capturas guardadas…</option></select><span class="info" style="margin:0"></span>';
+ zoneEl.appendChild(w);const sel=w.querySelector('select'),info=w.querySelector('span');
+ const fill=async()=>{if(!window.BOT||!BOT.listCaps)return;const L=await BOT.listCaps().catch(()=>[]);
+  sel.innerHTML='<option value="">'+(L.length?'📋 Usar unas capturas guardadas ('+L.length+')…':'📋 No hay capturas guardadas (cárgalas en el inicio)')+'</option>'+L.map(x=>`<option value="${x.file}">${x.label}${x.date?' · '+x.date:''}${x.n?' · '+x.n+' capt.':''}</option>`).join('');sel.disabled=!L.length};
+ sel.onchange=async()=>{const f=sel.value;if(!f)return;const label=sel.options[sel.selectedIndex].text;info.textContent='Abriendo…';
+  try{const file=await BOT.getCap(f);info.textContent='';onPick(file,label)}catch(x){info.textContent='⚠ '+x.message}sel.value=''};
+ setTimeout(fill,300);window.addEventListener('botcaps',fill);
+}
 /* busca Surtido_optimizado.xlsx en la carpeta de ⚙ y lo carga en una zona */
 async function autoSurtido(el,loadFn){
  if(!window.BOT||!BOT.savedSurt)return;let r;try{r=await BOT.savedSurt(false)}catch(x){return}
@@ -673,6 +698,7 @@ ZONES.forEach((z,i)=>{
  d.ondrop=e=>{e.preventDefault();d.classList.remove('over');e.dataTransfer.files[0]&&load(z,e.dataTransfer.files[0],d)};
  zEl.appendChild(d);
  if(z.k==='sur')surtPicker(d,(f,label)=>load(z,f,d,label));
+ if(z.k==='cap')capPicker(d,(f,label)=>load(z,f,d,label));
 });
 const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim();
 const eanKey=v=>{let s=String(v??'').trim().replace(/\.0+$/,'');return s.replace(/^0+/,'')};
@@ -989,7 +1015,7 @@ let CAP=null;
  const hide=()=>{pb.style.display='none';pt.style.display='none'};
  const wsrcC=document.getElementById('fastsrc').textContent+`
 onmessage=async e=>{const {buf,opts}=e.data;const P=(p,t)=>postMessage({p,t});try{postMessage({aoa:await readTable(buf,opts,P)})}catch(x){postMessage({err:x.message})}};`;
- const load=async f=>{if(!/inventario-/i.test(f.name)){el.querySelector('.fn').textContent='⚠ El nombre debe contener "Inventario-"';return}
+ const load=async(f,saved)=>{if(!saved&&!/inventario-/i.test(f.name)){el.querySelector('.fn').textContent='⚠ El nombre debe contener "Inventario-"';return}
   if(/\.xls$/i.test(f.name))f=new File([f],f.name.replace(/\.xls$/i,'.xlsx'));
   el.classList.add('loading');el.classList.remove('ok');prog(5,'Leyendo…');
   try{const aoa=await new Promise(async(res,rej)=>{const w=new Worker(URL.createObjectURL(new Blob([wsrcC],{type:'text/javascript;charset=utf-8'})));
@@ -997,12 +1023,13 @@ onmessage=async e=>{const {buf,opts}=e.data;const P=(p,t)=>postMessage({p,t});tr
     w.postMessage({buf:await f.arrayBuffer(),opts:{headerKeys:['contador'],keep:['ean','cantidad contada','pasillo','zona','contador','lote']}})});
    const h=aoa[0].map(x=>String(x).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim()),ie=h.indexOf('ean'),ic=h.indexOf('cantidad contada'),ip=h.indexOf('pasillo');
    CAP=new Map();for(let i=1;i<aoa.length;i++){const r=aoa[i],e=ek(r[ie]);if(!e)continue;(CAP.get(e)||CAP.set(e,[]).get(e)).push({cc:+r[ic]||0,pas:String(r[ip]??'').trim()})}
-   el.classList.add('ok');el.querySelector('.fn').textContent='✔ '+f.name+' · '+(aoa.length-1)+' capturas';prog(100,'Completado');setTimeout(hide,600);
+   el.classList.add('ok');el.querySelector('.fn').textContent='✔ '+(saved||f.name)+' · '+(aoa.length-1)+' capturas';prog(100,'Completado');setTimeout(hide,600);
    if(result.length)$('bgo').click();
   }catch(x){hide();el.querySelector('.fn').textContent='⚠ '+x.message}el.classList.remove('loading')};
  el.onclick=()=>inp.click();inp.onclick=e=>e.stopPropagation();inp.onchange=()=>{inp.files[0]&&load(inp.files[0]);inp.value=''};
  el.ondragover=e=>{e.preventDefault();el.classList.add('over')};el.ondragleave=()=>el.classList.remove('over');
- el.ondrop=e=>{e.preventDefault();el.classList.remove('over');e.dataTransfer.files[0]&&load(e.dataTransfer.files[0])}}
+ el.ondrop=e=>{e.preventDefault();el.classList.remove('over');e.dataTransfer.files[0]&&load(e.dataTransfer.files[0])};
+ capPicker(el,(f,label)=>load(f,label))}
 $('bclr').onclick=()=>{$('beans').value='';$('bres').classList.add('hidden')};
 $('bgo').onclick=()=>{
  const codes=$('beans').value.split(/[\s,;]+/).map(s=>s.trim()).filter(Boolean);
@@ -1122,7 +1149,7 @@ async function printRep(withImg){
 /* ---- configuración: carpeta de fotos ---- */
 const cfgShow=async()=>{let f=null;try{f=await kv('basedir')}catch(x){}
  $('cfgfoto').innerHTML=f?'📁 Carpeta del Botiquín: <b>'+f.name+'</b> (Foto y Surtidos dentro)':'Sin carpeta: pulsa el botón y elige una vez <b>T:\\!RafaBazar\\Botiquín Carrefour</b>.';renderSurt()};
-$('cfg').onclick=()=>{$('cfgm').classList.remove('hidden');cfgShow();rescanSurt()};
+$('cfg').onclick=()=>{$('cfgm').classList.remove('hidden');cfgShow()};
 $('cfgclose').onclick=()=>$('cfgm').classList.add('hidden');
 $('cfgtest').onclick=async()=>{
  $('cfgtres').textContent='Probando…';try{await window.BOTMAP_TEST();$('cfgtres').innerHTML='<span style="color:var(--grn)">✔ Conexión correcta</span>';window.dispatchEvent(new Event('botcfg'))}catch(x){$('cfgtres').innerHTML='<span style="color:var(--red)">⚠ '+x.message+'</span>'}};
@@ -1213,7 +1240,65 @@ async function baseCheck(){const w=$('basew');if(!fsOK){w.classList.add('hidden'
 $('basewb').onclick=async()=>{if($('basew').dataset.m==='perm'){try{const h=await kv('basedir');await h.requestPermission({mode:'readwrite'})}catch(x){}baseCheck();rescanSurt()}else{$('cfgpick').click()}};
 const _pick=$('cfgpick').onclick;$('cfgpick').onclick=async e=>{await _pick(e);baseCheck()};
 setTimeout(baseCheck,200);
-window.BOT={listSurts,getSurt,savedSurt,surtDir,photosFor,photoCache,photoURL,ean13svg,id10:id=>id?String(id).slice(-10).padStart(10,'0'):''};
+/* ---- ventanas Cargar surtidos / Cargar capturas ---- */
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).classList.add('hidden'));
+['surm','capm'].forEach(id=>$(id).onclick=e=>{if(e.target.id===id)$(id).classList.add('hidden')});
+const baseNote=async()=>{const b=await kv('basedir').catch(()=>null);$('surbase').innerHTML=b?'📁 Se guardan en <b>'+esc(b.name)+'/Surtidos</b>':'⚠ Antes elige la carpeta del Botiquín en ⚙'};
+$('hsur').onclick=()=>{$('surm').classList.remove('hidden');baseNote();renderSurt();rescanSurt()};
+$('hcap').onclick=()=>{$('capm').classList.remove('hidden');renderCap();rescanCap()};
+/* lector genérico (worker) con copia optimizada opcional */
+const gsrc=document.getElementById('fastsrc').textContent+`
+onmessage=async e=>{const {buf,opts,mk}=e.data;const P=(p,t)=>postMessage({p,t});
+ try{const aoa=await readTable(buf,opts,P);let copy=null;if(mk){P(94,'Generando copia optimizada…');copy=await writeXlsx(aoa)}postMessage({aoa,copy},copy?[copy.buffer]:[])}catch(x){postMessage({err:x.message})}};`;
+function runGen(buf,opts,mk,prog){return new Promise((res,rej)=>{const w=new Worker(URL.createObjectURL(new Blob([gsrc],{type:'text/javascript;charset=utf-8'})));
+ w.onmessage=m=>{const d=m.data;if(d.t){prog&&prog(d.p,d.t+' '+d.p+'%');return}w.terminate();d.err?rej(new Error(d.err)):res(d)};
+ w.onerror=e=>{e.preventDefault&&e.preventDefault();w.terminate();rej(new Error('No se pudo leer el Excel'))};w.postMessage({buf,opts,mk})})}
+/* ---- capturas de inventario por sección ---- */
+const CAPZ=[{"k": "gen", "n": "Inventario General", "s": [["*", "Inventario General (varias secciones)"]]}, {"k": "cbaz", "n": "Bazar", "s": [["32", "Cultura"], ["33", "Deportes Juguetes"], ["34", "Jardín"]]}, {"k": "cele", "n": "Electro", "s": [["40", "Gran Aparato"], ["41", "PAE"], ["42", "Fotografía"], ["43", "Sonido"], ["44", "Imagen"], ["45", "Ofimática"]]}];
+const COPTS={headerKeys:['contador'],keep:['fecha','seccion comercial','zona','pasillo','lote','ean','designacion articulo','contador','cantidad contada']};
+const czid=(g,c)=>g.k+'_'+(c==='*'?'all':c);
+const cfile=(g,c,n)=>c==='*'?'Capturas_Inventario_General.xlsx':'Capturas_'+c+'_'+n.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9]+/g,'_')+'.xlsx';
+const czone=id=>{for(const g of CAPZ)for(const [c,n] of g.s)if(czid(g,c)===id)return {g,c,n};return null};
+function capInfo(aoa){const h=aoa[0].map(x=>String(x).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim());
+ const si=h.indexOf('seccion comercial'),fi=h.indexOf('fecha');const sec=new Map();let date='';
+ for(let i=1;i<aoa.length;i++){const r=aoa[i];const v=String(r[si]??'').trim();const c=(v.match(/^0*(\d+)/)||[])[1];if(c&&!sec.has(c))sec.set(c,v);if(!date&&fi>=0&&r[fi]!=='')date=String(r[fi]).split(' ')[0]}
+ return {codes:[...sec.keys()],secs:[...sec.values()],date}}
+function renderCap(){kv('caps').catch(()=>null).then(m=>{m=m||{};
+ $('cgrid').innerHTML=CAPZ.map(g=>`<div class="sgrp"><h4>${g.n}</h4><div class="sgr">${g.s.map(([c,n])=>{const z=m[czid(g,c)];
+  return `<div class="sz${z?' ok':''}${c==='*'?' szw':''}" data-z="${czid(g,c)}"><b>${c==='*'?'':c+' · '}${n}</b><div class="st">${z?'✔ '+(z.date||'')+' · '+z.n+' capturas'+(c==='*'&&z.secs?'<br>Secciones: '+esc(z.secs.join(', ')):''):'Pulsa o arrastra'}</div><div class="bar2"><i></i></div><input type="file" accept=".xlsx,.xls" style="display:none"></div>`}).join('')}</div></div>`).join('');
+ $('cgrid').querySelectorAll('.sz').forEach(el=>{const inp=el.querySelector('input');
+  el.onclick=()=>inp.click();inp.onclick=e=>e.stopPropagation();inp.onchange=()=>{inp.files[0]&&loadCap(inp.files[0],el.dataset.z);inp.value=''};
+  el.ondragover=e=>{e.preventDefault();el.classList.add('over')};el.ondragleave=()=>el.classList.remove('over');
+  el.ondrop=e=>{e.preventDefault();e.stopPropagation();el.classList.remove('over');e.dataTransfer.files[0]&&loadCap(e.dataTransfer.files[0],el.dataset.z)}})})}
+let capQ=Promise.resolve();
+function loadCap(file,target){capQ=capQ.then(()=>doCap(file,target)).catch(()=>{});return capQ}
+async function doCap(file,target){const msgAll=t=>$('call').querySelector('.fn').innerHTML=t;
+ if(!/inventario/i.test(file.name)){msgAll('⚠ '+esc(file.name)+': el nombre debe contener «Inventario»');return}
+ if(/\.xls$/i.test(file.name))file=new File([file],file.name.replace(/\.xls$/i,'.xlsx'));
+ let el=target?$('cgrid').querySelector(`[data-z="${target}"]`):null;
+ const show=(p,t)=>{if(!el){msgAll(esc(file.name)+' · '+t);return}el.classList.remove('ok','err');const b=el.querySelector('.bar2');b.style.display='block';if(p!=null)b.querySelector('i').style.width=p+'%';el.querySelector('.st').textContent=t};
+ try{const dir=await surtDir();if(!dir)throw new Error('elige antes la carpeta del Botiquín en ⚙');
+  show(5,'Leyendo…');const d=await runGen(await file.arrayBuffer(),COPTS,true,show);const inf=capInfo(d.aoa);
+  if(!target){if(inf.codes.length===1){for(const g of CAPZ)for(const [c] of g.s)if(c===inf.codes[0])target=czid(g,c)}
+   if(!target)target='gen_all';el=$('cgrid').querySelector(`[data-z="${target}"]`)}
+  const zi=czone(target);if(zi.c!=='*'&&inf.codes.length&&!inf.codes.includes(zi.c))throw new Error('el reporte es de la sección '+inf.codes.join(', ')+', no de la '+zi.c);
+  const name=cfile(zi.g,zi.c,zi.n);const w=await (await dir.getFileHandle(name,{create:true})).createWritable();await w.write(d.copy);await w.close();
+  const m=(await kv('caps').catch(()=>null))||{};m[target]={date:inf.date,n:d.aoa.length-1,file:name,secs:inf.secs,t:Date.now()};await kv('caps',m);
+  renderCap();window.dispatchEvent(new Event('botcaps'));msgAll('✔ '+esc(file.name)+' guardado como <b>Surtidos/'+name+'</b>'+(inf.date?' · '+inf.date:''));
+ }catch(x){if(el){el.classList.add('err');el.querySelector('.bar2').style.display='none';el.querySelector('.st').textContent='⚠ '+x.message}msgAll('⚠ '+esc(file.name)+': '+x.message)}}
+async function rescanCap(){const dir=await surtDir(false);if(!dir)return;const m=(await kv('caps').catch(()=>null))||{};const found={};
+ for(const g of CAPZ)for(const [c,n] of g.s){const name=cfile(g,c,n);try{found[czid(g,c)]={f:await (await dir.getFileHandle(name)).getFile(),name}}catch(x){}}
+ for(const id in m)if(!found[id])delete m[id];await kv('caps',m);renderCap();
+ for(const id in found){const {f,name}=found[id];if(m[id]&&m[id].t>=f.lastModified)continue;
+  try{const d=await runGen(await f.arrayBuffer(),COPTS,false);const inf=capInfo(d.aoa);m[id]={date:inf.date,n:d.aoa.length-1,file:name,secs:inf.secs,t:Date.now()};await kv('caps',m);renderCap()}catch(x){}}
+ window.dispatchEvent(new Event('botcaps'))}
+{const z=$('call'),inp=z.querySelector('input');z.onclick=()=>inp.click();inp.onclick=e=>e.stopPropagation();
+ inp.onchange=()=>{[...inp.files].forEach(f=>loadCap(f,null));inp.value=''};
+ z.ondragover=e=>{e.preventDefault();z.classList.add('over')};z.ondragleave=()=>z.classList.remove('over');
+ z.ondrop=e=>{e.preventDefault();z.classList.remove('over');[...e.dataTransfer.files].forEach(f=>loadCap(f,null))}}
+const listCaps=async()=>{const m=(await kv('caps').catch(()=>null))||{};const L=[];
+ for(const g of CAPZ)for(const [c,n] of g.s){const z=m[czid(g,c)];if(z)L.push({file:z.file,label:c==='*'?'Inventario General':c+' · '+n,date:z.date,n:z.n})}return L};
+window.BOT={listCaps,getCap:f=>getSurt(f),listSurts,getSurt,savedSurt,surtDir,photosFor,photoCache,photoURL,ean13svg,id10:id=>id?String(id).slice(-10).padStart(10,'0'):''};
 $('bprint').onclick=()=>printRep(false);
 $('bprinti').onclick=()=>printRep(true);
 })();
