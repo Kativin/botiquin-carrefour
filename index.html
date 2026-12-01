@@ -118,15 +118,19 @@ tr.nf td{color:var(--mut);background:#fff7f7}
 .thead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:4px 0 10px}.thead b{font-size:20px;color:#1e3a8a}.thead span{color:var(--mut);font-size:13px}
 .tblk{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:10px 12px;margin-bottom:12px}.tblk h3{margin:0 0 8px;font-size:15px}
 .tblk.tg h3{color:#15803d}.tblk.tr h3{color:#b91c1c}
-.trow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
-.tcard{position:relative;border:1px solid #e2e8f0;border-radius:12px;padding:8px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:3px}
-.tg .tcard{border-top:4px solid #16a34a}.tr .tcard{border-top:4px solid #dc2626}
-.tpos{position:absolute;top:6px;left:6px;width:22px;height:22px;border-radius:50%;background:#1e3a8a;color:#fff;font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.timg{height:90px;width:100%;display:flex;align-items:center;justify-content:center}.timg img{max-height:90px;max-width:100%;object-fit:contain}
-.tdes{font-weight:700;font-size:12px;min-height:30px;line-height:1.25}.tval{font-size:17px;font-weight:900;color:#0f172a}.tsub{font-size:11px;color:var(--mut)}
-.tid{font:600 11px Consolas,monospace;color:#334155}.tbc{width:100%}.tbc .bc{width:100%;height:30px;display:block}.tbc .bc rect{fill:#000}.tbc .bcn{font:700 9px Consolas,monospace;letter-spacing:1px}
-#printArea .tprint .tblk{break-inside:avoid;padding:2.5mm 3mm;margin-bottom:3mm}#printArea .tprint .timg,#printArea .tprint .timg img{height:26mm;max-height:26mm}
-#printArea .tprint .tcard{-webkit-print-color-adjust:exact;print-color-adjust:exact}#printArea .tprint .tdes{font-size:9.5px;min-height:24px}#printArea .tprint .tval{font-size:13px}
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tgrid .tblk{margin:0}
+.tcol{display:flex;flex-direction:column;gap:6px}
+.tcard{position:relative;border:1px solid #e2e8f0;border-radius:10px;padding:6px 34px 6px 34px;display:grid;grid-template-columns:70px 1fr auto;align-items:center;gap:10px;text-align:left}
+.tg .tcard{border-left:4px solid #16a34a}.tr .tcard{border-left:4px solid #dc2626}
+.tpos{position:absolute;top:50%;left:6px;transform:translateY(-50%);width:22px;height:22px;border-radius:50%;background:#1e3a8a;color:#fff;font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.timg{height:64px;width:70px;display:flex;align-items:center;justify-content:center}.timg img{max-height:64px;max-width:70px;object-fit:contain}
+.tmid{min-width:0}.tdes{font-weight:700;font-size:12.5px;line-height:1.25}.tid{font:600 11px Consolas,monospace;color:#334155;margin:2px 0}
+.tbc{width:170px;max-width:100%}.tbc .bc{width:100%;height:26px;display:block}.tbc .bc rect{fill:#000}.tbc .bcn{font:700 8.5px Consolas,monospace;letter-spacing:1px;text-align:center}
+.tnum{text-align:right;white-space:nowrap}.tval{font-size:16px;font-weight:900;color:#0f172a}.tsub{font-size:11px;color:var(--mut)}
+.tx{position:absolute;top:6px;right:6px;border:0;background:#fee2e2;color:#b91c1c;border-radius:6px;width:24px;height:24px;cursor:pointer;font-size:12px}.tx:hover{background:#dc2626;color:#fff}
+@media (max-width:900px){.tgrid{grid-template-columns:1fr}}
+#printArea .tprint .tblk{break-inside:avoid;padding:2.5mm 3mm}#printArea .tprint .tx{display:none}#printArea .tprint .tcard{padding:1.5mm 2mm 1.5mm 8mm;grid-template-columns:18mm 1fr auto}#printArea .tprint .timg,#printArea .tprint .timg img{height:17mm;max-height:17mm;width:18mm;max-width:18mm}#printArea .tprint .tbc{width:36mm}
+#printArea .tprint .tcard{-webkit-print-color-adjust:exact;print-color-adjust:exact}#printArea .tprint .tdes{font-size:9px}#printArea .tprint .tval{font-size:12px}#printArea .tprint .tgrid{gap:3mm}
 .fov{position:absolute;overflow:visible}
 .ftab{background:#fff;box-sizing:border-box;font-family:"Segoe UI",Arial,sans-serif;color:#0f172a}
 .ftab table{width:100%;height:100%;border-collapse:collapse;table-layout:fixed;font-size:inherit}.ftab td{font-size:inherit}
@@ -347,7 +351,7 @@ tr.nf td{color:var(--mut);background:#fff7f7}
   <div class="tile" data-go="map"><span class="ver">v2.9<span class="pop"><b>Novedades v2.9</b><i>Avisa si el script de Google no está actualizado para borrar</i><i>Reportes online configurados de serie en todos los dispositivos</i><i>Eliminar reportes del historial (también online)</i><i>Segundo método de conexión para ordenadores con cuenta de Google de empresa</i><i>Conexión con Google más compatible con iPhone (requiere actualizar el script)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 17h3v4h-3"/></svg></div><b>Reporte Mapeo</b><small>Captura QR de ubicaciones y reporte para chequear</small></div>
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
   <div class="tile" data-go="dos"><span class="ver">v2.1<span class="pop"><b>Novedades v2.1</b><i>Dossier completo: todas las páginas, con las tablas sustituidas por las rehechas</i><i>Tablas rehechas: foto, código de barras grande, artículo, precios, stock y ubicación</i><i>Opción de ver el PDF original con los códigos</i><i>Códigos de barras justo sobre el EAN y stock en una columna alineada</i><i>Lee los EAN de un PDF (también dentro de imágenes)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 12v6M11 12v6M12.5 12v6M14.5 12v6M16 12v6"/></svg></div><b>Dossier con Stock</b><small>Códigos de barras y stock sobre un PDF</small></div>
-  <div class="tile" data-go="top"><span class="ver">v1.0<span class="pop"><b>Novedades v1.0</b><i>Top 5 y Flop 5 por importe y por unidades</i><i>Filtros de sección y familias (varias)</i><i>Reporte con imágenes y códigos de barras</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg></div><b>TOP Ventas</b><small>Top y Flop 5 por importe y unidades</small></div>
+  <div class="tile" data-go="top"><span class="ver">v1.1<span class="pop"><b>Novedades v1.1</b><i>Listas en vertical: Top y Flop lado a lado</i><i>✕ en cada artículo para quitarlo y que entre el siguiente</i><i>Top 5 y Flop 5 por importe y por unidades</i><i>Filtros de sección y familias (varias)</i><i>Reporte con imágenes y códigos de barras</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg></div><b>TOP Ventas</b><small>Top y Flop 5 por importe y unidades</small></div>
  </div>
 </section>
 <main id="app-dif" style="display:none">
@@ -2019,7 +2023,7 @@ async function load(f){if(/\.xls$/i.test(f.name))f=new File([f],f.name.replace(/
   $('tsec').textContent=secs.join(', ')||'—';
   const sc=[...new Set(ROWS.map(r=>r.scc).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es'));
   $('tsel').innerHTML='<option value="">Todas las secciones</option>'+sc.map(x=>`<option>${esc(x)}</option>`).join('');
-  FAM=new Set();fillFam();
+  FAM=new Set();Object.values(EX).forEach(x=>x.clear());fillFam();
   el.classList.add('ok');el.querySelector('.fn').textContent='✔ '+f.name+' · '+ROWS.length+' artículos';prog(100,'Completado');setTimeout(hide,600);
   $('tload').classList.add('hidden');$('tres').classList.remove('hidden');render();
  }catch(x){hide();el.querySelector('.fn').textContent='⚠ '+x.message}el.classList.remove('loading')}
@@ -2037,24 +2041,30 @@ function fillFam(){const s=$('tsel').value;const L=[...new Set(ROWS.filter(r=>!s
  p.querySelectorAll('[data-a]').forEach(a=>a.onclick=()=>{FAM=new Set(a.dataset.a==='1'?L:[]);p.querySelectorAll('input').forEach(x=>x.checked=FAM.has(x.value));b.textContent=lab()+' ▾';render()})}
 document.addEventListener('click',()=>{const p=$('tfam')&&$('tfam').querySelector('.msp');p&&p.classList.add('hidden')});
 $('tsel').onchange=()=>{fillFam();render()};
+
 $('tback').onclick=()=>{$('tres').classList.add('hidden');$('tload').classList.remove('hidden')};
 const eur=n=>n.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2})+' €';
 const num=n=>n.toLocaleString('es-ES',{maximumFractionDigits:2});
 const pn=id=>{const t=String(parseInt(id,10)||'');return /1000$/.test(t)?t.slice(0,-4):t};
-function block(title,cls,list,k){
- return `<div class="tblk ${cls}"><h3>${title}</h3><div class="trow">${list.map((r,i)=>`<div class="tcard"><span class="tpos">${i+1}</span>
+const EX={ti:new Set(),fi:new Set(),tu:new Set(),fu:new Set()}; // artículos quitados con ✕ en cada bloque
+function block(title,cls,list,k,key){
+ return `<div class="tblk ${cls}"><h3>${title}</h3><div class="tcol">${list.map((r,i)=>`<div class="tcard"><span class="tpos">${i+1}</span>
   <div class="timg"><img src="${window.BOT.photoURL(pn(r.id))}" data-n="${pn(r.id)}" onerror="this.style.visibility='hidden'"></div>
-  <div class="tdes">${esc(r.des)}</div><div class="tval">${k==='imp'?eur(r.imp):num(r.uds)+' '+(/^c\/?u$/i.test(String(r.um||''))||!r.um?'uds':esc(String(r.um).toLowerCase()))}</div>
-  <div class="tsub">${k==='imp'?num(r.uds)+' uds':eur(r.imp)}</div><div class="tid">ID ${esc(r.id)}</div><div class="tbc">${window.BOT.ean13svg(r.ean)}</div></div>`).join('')||'<div class="info">Sin datos</div>'}</div></div>`}
+  <div class="tmid"><div class="tdes">${esc(r.des)}</div><div class="tid">ID ${esc(r.id)}</div><div class="tbc">${window.BOT.ean13svg(r.ean)}</div></div>
+  <div class="tnum"><div class="tval">${k==='imp'?eur(r.imp):num(r.uds)+' '+(/^c\/?u$/i.test(String(r.um||''))||!r.um?'uds':esc(String(r.um).toLowerCase()))}</div><div class="tsub">${k==='imp'?num(r.uds)+' uds':eur(r.imp)}</div></div>
+  <button class="tx" data-k="${key}" data-id="${esc(r.id)}" title="Quitar y cargar el siguiente">✕</button></div>`).join('')||'<div class="info">Sin datos</div>'}</div></div>`}
 function sel(){const s=$('tsel').value;return ROWS.filter(r=>(!s||r.scc===s)&&(!FAM.size||FAM.has(r.fam)))}
-function render(){const v=sel();
- const byI=[...v].sort((a,b)=>b.imp-a.imp||b.uds-a.uds),byU=[...v].sort((a,b)=>b.uds-a.uds||b.imp-a.imp);
- const fI=v.filter(r=>r.imp>0).sort((a,b)=>a.imp-b.imp||a.uds-b.uds),fU=v.filter(r=>r.uds>0).sort((a,b)=>a.uds-b.uds||a.imp-b.imp);
+function render(){const v=sel(),f=key=>r=>!EX[key].has(r.id);
+ const byI=v.filter(f('ti')).sort((a,b)=>b.imp-a.imp||b.uds-a.uds),byU=v.filter(f('tu')).sort((a,b)=>b.uds-a.uds||b.imp-a.imp);
+ const fI=v.filter(r=>r.imp>0).filter(f('fi')).sort((a,b)=>a.imp-b.imp||a.uds-b.uds),fU=v.filter(r=>r.uds>0).filter(f('fu')).sort((a,b)=>a.uds-b.uds||a.imp-b.imp);
  const ctx=[$('tsec').textContent,$('tsel').value||'Todas las secciones',FAM.size?[...FAM].join(', '):'Todas las familias'].join(' · ');
- $('tcnt').textContent=v.length+' artículos · '+eur(v.reduce((a,r)=>a+r.imp,0))+' · '+num(v.reduce((a,r)=>a+r.uds,0))+' uds';
- $('tout').innerHTML=`<div class="thead"><b>TOP Ventas</b><span>${esc(ctx)}</span></div>`+
-  block('🏆 Top 5 por importe (venta con impuesto)','tg',byI.slice(0,5),'imp')+block('🏆 Top 5 por unidades vendidas','tg',byU.slice(0,5),'uds')+
-  block('📉 Flop 5 por importe','tr',fI.slice(0,5),'imp')+block('📉 Flop 5 por unidades vendidas','tr',fU.slice(0,5),'uds');
+ const nx=Object.values(EX).reduce((a,x)=>a+x.size,0);
+ $('tcnt').innerHTML=v.length+' artículos · '+eur(v.reduce((a,r)=>a+r.imp,0))+' · '+num(v.reduce((a,r)=>a+r.uds,0))+' uds'+(nx?` · ${nx} quitados <a href="#" id="txr">restaurar</a>`:'');
+ $('tout').innerHTML=`<div class="thead"><b>TOP Ventas</b><span>${esc(ctx)}</span></div><div class="tgrid">`+
+  block('🏆 Top 5 por importe','tg',byI.slice(0,5),'imp','ti')+block('📉 Flop 5 por importe','tr',fI.slice(0,5),'imp','fi')+
+  block('🏆 Top 5 por unidades','tg',byU.slice(0,5),'uds','tu')+block('📉 Flop 5 por unidades','tr',fU.slice(0,5),'uds','fu')+'</div>';
+ $('tout').querySelectorAll('.tx').forEach(b=>b.onclick=()=>{EX[b.dataset.k].add(b.dataset.id);render()});
+ const xr=$('txr');if(xr)xr.onclick=e=>{e.preventDefault();Object.values(EX).forEach(x=>x.clear());render()};
  window.BOT.photosFor([...new Set([...byI.slice(0,5),...byU.slice(0,5),...fI.slice(0,5),...fU.slice(0,5)].map(r=>pn(r.id)))],(n,u)=>document.querySelectorAll(`#tout img[data-n="${n}"]`).forEach(i=>{if(i.src!==u)i.src=u})).catch(()=>{});
 }
 $('tprint').onclick=async()=>{$('pgsz').textContent='@media print{@page{size:A4 portrait;margin:8mm}}';$('printArea').innerHTML='<div class="tprint">'+$('tout').innerHTML+'</div>';
