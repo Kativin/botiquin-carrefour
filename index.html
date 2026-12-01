@@ -129,8 +129,8 @@ tr.nf td{color:var(--mut);background:#fff7f7}
 .tnum{text-align:right;white-space:nowrap}.tval{font-size:16px;font-weight:900;color:#0f172a}.tsub{font-size:11px;color:var(--mut)}
 .tx{position:absolute;top:6px;right:6px;border:0;background:#fee2e2;color:#b91c1c;border-radius:6px;width:24px;height:24px;cursor:pointer;font-size:12px}.tx:hover{background:#dc2626;color:#fff}
 @media (max-width:900px){.tgrid{grid-template-columns:1fr}}
-#printArea .tprint .tblk{break-inside:avoid;padding:2.5mm 3mm}#printArea .tprint .tx{display:none}#printArea .tprint .tcard{padding:1.5mm 2mm 1.5mm 8mm;grid-template-columns:18mm 1fr auto}#printArea .tprint .timg,#printArea .tprint .timg img{height:17mm;max-height:17mm;width:18mm;max-width:18mm}#printArea .tprint .tbc{width:36mm}
-#printArea .tprint .tcard{-webkit-print-color-adjust:exact;print-color-adjust:exact}#printArea .tprint .tdes{font-size:9px}#printArea .tprint .tval{font-size:12px}#printArea .tprint .tgrid{gap:3mm}
+#printArea .tprint{break-inside:avoid;page-break-after:avoid}#printArea .tprint .tblk{padding:2.5mm 3mm}#printArea .tprint .tx{display:none}#printArea .tprint .tcard{padding:1.5mm 2mm 1.5mm 8mm;grid-template-columns:18mm 1fr auto}#printArea .tprint .timg,#printArea .tprint .timg img{height:17mm;max-height:17mm;width:18mm;max-width:18mm}#printArea .tprint .tbc{width:36mm}
+#printArea .tprint .tcard{-webkit-print-color-adjust:exact;print-color-adjust:exact}#printArea .tprint .tdes{font-size:9px}#printArea .tprint .tval{font-size:12px}#printArea .tprint .tgrid{gap:3mm;grid-template-columns:1fr 1fr}
 .fov{position:absolute;overflow:visible}
 .ftab{background:#fff;box-sizing:border-box;font-family:"Segoe UI",Arial,sans-serif;color:#0f172a}
 .ftab table{width:100%;height:100%;border-collapse:collapse;table-layout:fixed;font-size:inherit}.ftab td{font-size:inherit}
@@ -351,7 +351,7 @@ tr.nf td{color:var(--mut);background:#fff7f7}
   <div class="tile" data-go="map"><span class="ver">v2.9<span class="pop"><b>Novedades v2.9</b><i>Avisa si el script de Google no está actualizado para borrar</i><i>Reportes online configurados de serie en todos los dispositivos</i><i>Eliminar reportes del historial (también online)</i><i>Segundo método de conexión para ordenadores con cuenta de Google de empresa</i><i>Conexión con Google más compatible con iPhone (requiere actualizar el script)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 17h3v4h-3"/></svg></div><b>Reporte Mapeo</b><small>Captura QR de ubicaciones y reporte para chequear</small></div>
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
   <div class="tile" data-go="dos"><span class="ver">v2.1<span class="pop"><b>Novedades v2.1</b><i>Dossier completo: todas las páginas, con las tablas sustituidas por las rehechas</i><i>Tablas rehechas: foto, código de barras grande, artículo, precios, stock y ubicación</i><i>Opción de ver el PDF original con los códigos</i><i>Códigos de barras justo sobre el EAN y stock en una columna alineada</i><i>Lee los EAN de un PDF (también dentro de imágenes)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 12v6M11 12v6M12.5 12v6M14.5 12v6M16 12v6"/></svg></div><b>Dossier con Stock</b><small>Códigos de barras y stock sobre un PDF</small></div>
-  <div class="tile" data-go="top"><span class="ver">v1.1<span class="pop"><b>Novedades v1.1</b><i>Listas en vertical: Top y Flop lado a lado</i><i>✕ en cada artículo para quitarlo y que entre el siguiente</i><i>Top 5 y Flop 5 por importe y por unidades</i><i>Filtros de sección y familias (varias)</i><i>Reporte con imágenes y códigos de barras</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg></div><b>TOP Ventas</b><small>Top y Flop 5 por importe y unidades</small></div>
+  <div class="tile" data-go="top"><span class="ver">v1.2<span class="pop"><b>Novedades v1.2</b><i>El reporte impreso se ajusta siempre a una sola página</i><i>Listas en vertical: Top y Flop lado a lado</i><i>✕ en cada artículo para quitarlo y que entre el siguiente</i><i>Top 5 y Flop 5 por importe y por unidades</i><i>Filtros de sección y familias (varias)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg></div><b>TOP Ventas</b><small>Top y Flop 5 por importe y unidades</small></div>
  </div>
 </section>
 <main id="app-dif" style="display:none">
@@ -2067,8 +2067,15 @@ function render(){const v=sel(),f=key=>r=>!EX[key].has(r.id);
  const xr=$('txr');if(xr)xr.onclick=e=>{e.preventDefault();Object.values(EX).forEach(x=>x.clear());render()};
  window.BOT.photosFor([...new Set([...byI.slice(0,5),...byU.slice(0,5),...fI.slice(0,5),...fU.slice(0,5)].map(r=>pn(r.id)))],(n,u)=>document.querySelectorAll(`#tout img[data-n="${n}"]`).forEach(i=>{if(i.src!==u)i.src=u})).catch(()=>{});
 }
-$('tprint').onclick=async()=>{$('pgsz').textContent='@media print{@page{size:A4 portrait;margin:8mm}}';$('printArea').innerHTML='<div class="tprint">'+$('tout').innerHTML+'</div>';
- const imgs=[...$('printArea').querySelectorAll('img')];await Promise.race([Promise.all(imgs.map(i=>i.complete?0:new Promise(r=>{i.onload=i.onerror=r}))),new Promise(r=>setTimeout(r,8000))]);window.print()};
+$('tprint').onclick=async()=>{$('pgsz').textContent='@media print{@page{size:A4 portrait;margin:8mm}}';
+ const pa=$('printArea');pa.innerHTML='<div class="tprint">'+$('tout').innerHTML+'</div>';
+ const imgs=[...pa.querySelectorAll('img')];await Promise.race([Promise.all(imgs.map(i=>i.complete?0:new Promise(r=>{i.onload=i.onerror=r}))),new Promise(r=>setTimeout(r,8000))]);
+ // Ajustar a una sola página A4 (194×281 mm útiles): medir fuera de pantalla y reducir con zoom si no cabe
+ const mm=96/25.4,tp=pa.firstChild;tp.style.zoom='';
+ const prev=pa.getAttribute('style')||'';pa.setAttribute('style','display:block;position:fixed;left:-10000px;top:0;width:'+(194*mm)+'px;visibility:hidden');
+ const h=tp.getBoundingClientRect().height,w=tp.scrollWidth;pa.setAttribute('style',prev);
+ const z=Math.min(1,(262*mm)/h,(194*mm)/w);if(z<1)tp.style.zoom=z.toFixed(3);
+ window.print()};
 })();
 </script>
 </body>
