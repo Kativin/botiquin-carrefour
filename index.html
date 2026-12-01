@@ -572,7 +572,7 @@ const show=v=>{
  document.getElementById('app-dos').style.display=v==='dos'?'':'none';
  document.getElementById('app-top').style.display=v==='top'?'':'none';
  document.getElementById('home').style.display=v==='menu'?'none':'flex';
- document.getElementById('cfg').style.display=v==='menu'?'flex':'none';
+ document.getElementById('cfg').style.display=document.getElementById('lockb').style.display=v==='menu'?'flex':'none';
  document.getElementById('hsur').style.display=document.getElementById('hcap').style.display=v==='menu'?'inline-block':'none';
  document.getElementById('htitle').textContent=TT[v][0];document.getElementById('hsub').textContent=TT[v][1];
  document.getElementById('reload').style.visibility=v==='dif'?'visible':'hidden';
@@ -581,19 +581,20 @@ const show=v=>{
  document.title=v==='menu'?TT.menu[0]:TT[v][0]+' · Botiquín';
  window.scrollTo(0,0);
 };
+{const G=id=>document.getElementById(id);
 const UNL=()=>document.body.classList.contains('unl');
 const setUnl=v=>{document.body.classList.toggle('unl',v);try{v?localStorage.setItem('botUnl','1'):localStorage.removeItem('botUnl')}catch(e){}
- $('lockb').classList.toggle('on',v);$('lockb').title=v?'Bloquear apps':'Desbloquear apps';$('lockp').setAttribute('d',v?'M8 11V7a4 4 0 0 1 7.5-2':'M8 11V7a4 4 0 0 1 8 0v4')};
+ G('lockb').classList.toggle('on',v);G('lockb').title=v?'Bloquear apps':'Desbloquear apps';G('lockp').setAttribute('d',v?'M8 11V7a4 4 0 0 1 7.5-2':'M8 11V7a4 4 0 0 1 8 0v4')};
 let pinGo=null;
-const askPin=go=>{pinGo=go;$('pini').value='';$('pine').textContent='';$('pinm').classList.remove('hidden');setTimeout(()=>$('pini').focus(),50)};
-const pinOk=()=>{if($('pini').value==='0202'){setUnl(true);$('pinm').classList.add('hidden');if(pinGo)openTile(pinGo)}else{$('pine').textContent='Código incorrecto';$('pini').value='';$('pini').focus()}};
+const askPin=go=>{pinGo=go;G('pini').value='';G('pine').textContent='';G('pinm').classList.remove('hidden');setTimeout(()=>G('pini').focus(),50)};
+const pinOk=()=>{if(G('pini').value==='0202'){setUnl(true);G('pinm').classList.add('hidden');if(pinGo)openTile(pinGo)}else{G('pine').textContent='Código incorrecto';G('pini').value='';G('pini').focus()}};
 const openTile=t=>{if(t.dataset.soon){alert(t.querySelector('b').textContent+': próximamente');return}show(t.dataset.go)};
 document.querySelectorAll('.tile[data-go]').forEach(t=>t.onclick=()=>{if(t.classList.contains('locked')&&!UNL())askPin(t);else openTile(t)});
-$('lockb').onclick=()=>UNL()?setUnl(false):askPin(null);
-$('pino').onclick=pinOk;$('pini').onkeydown=e=>{if(e.key==='Enter')pinOk()};$('pini').oninput=()=>{if($('pini').value.length===4)pinOk()};
-$('pinc').onclick=()=>$('pinm').classList.add('hidden');$('pinm').onclick=e=>{if(e.target.id==='pinm')$('pinm').classList.add('hidden')};
+G('lockb').onclick=()=>UNL()?setUnl(false):askPin(null);
+G('pino').onclick=pinOk;G('pini').onkeydown=e=>{if(e.key==='Enter')pinOk()};G('pini').oninput=()=>{if(G('pini').value.length===4)pinOk()};
+G('pinc').onclick=()=>G('pinm').classList.add('hidden');G('pinm').onclick=e=>{if(e.target.id==='pinm')G('pinm').classList.add('hidden')};
 try{setUnl(localStorage.getItem('botUnl')==='1')}catch(e){}
-document.querySelectorAll('.tile .ver').forEach(v=>v.onclick=e=>e.stopPropagation());
+}document.querySelectorAll('.tile .ver').forEach(v=>v.onclick=e=>e.stopPropagation());
 document.getElementById('home').onclick=()=>show('menu');
 </script>
 
