@@ -282,6 +282,9 @@ tr.nf td{color:var(--mut);background:#fff7f7}
  #printArea h2.ch{font-size:10px;margin:0 0 2mm}
  #printArea .pc,#printArea .pc *{break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+.tile.locked{filter:grayscale(1);opacity:.45}.tile.locked::after{content:"🔒";position:absolute;top:10px;left:12px;font-size:16px}
+body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content:none}
+#lockb.on{background:rgba(255,255,255,.25)}
 </style>
 </head>
 <body>
@@ -290,11 +293,17 @@ tr.nf td{color:var(--mut);background:#fff7f7}
 <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M12 10v7M8.5 13.5h7"/></svg>
 <div><h1 id="htitle">Botiquín Todo en Uno Carrefour</h1><span id="hsub">Herramientas de tienda</span></div>
 <button class="btn hb2" id="hsur" style="margin-left:auto">📦 Cargar surtidos</button><button class="btn hb2" id="hcap">📋 Cargar Capturas Inventarios</button>
-<button id="cfg" class="hbtn" title="Configuración" style="margin-left:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+<button id="cfg" class="hbtn" title="Configuración" style="margin-left:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button><button id="lockb" class="hbtn" title="Desbloquear apps" style="margin-left:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path id="lockp" d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></button>
 <button class="btn hb3" id="bprint" style="margin-left:auto;display:none">🖨 Reporte PDF</button><button class="btn hb3" id="bprinti" style="display:none">🖼 Reporte con imágenes</button>
 <button class="btn" id="obal" style="margin-left:auto;display:none;background:#fff;color:#1e40af">🏷 Balizas Palets</button>
 <button class="btn" id="reload" style="margin-left:10px;display:none;background:#fff;color:#1e40af">📂 Cargar documentos</button>
 </header>
+<div id="pinm" class="modal hidden"><div class="mbox" style="max-width:320px;text-align:center">
+ <h3>🔒 Introduce el código</h3><p class="info">Código de 4 dígitos para desbloquear las apps sombreadas</p>
+ <input id="pini" type="password" inputmode="numeric" maxlength="4" autocomplete="off" style="font-size:30px;letter-spacing:14px;text-align:center;width:170px;padding:8px;border:1px solid var(--bd);border-radius:10px">
+ <div id="pine" style="color:#dc2626;font-weight:700;min-height:22px;margin-top:6px"></div>
+ <div style="display:flex;gap:8px;justify-content:center"><button class="btn sec" id="pinc">Cancelar</button><button class="btn" id="pino">Desbloquear</button></div>
+</div></div>
 <div id="cfgm" class="modal hidden"><div class="mbox mwide">
  <h3>⚙ Configuración</h3>
  <div class="f" style="color:var(--ink);font-size:14px;font-weight:600">Carpeta del Botiquín</div>
@@ -352,6 +361,7 @@ tr.nf td{color:var(--mut);background:#fff7f7}
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
   <div class="tile" data-go="dos"><span class="ver">v2.1<span class="pop"><b>Novedades v2.1</b><i>Dossier completo: todas las páginas, con las tablas sustituidas por las rehechas</i><i>Tablas rehechas: foto, código de barras grande, artículo, precios, stock y ubicación</i><i>Opción de ver el PDF original con los códigos</i><i>Códigos de barras justo sobre el EAN y stock en una columna alineada</i><i>Lee los EAN de un PDF (también dentro de imágenes)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 12v6M11 12v6M12.5 12v6M14.5 12v6M16 12v6"/></svg></div><b>Dossier con Stock</b><small>Códigos de barras y stock sobre un PDF</small></div>
   <div class="tile" data-go="top"><span class="ver">v1.3<span class="pop"><b>Novedades v1.3</b><i>Reporte impreso: todas las fichas alineadas y del mismo tamaño</i><i>El reporte impreso se ajusta siempre a una sola página</i><i>Listas en vertical: Top y Flop lado a lado</i><i>✕ en cada artículo para quitarlo y que entre el siguiente</i><i>Top 5 y Flop 5 por importe y por unidades</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg></div><b>TOP Ventas</b><small>Top y Flop 5 por importe y unidades</small></div>
+  <div class="tile locked" data-go="tkt" data-soon="1"><span class="ver">v0.1<span class="pop"><b>Novedades v0.1</b><i>Nueva app en preparación</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h14v18l-2.3-1.5L14.3 21 12 19.5 9.7 21l-2.4-1.5L5 21z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/></svg></div><b>Creador Ticket</b><small>Crear tickets</small></div>
  </div>
 </section>
 <main id="app-dif" style="display:none">
@@ -571,7 +581,18 @@ const show=v=>{
  document.title=v==='menu'?TT.menu[0]:TT[v][0]+' · Botiquín';
  window.scrollTo(0,0);
 };
-document.querySelectorAll('.tile[data-go]').forEach(t=>t.onclick=()=>show(t.dataset.go));
+const UNL=()=>document.body.classList.contains('unl');
+const setUnl=v=>{document.body.classList.toggle('unl',v);try{v?localStorage.setItem('botUnl','1'):localStorage.removeItem('botUnl')}catch(e){}
+ $('lockb').classList.toggle('on',v);$('lockb').title=v?'Bloquear apps':'Desbloquear apps';$('lockp').setAttribute('d',v?'M8 11V7a4 4 0 0 1 7.5-2':'M8 11V7a4 4 0 0 1 8 0v4')};
+let pinGo=null;
+const askPin=go=>{pinGo=go;$('pini').value='';$('pine').textContent='';$('pinm').classList.remove('hidden');setTimeout(()=>$('pini').focus(),50)};
+const pinOk=()=>{if($('pini').value==='0202'){setUnl(true);$('pinm').classList.add('hidden');if(pinGo)openTile(pinGo)}else{$('pine').textContent='Código incorrecto';$('pini').value='';$('pini').focus()}};
+const openTile=t=>{if(t.dataset.soon){alert(t.querySelector('b').textContent+': próximamente');return}show(t.dataset.go)};
+document.querySelectorAll('.tile[data-go]').forEach(t=>t.onclick=()=>{if(t.classList.contains('locked')&&!UNL())askPin(t);else openTile(t)});
+$('lockb').onclick=()=>UNL()?setUnl(false):askPin(null);
+$('pino').onclick=pinOk;$('pini').onkeydown=e=>{if(e.key==='Enter')pinOk()};$('pini').oninput=()=>{if($('pini').value.length===4)pinOk()};
+$('pinc').onclick=()=>$('pinm').classList.add('hidden');$('pinm').onclick=e=>{if(e.target.id==='pinm')$('pinm').classList.add('hidden')};
+try{setUnl(localStorage.getItem('botUnl')==='1')}catch(e){}
 document.querySelectorAll('.tile .ver').forEach(v=>v.onclick=e=>e.stopPropagation());
 document.getElementById('home').onclick=()=>show('menu');
 </script>
