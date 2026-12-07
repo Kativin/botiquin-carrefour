@@ -291,6 +291,8 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
 .tkprev{display:flex;justify-content:center;background:#e5e7eb;border-radius:12px;padding:20px}
 #ktk{background:#fff;margin:0;padding:14px 12px 18px;font:13px/1.32 "DejaVu Sans Mono","Lucida Console",Consolas,"Courier New",monospace;color:#111;box-shadow:0 2px 10px rgba(0,0,0,.18);white-space:pre}
 @media (max-width:900px){.tkwrap{grid-template-columns:1fr}}
+#printArea .tkp{display:flex;justify-content:center}#printArea .tkp pre{margin:0;font:9.4pt/1.3 "DejaVu Sans Mono","Lucida Console",Consolas,"Courier New",monospace;color:#000;white-space:pre}
+.tkwrap{padding-top:12px}.tkprev{padding:12px}
 </style>
 </head>
 <body>
@@ -367,7 +369,7 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
   <div class="tile" data-go="dos"><span class="ver">v2.1<span class="pop"><b>Novedades v2.1</b><i>Dossier completo: todas las páginas, con las tablas sustituidas por las rehechas</i><i>Tablas rehechas: foto, código de barras grande, artículo, precios, stock y ubicación</i><i>Opción de ver el PDF original con los códigos</i><i>Códigos de barras justo sobre el EAN y stock en una columna alineada</i><i>Lee los EAN de un PDF (también dentro de imágenes)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 12v6M11 12v6M12.5 12v6M14.5 12v6M16 12v6"/></svg></div><b>Dossier con Stock</b><small>Códigos de barras y stock sobre un PDF</small></div>
   <div class="tile" data-go="top"><span class="ver">v1.3<span class="pop"><b>Novedades v1.3</b><i>Reporte impreso: todas las fichas alineadas y del mismo tamaño</i><i>El reporte impreso se ajusta siempre a una sola página</i><i>Listas en vertical: Top y Flop lado a lado</i><i>✕ en cada artículo para quitarlo y que entre el siguiente</i><i>Top 5 y Flop 5 por importe y por unidades</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg></div><b>TOP Ventas</b><small>Top y Flop 5 por importe y unidades</small></div>
-  <div class="tile locked" data-go="tkt"><span class="ver">v1.0<span class="pop"><b>Novedades v1.0</b><i>Surtido, EAN y fecha; vista previa del ticket duplicado</i><i>Totales e IVA automáticos, datos de pago aleatorios</i><i>Exportar a PDF</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h14v18l-2.3-1.5L14.3 21 12 19.5 9.7 21l-2.4-1.5L5 21z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/></svg></div><b>Creador Ticket</b><small>Crear tickets</small></div>
+  <div class="tile locked" data-go="tkt"><span class="ver">v1.1<span class="pop"><b>Novedades v1.1</b><i>Botón Imprimir en A4</i><i>Vista previa completa en pantalla sin scroll</i><i>Surtido, EAN y fecha; vista previa del ticket duplicado</i><i>Totales e IVA automáticos, datos de pago aleatorios</i><i>Exportar a PDF</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h14v18l-2.3-1.5L14.3 21 12 19.5 9.7 21l-2.4-1.5L5 21z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/></svg></div><b>Creador Ticket</b><small>Crear tickets</small></div>
  </div>
 </section>
 <main id="app-dif" style="display:none">
@@ -574,7 +576,7 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
     <button class="btn sec" id="krnd">🎲 Nuevos datos aleatorios</button>
     <button class="btn sec" id="kclr">🗑 Vaciar ticket</button>
-    <button class="btn" id="kpdf">📄 Guardar PDF</button>
+    <button class="btn" id="kpdf">🖨 Imprimir</button>
    </div>
   </div>
   <div class="tkprev"><pre id="ktk"></pre></div>
@@ -2167,7 +2169,7 @@ function lines(){
  L.push(' C4QRapp',C('El importe de los envases o envoltorios'),C('de plástico está incluido en el precio'),C('final del producto.(Ley 7/2022)'));
  L.push(' NRF: N0132049'+yy+mm+dd+'0000'+r.n4.slice(2),' '+dd+mm+yy+'09240490132'+'0'+r.n4,' VENDEDOR 401 REACTIVIDAD EFCS',C('TICKET ** DUPLICADO'),' '+dd+'/'+mm+'/'+yy+' '+r.hh+':'+r.mi+':'+r.ss+'  0924 049 0132 '+r.n4,' LE ATENDIO :    ELECTRO TARDE');
  return L}
-function render(){$('ktk').textContent=lines().join('\n');
+function render(){$('ktk').textContent=lines().join('\n');setTimeout(()=>typeof fit==='function'&&fit());
  $('klist').innerHTML=ITEMS.map((x,i)=>`<div class="ki"><span>${x.des.replace(/</g,'&lt;')} · <b>${eu(x.pvp)} €</b></span><button data-i="${i}" title="Quitar">✕</button></div>`).join('');
  $('klist').querySelectorAll('button').forEach(b=>b.onclick=()=>{ITEMS.splice(+b.dataset.i,1);render()})}
 const num=v=>{if(typeof v==='number')return v;const t=String(v??'').replace(/[^\d,.-]/g,'');return parseFloat(t.includes(',')?t.replace(/\./g,'').replace(',','.'):t)||0};
@@ -2192,10 +2194,12 @@ const go=()=>{const k=ek($('kean').value.replace(/\D/g,''));if(!k)return;const a
 $('kgo').onclick=go;$('kean').onkeydown=e=>{if(e.key==='Enter'&&!$('kgo').disabled)go()};
 $('kdate').valueAsDate=new Date();$('kdate').onchange=render;
 $('krnd').onclick=()=>{newRnd();render()};$('kclr').onclick=()=>{ITEMS=[];newRnd();render()};
-$('kpdf').onclick=()=>{const L=lines(),{jsPDF}=window.jspdf,fs=8.6,lh=fs*0.3528*1.3,h=L.length*lh+14;
- const doc=new jsPDF({unit:'mm',format:[80,h]});doc.setFont('courier','normal');doc.setFontSize(fs);
- L.forEach((t,i)=>doc.text(t,4,8+i*lh));
- const d=$('kdate').value||'';doc.save('Ticket_'+d+'_'+RND.hh+RND.mi+'.pdf')};
+$('kpdf').onclick=()=>{$('pgsz').textContent='@media print{@page{size:A4 portrait;margin:10mm}}';
+ const pa=$('printArea');pa.innerHTML='<div class="tkp"><pre></pre></div>';pa.querySelector('pre').textContent=lines().join('\n');window.print()};
+// la vista previa se ajusta a la altura de la pantalla, sin scroll
+const fit=()=>{const el=$('ktk');if(!el.offsetParent)return;const n=el.textContent.split('\n').length,top=el.getBoundingClientRect().top+window.scrollY;
+ const av=window.innerHeight-(top-window.scrollY)-24-32-20,fs=Math.max(6,Math.min(13,av/(n*1.32)));el.style.fontSize=fs.toFixed(2)+'px'};
+window.addEventListener('resize',fit);new MutationObserver(fit).observe($('app-tkt'),{attributes:true,attributeFilter:['style']});
 newRnd();render();
 }
 </script>
