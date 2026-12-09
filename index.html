@@ -949,7 +949,7 @@ function filtered(){
  return r;
 }
 const br=s=>String(s).split('\n').join('<br>');
-function render(){$('kpdf').disabled=!ITEMS.length;$('kpdf').title=ITEMS.length?'':'Añade al menos un artículo para imprimir';
+function render(){
  view=filtered();
  const showH=document.getElementById('showhid').checked;
  const vis=view.filter(r=>!hidden.has(r.uid));
@@ -2170,7 +2170,7 @@ function lines(){
  L.push(' C4QRapp',C('El importe de los envases o envoltorios'),C('de plástico está incluido en el precio'),C('final del producto.(Ley 7/2022)'));
  L.push(' NRF: N0132049'+yy+mm+dd+'0000'+r.n4.slice(2),' '+dd+mm+yy+'09240490132'+'0'+r.n4,' VENDEDOR 401 REACTIVIDAD EFCS',C('TICKET ** DUPLICADO'),' '+dd+'/'+mm+'/'+yy+' '+r.hh+':'+r.mi+':'+r.ss+'  0924 049 0132 '+r.n4,' LE ATENDIO :    ELECTRO TARDE');
  return L}
-function render(){$('ktk').textContent=lines().join('\n');setTimeout(()=>typeof fit==='function'&&fit());
+function render(){$('kpdf').disabled=!ITEMS.length;$('kpdf').title=ITEMS.length?'':'Añade al menos un artículo para imprimir';$('ktk').textContent=lines().join('\n');setTimeout(()=>typeof fit==='function'&&fit());
  $('klist').innerHTML=ITEMS.map((x,i)=>`<div class="ki"><span>${x.des.replace(/</g,'&lt;')} · <b>${eu(x.pvp)} €</b></span><button data-i="${i}" title="Quitar">✕</button></div>`).join('');
  $('klist').querySelectorAll('button').forEach(b=>b.onclick=()=>{ITEMS.splice(+b.dataset.i,1);render()})}
 const num=v=>{if(typeof v==='number')return v;const t=String(v??'').replace(/[^\d,.-]/g,'');return parseFloat(t.includes(',')?t.replace(/\./g,'').replace(',','.'):t)||0};
