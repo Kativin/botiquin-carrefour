@@ -286,7 +286,7 @@ tr.nf td{color:var(--mut);background:#fff7f7}
 body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content:none}
 #lockb.on{background:rgba(255,255,255,.25)}
 .tkwrap{display:grid;grid-template-columns:minmax(300px,420px) 1fr;gap:20px;align-items:start;padding:16px}
-.tkform .zone{min-height:0;padding:16px}.kf{display:block;font-weight:700;font-size:13px;margin-top:12px}.kf input{width:100%;box-sizing:border-box;padding:9px;border:1px solid var(--bd);border-radius:8px;font-size:15px;margin-top:4px}
+.tkform .zone{min-height:0;padding:16px}.kf{display:block;font-weight:700;font-size:13px;margin-top:12px}#app-tkt .kf input{padding:9px;border:1px solid var(--bd);border-radius:8px;font-size:15px}.kf input{width:100%;box-sizing:border-box;padding:9px;border:1px solid var(--bd);border-radius:8px;font-size:15px;margin-top:4px}
 #klist .ki{display:flex;justify-content:space-between;align-items:center;gap:8px;border:1px solid #e2e8f0;border-radius:8px;padding:6px 8px;margin-top:6px;font-size:13px}#klist .ki button{border:0;background:#fee2e2;color:#b91c1c;border-radius:6px;width:24px;height:24px;cursor:pointer}
 .tkprev{display:flex;justify-content:center;background:#e5e7eb;border-radius:12px;padding:20px}
 #ktk{background:#fff;margin:0;padding:14px 12px 18px;font:13px/1.32 "DejaVu Sans Mono","Lucida Console",Consolas,"Courier New",monospace;color:#111;box-shadow:0 2px 10px rgba(0,0,0,.18);white-space:pre}
@@ -369,7 +369,7 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
   <div class="tile" data-go="dos"><span class="ver">v2.1<span class="pop"><b>Novedades v2.1</b><i>Dossier completo: todas las páginas, con las tablas sustituidas por las rehechas</i><i>Tablas rehechas: foto, código de barras grande, artículo, precios, stock y ubicación</i><i>Opción de ver el PDF original con los códigos</i><i>Códigos de barras justo sobre el EAN y stock en una columna alineada</i><i>Lee los EAN de un PDF (también dentro de imágenes)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 12v6M11 12v6M12.5 12v6M14.5 12v6M16 12v6"/></svg></div><b>Dossier con Stock</b><small>Códigos de barras y stock sobre un PDF</small></div>
   <div class="tile" data-go="top"><span class="ver">v1.3<span class="pop"><b>Novedades v1.3</b><i>Reporte impreso: todas las fichas alineadas y del mismo tamaño</i><i>El reporte impreso se ajusta siempre a una sola página</i><i>Listas en vertical: Top y Flop lado a lado</i><i>✕ en cada artículo para quitarlo y que entre el siguiente</i><i>Top 5 y Flop 5 por importe y por unidades</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg></div><b>TOP Ventas</b><small>Top y Flop 5 por importe y unidades</small></div>
-  <div class="tile locked" data-go="tkt"><span class="ver">v1.1<span class="pop"><b>Novedades v1.1</b><i>Botón Imprimir en A4</i><i>Vista previa completa en pantalla sin scroll</i><i>Surtido, EAN y fecha; vista previa del ticket duplicado</i><i>Totales e IVA automáticos, datos de pago aleatorios</i><i>Exportar a PDF</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h14v18l-2.3-1.5L14.3 21 12 19.5 9.7 21l-2.4-1.5L5 21z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/></svg></div><b>Creador Ticket</b><small>Crear tickets</small></div>
+  <div class="tile locked" data-go="tkt"><span class="ver">v1.2<span class="pop"><b>Novedades v1.2</b><i>Añadir artículo manual con designación y precio, sin surtido</i><i>Botón Imprimir en A4</i><i>Vista previa completa en pantalla sin scroll</i><i>Surtido, EAN y fecha; vista previa del ticket duplicado</i><i>Totales e IVA automáticos, datos de pago aleatorios</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h14v18l-2.3-1.5L14.3 21 12 19.5 9.7 21l-2.4-1.5L5 21z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/></svg></div><b>Creador Ticket</b><small>Crear tickets</small></div>
  </div>
 </section>
 <main id="app-dif" style="display:none">
@@ -571,6 +571,7 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
    <div class="zone" id="kz"><span class="n">📦</span><h3>Surtido</h3><div class="fn">Elige uno guardado o pulsa / arrastra un REPORT_SURT</div><div class="pb"><i></i></div><div class="pt"></div><input type="file" accept=".xlsx,.xls"></div>
    <label class="kf">EAN<div style="display:flex;gap:6px"><input id="kean" inputmode="numeric" placeholder="Código EAN" autocomplete="off"><button class="btn" id="kgo" disabled>🔍 Buscar</button></div></label>
    <div id="kmsg" class="info"></div>
+   <div class="kf">Añadir artículo manual<div style="display:flex;gap:6px;margin-top:4px"><input id="kmdes" placeholder="Designación" autocomplete="off" style="flex:1;min-width:0"><input id="kmpvp" inputmode="decimal" placeholder="PVP €" autocomplete="off" style="width:90px"><button class="btn" id="kmadd">➕ Añadir</button></div></div>
    <label class="kf">Fecha<input type="date" id="kdate"></label>
    <div id="klist"></div>
    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
@@ -2191,6 +2192,10 @@ surtPicker(z,(f,label)=>load(f,label));
 const go=()=>{const k=ek($('kean').value.replace(/\D/g,''));if(!k)return;const a=IX&&IX[k];
  if(!a){$('kmsg').textContent='⚠ EAN '+$('kean').value+' no está en el surtido';return}
  $('kmsg').textContent='';ITEMS.push(a);newRnd();render();$('kean').value='';$('kean').focus()};
+const addM=()=>{const d=$('kmdes').value.trim().toUpperCase(),v=parseFloat($('kmpvp').value.replace(/\s|€/g,'').replace(',','.'));
+ if(!d){$('kmsg').textContent='⚠ Escribe la designación';$('kmdes').focus();return}if(!(v>0)){$('kmsg').textContent='⚠ Escribe un precio válido';$('kmpvp').focus();return}
+ $('kmsg').textContent='';ITEMS.push({des:d,pvp:Math.round(v*100)/100});newRnd();render();$('kmdes').value=$('kmpvp').value='';$('kmdes').focus()};
+$('kmadd').onclick=addM;$('kmdes').onkeydown=$('kmpvp').onkeydown=e=>{if(e.key==='Enter')addM()};
 $('kgo').onclick=go;$('kean').onkeydown=e=>{if(e.key==='Enter'&&!$('kgo').disabled)go()};
 $('kdate').valueAsDate=new Date();$('kdate').onchange=render;
 $('krnd').onclick=()=>{newRnd();render()};$('kclr').onclick=()=>{ITEMS=[];newRnd();render()};
