@@ -170,7 +170,7 @@ tr.nf td{color:var(--mut);background:#fff7f7}
 .badd{grid-column:1/-1;background:#f8fafc}.badd select{flex:1;padding:7px;border:1px solid var(--bd);border-radius:8px;font-size:14px}
 .badd select.bun{flex:none}.bun{padding:6px 4px;border:1px solid var(--bd);border-radius:8px;font-size:13px;background:#fff}
 .bsr input{width:70px;padding:7px;border:1px solid var(--bd);border-radius:8px;font-size:16px;text-align:center}.bsr em{font-style:normal;color:var(--mut);font-size:12px}
-#printArea .baliza{break-after:page;height:275mm;box-sizing:border-box;display:flex;flex-direction:column;gap:5mm;font-family:"Segoe UI",Arial,sans-serif;color:#0f172a;-webkit-print-color-adjust:exact;print-color-adjust:exact;--c:#2563eb;--l:#eff6ff}
+#printArea .baliza{break-after:page;height:296mm;padding:10mm;box-sizing:border-box;overflow:hidden;display:flex;flex-direction:column;gap:5mm;font-family:"Segoe UI",Arial,sans-serif;color:#0f172a;-webkit-print-color-adjust:exact;print-color-adjust:exact;--c:#2563eb;--l:#eff6ff}
 #printArea .baliza:last-child{break-after:auto}
 #printArea .bzh{background:var(--c)!important;color:#fff;border-radius:6mm;padding:7mm 9mm;display:flex;justify-content:space-between;align-items:center}
 #printArea .bzh small{display:block;font-size:13px;letter-spacing:2px;text-transform:uppercase;opacity:.8}
@@ -1920,7 +1920,7 @@ $('balm').onclick=e=>{if(e.target.id==='balm')$('balm').classList.add('hidden')}
 $('obal').onclick=()=>{$('balm').classList.remove('hidden');renderForm()};
 $('bpdf').onclick=()=>{if(!$('bdest').value){dchk();return}readForm();const L=P.filter(p=>tot(p)>0);if(!L.length){$('bptot').innerHTML='<span style="color:var(--red)">⚠ No hay palets con cajas</span>';return}save();
  const dest=$('bdest').value;
- $('pgsz').textContent='@media print{@page{size:A4 portrait;margin:10mm}}';
+ $('pgsz').textContent='@media print{@page{size:A4 portrait;margin:0}}';// margen 0: sin fecha, título ni URL del navegador
  const COL={pgc:['#16a34a','#f0fdf4'],baz:['#2563eb','#eff6ff'],ele:['#ea580c','#fff7ed'],tex:['#9333ea','#faf5ff']};
  $('printArea').innerHTML=L.map((p,i)=>{const S=SEC[p.sector],c=COL[p.sector];
   return `<div class="baliza" style="--c:${c[0]};--l:${c[1]}">
