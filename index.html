@@ -282,7 +282,8 @@ tr.nf td{color:var(--mut);background:#fff7f7}
  #printArea h2.ch{font-size:10px;margin:0 0 2mm}
  #printArea .pc,#printArea .pc *{break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
-.tile.locked{filter:grayscale(1);opacity:.45}.tile.locked::after{content:"🔒";position:absolute;top:10px;left:12px;font-size:16px}
+.tile.locked{filter:grayscale(1);opacity:.45}body.unl .tile.locked::after{content:none}.tile.locked::after{content:"";display:none;position:absolute;top:10px;left:12px;font-size:16px}
+body:not(.unl) .tile.locked>:not(.hidn){display:none!important}.tile .hidn{display:none}body:not(.unl) .tile.locked .hidn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;flex:1;font-weight:800;font-size:16px;color:#334155}.tile .hidn span{font-size:34px}
 body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content:none}
 #lockb.on{background:rgba(255,255,255,.25)}
 .tkwrap{display:grid;grid-template-columns:minmax(300px,420px) 1fr;gap:20px;align-items:start;padding:16px}
@@ -611,6 +612,7 @@ const show=v=>{
  window.scrollTo(0,0);
 };
 {const G=id=>document.getElementById(id);
+document.querySelectorAll('.tile.locked').forEach(t=>t.insertAdjacentHTML('beforeend','<div class="hidn"><span>🔒</span>App Oculta</div>'));
 const UNL=()=>document.body.classList.contains('unl');
 const setUnl=v=>{document.body.classList.toggle('unl',v);try{v?localStorage.setItem('botUnl','1'):localStorage.removeItem('botUnl')}catch(e){}
  G('lockb').classList.toggle('on',v);G('lockb').title=v?'Bloquear apps':'Desbloquear apps';G('lockp').setAttribute('d',v?'M8 11V7a4 4 0 0 1 7.5-2':'M8 11V7a4 4 0 0 1 8 0v4')};
