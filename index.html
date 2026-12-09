@@ -369,7 +369,7 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
   <div class="tile" data-go="dos"><span class="ver">v2.1<span class="pop"><b>Novedades v2.1</b><i>Dossier completo: todas las páginas, con las tablas sustituidas por las rehechas</i><i>Tablas rehechas: foto, código de barras grande, artículo, precios, stock y ubicación</i><i>Opción de ver el PDF original con los códigos</i><i>Códigos de barras justo sobre el EAN y stock en una columna alineada</i><i>Lee los EAN de un PDF (también dentro de imágenes)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 12v6M11 12v6M12.5 12v6M14.5 12v6M16 12v6"/></svg></div><b>Dossier con Stock</b><small>Códigos de barras y stock sobre un PDF</small></div>
   <div class="tile" data-go="top"><span class="ver">v1.3<span class="pop"><b>Novedades v1.3</b><i>Reporte impreso: todas las fichas alineadas y del mismo tamaño</i><i>El reporte impreso se ajusta siempre a una sola página</i><i>Listas en vertical: Top y Flop lado a lado</i><i>✕ en cada artículo para quitarlo y que entre el siguiente</i><i>Top 5 y Flop 5 por importe y por unidades</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg></div><b>TOP Ventas</b><small>Top y Flop 5 por importe y unidades</small></div>
-  <div class="tile locked" data-go="tkt"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imprime desde un PDF: sin fecha, título ni dirección</i><i>Impresión limpia: sin fecha, título ni dirección del navegador</i><i>Añadir artículo manual con designación y precio, sin surtido</i><i>Botón Imprimir en A4</i><i>Vista previa completa en pantalla sin scroll</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h14v18l-2.3-1.5L14.3 21 12 19.5 9.7 21l-2.4-1.5L5 21z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/></svg></div><b>Creador Ticket</b><small>Crear tickets</small></div>
+  <div class="tile locked" data-go="tkt"><span class="ver">v1.5<span class="pop"><b>Novedades v1.5</b><i>No deja imprimir sin al menos un artículo</i><i>Imprime desde un PDF: sin fecha, título ni dirección</i><i>Impresión limpia: sin fecha, título ni dirección del navegador</i><i>Añadir artículo manual con designación y precio, sin surtido</i><i>Botón Imprimir en A4</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h14v18l-2.3-1.5L14.3 21 12 19.5 9.7 21l-2.4-1.5L5 21z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/></svg></div><b>Creador Ticket</b><small>Crear tickets</small></div>
  </div>
 </section>
 <main id="app-dif" style="display:none">
@@ -949,7 +949,7 @@ function filtered(){
  return r;
 }
 const br=s=>String(s).split('\n').join('<br>');
-function render(){
+function render(){$('kpdf').disabled=!ITEMS.length;$('kpdf').title=ITEMS.length?'':'Añade al menos un artículo para imprimir';
  view=filtered();
  const showH=document.getElementById('showhid').checked;
  const vis=view.filter(r=>!hidden.has(r.uid));
@@ -2199,7 +2199,8 @@ $('kmadd').onclick=addM;$('kmdes').onkeydown=$('kmpvp').onkeydown=e=>{if(e.key==
 $('kgo').onclick=go;$('kean').onkeydown=e=>{if(e.key==='Enter'&&!$('kgo').disabled)go()};
 $('kdate').valueAsDate=new Date();$('kdate').onchange=render;
 $('krnd').onclick=()=>{newRnd();render()};$('kclr').onclick=()=>{ITEMS=[];newRnd();render()};
-$('kpdf').onclick=()=>{ // se imprime como PDF (A4): así el navegador no añade fecha, título ni dirección
+$('kpdf').onclick=()=>{if(!ITEMS.length){$('kmsg').textContent='⚠ Añade al menos un artículo (EAN del surtido o designación con precio) para imprimir';return}
+ // se imprime como PDF (A4): así el navegador no añade fecha, título ni dirección
  const L=lines(),{jsPDF}=window.jspdf,fs=9.4,lh=fs*0.3528*1.3,cw=fs*0.6*0.3528;
  const doc=new jsPDF({unit:'mm',format:'a4',orientation:'portrait'});doc.setFont('courier','normal');doc.setFontSize(fs);
  const x=(210-Math.max(...L.map(t=>t.length))*cw)/2;L.forEach((t,k)=>doc.text(t,x,14+k*lh));
