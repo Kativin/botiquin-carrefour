@@ -296,7 +296,7 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
 .tkwrap{padding-top:12px}.tkprev{padding:12px}
 #app-hor{padding:14px 16px}#app-hor .hz{max-width:640px;margin:20px auto}
 .hbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px}.hbar select{padding:8px;border-radius:8px;border:1px solid var(--bd)}
-.hnav{display:flex;align-items:center;gap:6px}.hnav b{min-width:210px;text-align:center;font-size:15px}.hnav .btn{padding:6px 12px}
+.hnav{display:flex;align-items:center;justify-content:center;gap:8px;margin:4px 0 10px}.hnav b{font-size:17px!important}.hnav b{min-width:210px;text-align:center;font-size:15px}.hnav .btn{padding:6px 12px}
 .hleg{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--mut)}.hleg i{width:140px;height:12px;border-radius:6px;background:linear-gradient(90deg,#2563eb,#93c5fd 33%,#fdba74 66%,#ea580c)}
 .hkpi{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}.hkpi div{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:8px 12px;font-size:12px;color:var(--mut)}.hkpi b{display:block;font-size:18px;color:var(--tx,#0f172a)}.hkpi .bad b{color:#dc2626}
 .hgaps{background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:10px 12px;margin-bottom:10px;font-size:13px}.hgaps.ok{background:#f0fdf4;border-color:#bbf7d0}
@@ -317,6 +317,7 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
 .htb thead th small{display:block;font-weight:500;opacity:.8;font-size:10px}
 .htip{position:fixed;z-index:9999;background:#0f172a;color:#fff;border-radius:10px;padding:8px 11px;font-size:12.5px;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:320px;line-height:1.45}.htip b{color:#fbbf24}
 .htip .gp{color:#fca5a5}
+.hmk{display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;border-radius:50%;font-style:normal;font-size:10px;font-weight:900;background:#fff;vertical-align:middle;margin-top:2px}.hmk.ok{color:#16a34a}.hmk.bad{color:#fff;background:#dc2626}.htb.mes .hmk,.htb.ano .hmk{display:flex;margin:2px auto 0;width:15px;height:15px;font-size:9px}.htb.ano .hmk{width:13px;height:13px;font-size:8px}
 </style>
 </head>
 <body>
@@ -395,7 +396,7 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
   <div class="tile" data-go="dos"><span class="ver">v2.1<span class="pop"><b>Novedades v2.1</b><i>Dossier completo: todas las páginas, con las tablas sustituidas por las rehechas</i><i>Tablas rehechas: foto, código de barras grande, artículo, precios, stock y ubicación</i><i>Opción de ver el PDF original con los códigos</i><i>Códigos de barras justo sobre el EAN y stock en una columna alineada</i><i>Lee los EAN de un PDF (también dentro de imágenes)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 12v6M11 12v6M12.5 12v6M14.5 12v6M16 12v6"/></svg></div><b>Dossier con Stock</b><small>Códigos de barras y stock sobre un PDF</small></div>
   <div class="tile" data-go="top"><span class="ver">v1.3<span class="pop"><b>Novedades v1.3</b><i>Reporte impreso: todas las fichas alineadas y del mismo tamaño</i><i>El reporte impreso se ajusta siempre a una sola página</i><i>Listas en vertical: Top y Flop lado a lado</i><i>✕ en cada artículo para quitarlo y que entre el siguiente</i><i>Top 5 y Flop 5 por importe y por unidades</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg></div><b>TOP Ventas</b><small>Top y Flop 5 por importe y unidades</small></div>
-  <div class="tile" data-go="hor"><span class="ver">v1.2<span class="pop"><b>Novedades v1.2</b><i>Cada casilla con degradado según la hora: azul al entrar, naranja al salir</i><i>Los días en que no trabaja nadie (domingos, festivos) no cuentan como hueco</i><i>Vista semanal, mensual y anual de horarios</i><i>Colores de azul a naranja según horas</i><i>Huecos sin personal entre 9:00 y 22:00</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="15.5" cy="15.5" r="3.2"/><path d="M15.5 14v1.6l1 .8"/></svg></div><b>Horarios Sancho</b><small>Horarios del equipo y huecos sin personal</small></div>
+  <div class="tile" data-go="hor"><span class="ver">v1.3<span class="pop"><b>Novedades v1.3</b><i>✔ / ✖ en cada día según esté cubierto de 9:00 a 22:00</i><i>Cambio de semana o mes centrado encima del horario</i><i>Cada casilla con degradado según la hora: azul al entrar, naranja al salir</i><i>Los días en que no trabaja nadie (domingos, festivos) no cuentan como hueco</i><i>Vista semanal, mensual y anual de horarios</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="15.5" cy="15.5" r="3.2"/><path d="M15.5 14v1.6l1 .8"/></svg></div><b>Horarios Sancho</b><small>Horarios del equipo y huecos sin personal</small></div>
   <div class="tile locked" data-go="tkt"><span class="ver">v1.5<span class="pop"><b>Novedades v1.5</b><i>No deja imprimir sin al menos un artículo</i><i>Imprime desde un PDF: sin fecha, título ni dirección</i><i>Impresión limpia: sin fecha, título ni dirección del navegador</i><i>Añadir artículo manual con designación y precio, sin surtido</i><i>Botón Imprimir en A4</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h14v18l-2.3-1.5L14.3 21 12 19.5 9.7 21l-2.4-1.5L5 21z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/></svg></div><b>Creador Ticket</b><small>Crear tickets</small></div>
  </div>
 </section>
@@ -615,13 +616,12 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
  <div id="hres" class="hidden">
   <div class="hbar">
    <div class="seg" id="hview"><button data-v="sem" class="on">Semanal</button><button data-v="mes">Mensual</button><button data-v="ano">Anual</button></div>
-   <div class="hnav"><button class="btn sec" id="hprev">◀</button><b id="hper"></b><button class="btn sec" id="hnext">▶</button><button class="btn sec" id="htoday">Hoy</button></div>
    <select id="hsec"></select>
-   <div class="hleg"><span id="hlmin">0 h</span><i></i><span id="hlmax">8 h</span></div>
    <button class="btn sec" id="hload">📂 Otro archivo</button>
   </div>
   <div class="hkpi" id="hkpi"></div>
   <div class="hgaps" id="hgaps"></div>
+  <div class="hnav"><button class="btn sec" id="hprev">◀</button><b id="hper"></b><button class="btn sec" id="hnext">▶</button><button class="btn sec" id="htoday">Hoy</button></div>
   <div class="hwrap" id="hout"></div>
  </div>
  <div id="htip" class="htip hidden"></div>
@@ -2341,9 +2341,10 @@ function cell(w,date,mode){const d=w.days[date];
  if(mode==='sem')return `<td class="hc" style="${bg}" data-tip="${tt}"><span class="t">${esc(d.s.replace(/\s*-\s*/,' – '))}</span><span class="h">${fh(d.h)} h</span></td>`;
  return `<td class="hc" style="${bg}" data-tip="${tt}">${fh(d.h)}</td>`}
 function head(dates,mode){return dates.map(s=>{const d=dateOf(s),g=gaps(s,list()),we=d.getDay()===0||d.getDay()===6,td=s===ymd(new Date());
- const t=g.length?`<b>${fdate(s)}</b><br><span class="gp">Sin personal: ${g.map(x=>hm(x[0])+'–'+hm(x[1])).join(', ')}</span>`:`<b>${fdate(s)}</b><br>Cubierto de 9:00 a 22:00`;
- const lab=mode==='ano'?d.getDate():mode==='mes'?`${DN[d.getDay()]}<small>${d.getDate()}</small>`:`${['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'][d.getDay()]}<small>${d.getDate()} ${MN[d.getMonth()].slice(0,3)}</small>`;
- return `<th class="${we?'we ':''}${g.length?'gap ':''}${td?'today':''}" data-tip="${esc(t)}">${lab}</th>`}).join('')}
+ const g2=g;const t=!list().some(w=>w.days[s]?.a!=null)?`<b>${fdate(s)}</b><br>Nadie trabaja este día`:g2.length?`<b>${fdate(s)}</b><br><span class="gp">✖ Sin personal: ${g2.map(x=>hm(x[0])+'–'+hm(x[1])).join(', ')}</span>`:`<b>${fdate(s)}</b><br>✔ Cubierto de 9:00 a 22:00`;
+ const work=list().some(w=>w.days[s]?.a!=null),mk=!work?'':g.length?'<i class="hmk bad">✖</i>':'<i class="hmk ok">✔</i>';
+ const lab=mode==='ano'?`${DN[d.getDay()]}<small>${d.getDate()}</small>${mk}`:mode==='mes'?`${DN[d.getDay()]}<small>${d.getDate()}</small>${mk}`:`${mk} ${['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'][d.getDay()]}<small>${d.getDate()} ${MN[d.getMonth()].slice(0,3)}</small>`;
+ return `<th class="${we?'we ':''}${td?'today':''}" data-tip="${esc(t)}">${lab}</th>`}).join('')}
 function foot(dates,ws,mode){return `<tr><td class="nm">${mode==='sem'?'Cobertura 9–22 h':'Total horas'}</td>${dates.map(s=>{
  if(mode==='sem'){const g=gaps(s,ws);return `<td data-tip="${esc(g.length?'<span class=gp>Sin personal: '+g.map(x=>hm(x[0])+'–'+hm(x[1])).join(', ')+'</span>':'Cubierto de 9:00 a 22:00')}"><span class="cov">${g.map(x=>`<i style="left:${(x[0]-OPEN)/(CLOSE-OPEN)*100}%;width:${(x[1]-x[0])/(CLOSE-OPEN)*100}%"></i>`).join('')}</span>${ws.reduce((a,w)=>a+(w.days[s]?.h||0),0)?fh(ws.reduce((a,w)=>a+(w.days[s]?.h||0),0))+' h':''}</td>`}
  const t=ws.reduce((a,w)=>a+(w.days[s]?.h||0),0);return `<td>${t?fh(t):''}</td>`}).join('')}${mode!=='sem'?'<td></td>':''}</tr>`}
@@ -2358,7 +2359,7 @@ function period(){const r=REF;
  if(VIEW==='sem'){const m=addD(r,-((r.getDay()+6)%7));const ds=[...Array(7)].map((_,i)=>ymd(addD(m,i)));return {ds,lab:'Semana del '+m.getDate()+' '+MN[m.getMonth()].slice(0,3).toLowerCase()+' al '+addD(m,6).getDate()+' '+MN[addD(m,6).getMonth()].slice(0,3).toLowerCase()+' '+addD(m,6).getFullYear()}}
  if(VIEW==='mes'){const n=new Date(r.getFullYear(),r.getMonth()+1,0).getDate();return {ds:[...Array(n)].map((_,i)=>ymd(new Date(r.getFullYear(),r.getMonth(),i+1))),lab:MN[r.getMonth()]+' '+r.getFullYear()}}
  const y=r.getFullYear(),ds=[];for(let d=new Date(y,0,1);d.getFullYear()===y;d=addD(d,1))ds.push(ymd(d));return {ds,lab:'Año '+y}}
-function render(){if(!D)return;const {ds,lab}=period(),v=ds.filter(inRange),ws=list();$('hper').textContent=lab;$('hlmax').textContent='22:00';$('hlmin').textContent='7:00';
+function render(){if(!D)return;const {ds,lab}=period(),v=ds.filter(inRange),ws=list();$('hper').textContent=lab;
  $('hout').innerHTML=v.length?(VIEW==='ano'?annual(v):table(v,VIEW)):'<div class="info" style="padding:30px;text-align:center">El informe no tiene datos de este periodo</div>';
  // KPIs y huecos del periodo
  const tot=v.reduce((a,s)=>a+ws.reduce((b,w)=>b+(w.days[s]?.h||0),0),0),G=v.map(s=>({s,g:gaps(s,ws)})).filter(x=>x.g.length);
@@ -2366,10 +2367,7 @@ function render(){if(!D)return;const {ds,lab}=period(),v=ds.filter(inRange),ws=l
  $('hkpi').innerHTML=`<div><b>${ws.length}</b>trabajadores</div><div><b>${fh(tot)} h</b>trabajadas en el periodo</div><div><b>${ws.length?fh(tot/ws.length):0} h</b>media por persona</div><div><b>${vac}</b>días de vacaciones</div><div class="${G.some(x=>!(x.g.length===1&&x.g[0][0]===OPEN&&x.g[0][1]===CLOSE))?'bad':''}"><b>${G.filter(x=>!(x.g.length===1&&x.g[0][0]===OPEN&&x.g[0][1]===CLOSE)).length}</b>días con horas sin personal</div>`;
  const full=G.filter(x=>x.g.length===1&&x.g[0][0]===OPEN&&x.g[0][1]===CLOSE),part=G.filter(x=>!full.includes(x));
  const chip=x=>`<span data-d="${x.s}" title="Ver la semana">${fdate(x.s)}: <b>${x.g.map(y=>hm(y[0])+'–'+hm(y[1])).join(', ')}</b></span>`;
- $('hgaps').className='hgaps'+(G.length?'':' ok');
- $('hgaps').innerHTML=G.length?(part.length?`<h4>⚠ Horas sin nadie entre 9:00 y 22:00 (${part.length} día${part.length>1?'s':''}${SEC?' · '+esc(SEC):''})</h4><div class="gl">${part.map(chip).join('')}</div>`:'<h4>✅ Los días con personal están cubiertos de 9:00 a 22:00</h4>')+
-  (full.length?`<details style="margin-top:8px"><summary style="cursor:pointer;font-weight:700">🚫 ${full.length} día${full.length>1?'s':''} sin nadie en todo el día (domingos, festivos…)</summary><div class="gl" style="margin-top:6px">${full.map(x=>`<span data-d="${x.s}" title="Ver la semana">${fdate(x.s)}</span>`).join('')}</div></details>`:'')
-  :'<h4>✅ Todo el horario de 9:00 a 22:00 está cubierto en este periodo</h4>'}
+ $('hgaps').className='hidden';$('hgaps').innerHTML=''}
 function annual(v){const ws=list(),months=[];v.forEach(s=>{const m=+s.slice(5,7)-1;(months[m]=months[m]||[]).push(s)});
  // cabecera con los meses encima de los días
  const mh=months.map((ds,m)=>ds?`<th colspan="${ds.length}" style="border-left:2px solid #fff">${MN[m]}</th>`:'').join('');
