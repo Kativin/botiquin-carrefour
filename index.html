@@ -329,7 +329,7 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
 <button id="home" class="hbtn" title="Volver al menú" style="display:none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg></button>
 <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M12 10v7M8.5 13.5h7"/></svg>
 <div><h1 id="htitle">Botiquín Todo en Uno Carrefour</h1><span id="hsub">Herramientas de tienda</span></div>
-<button class="btn hb2" id="hsur" style="margin-left:auto">📦 Cargar surtidos</button><button class="btn hb2" id="hcap">📋 Cargar Capturas Inventarios</button>
+<button class="btn hb2" id="hsur" style="margin-left:auto">📦 Cargar surtidos</button><button class="btn hb2" id="hcap">📋 Cargar Capturas Inventarios</button><button class="btn hb2" id="hpre">🗓 Cargar presencia</button><input type="file" id="hpref" accept=".csv,.xlsx,.xls" style="display:none">
 <button id="cfg" class="hbtn" title="Configuración" style="margin-left:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button><button id="lockb" class="hbtn" title="Desbloquear apps" style="margin-left:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path id="lockp" d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></button>
 <button class="btn hb3" id="bprint" style="margin-left:auto;display:none">🖨 Reporte PDF</button><button class="btn hb3" id="bprinti" style="display:none">🖼 Reporte con imágenes</button>
 <button class="btn" id="obal" style="margin-left:auto;display:none;background:#fff;color:#1e40af">🏷 Balizas Palets</button>
@@ -400,7 +400,7 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
   <div class="tile" data-go="dos"><span class="ver">v2.1<span class="pop"><b>Novedades v2.1</b><i>Dossier completo: todas las páginas, con las tablas sustituidas por las rehechas</i><i>Tablas rehechas: foto, código de barras grande, artículo, precios, stock y ubicación</i><i>Opción de ver el PDF original con los códigos</i><i>Códigos de barras justo sobre el EAN y stock en una columna alineada</i><i>Lee los EAN de un PDF (también dentro de imágenes)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 12v6M11 12v6M12.5 12v6M14.5 12v6M16 12v6"/></svg></div><b>Dossier con Stock</b><small>Códigos de barras y stock sobre un PDF</small></div>
   <div class="tile" data-go="top"><span class="ver">v1.3<span class="pop"><b>Novedades v1.3</b><i>Reporte impreso: todas las fichas alineadas y del mismo tamaño</i><i>El reporte impreso se ajusta siempre a una sola página</i><i>Listas en vertical: Top y Flop lado a lado</i><i>✕ en cada artículo para quitarlo y que entre el siguiente</i><i>Top 5 y Flop 5 por importe y por unidades</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg></div><b>TOP Ventas</b><small>Top y Flop 5 por importe y unidades</small></div>
-  <div class="tile locked" data-go="hor"><span class="ver">v2.0<span class="pop"><b>Novedades v2.0</b><i>PDF en una hoja: trimestre con los 3 meses uno debajo de otro, año con los 4 trimestres</i><i>Botón para exportar a PDF e imprimir el horario visible</i><i>Desc. festivo como CF y desc. vacaciones como CV, en rojo</i><i>Compensaciones y descansos con texto en blanco</i><i>Compensaciones en rojo (CV, CD, CF), descansos en rosa (DS, FS, FS+) y Day Off en gris (DO)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="15.5" cy="15.5" r="3.2"/><path d="M15.5 14v1.6l1 .8"/></svg></div><b>Horarios Sancho</b><small>Horarios del equipo y huecos sin personal</small></div>
+  <div class="tile locked" data-go="hor"><span class="ver">v2.1<span class="pop"><b>Novedades v2.1</b><i>Desplegable con los informes guardados desde «Cargar presencia» del inicio</i><i>PDF en una hoja: trimestre con los 3 meses uno debajo de otro, año con los 4 trimestres</i><i>Botón para exportar a PDF e imprimir el horario visible</i><i>Desc. festivo como CF y desc. vacaciones como CV, en rojo</i><i>Compensaciones y descansos con texto en blanco</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="15.5" cy="15.5" r="3.2"/><path d="M15.5 14v1.6l1 .8"/></svg></div><b>Horarios Sancho</b><small>Horarios del equipo y huecos sin personal</small></div>
   <div class="tile locked" data-go="tkt"><span class="ver">v1.5<span class="pop"><b>Novedades v1.5</b><i>No deja imprimir sin al menos un artículo</i><i>Imprime desde un PDF: sin fecha, título ni dirección</i><i>Impresión limpia: sin fecha, título ni dirección del navegador</i><i>Añadir artículo manual con designación y precio, sin surtido</i><i>Botón Imprimir en A4</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h14v18l-2.3-1.5L14.3 21 12 19.5 9.7 21l-2.4-1.5L5 21z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/></svg></div><b>Creador Ticket</b><small>Crear tickets</small></div>
  </div>
 </section>
@@ -616,7 +616,7 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
  </div>
 </main>
 <main id="app-hor" style="display:none">
- <div class="hz" id="hzw"><div class="zone" id="hz"><span class="n">🗓</span><h3>Informe de presencia</h3><div class="fn">Arrastra aquí o pulsa para elegir el archivo «informe_Presencia…»</div><input type="file" accept=".csv,.xlsx,.xls"></div></div>
+ <div class="hz" id="hzw"><div class="zone" id="hz"><span class="n">🗓</span><h3>Informe de presencia</h3><div class="fn">Arrastra aquí o pulsa para elegir el archivo «informe_Presencia…»</div><input type="file" accept=".csv,.xlsx,.xls"></div><select id="hpsel" style="width:100%;margin-top:10px;padding:10px;border-radius:10px;border:1px solid var(--bd);font-size:14px"><option value="">📂 Informes de presencia guardados…</option></select></div>
  <div id="hres" class="hidden">
   <div class="hbar">
    <div class="seg" id="hview"><button data-v="sem" class="on">Semanal</button><button data-v="mes">Mensual</button><button data-v="ano">Anual</button></div>
@@ -652,7 +652,7 @@ const show=v=>{
  document.getElementById('app-hor').style.display=v==='hor'?'':'none';
  document.getElementById('home').style.display=v==='menu'?'none':'flex';
  document.getElementById('cfg').style.display=document.getElementById('lockb').style.display=v==='menu'?'flex':'none';
- document.getElementById('hsur').style.display=document.getElementById('hcap').style.display=v==='menu'?'inline-block':'none';
+ document.getElementById('hsur').style.display=document.getElementById('hcap').style.display=document.getElementById('hpre').style.display=v==='menu'?'inline-block':'none';
  document.getElementById('htitle').textContent=TT[v][0];document.getElementById('hsub').textContent=TT[v][1];
  document.getElementById('reload').style.visibility=v==='dif'?'visible':'hidden';
  document.getElementById('obal').style.display=v==='out'?'inline-block':'none';
@@ -1274,6 +1274,7 @@ async function baseDir(ask){if(!fsOK)return null;let b=null;try{b=await kv('base
 async function subDir(name,ask){const b=await baseDir(ask);if(!b)return null;try{return await b.getDirectoryHandle(name,{create:true})}catch(x){return null}}
 const fotoDir=ask=>subDir('Foto',ask);
 const surtDir=ask=>subDir('Surtidos',ask);
+const presDir=ask=>subDir('Presencia',ask);
 async function photoFor(n,foto){
  if(!n)return '';if(photoCache[n])return photoCache[n];
  let blob=null;
@@ -1446,6 +1447,18 @@ document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.c
 const baseNote=async()=>{const b=await kv('basedir').catch(()=>null);$('surbase').innerHTML=b?'📁 Se guardan en <b>'+esc(b.name)+'/Surtidos</b>':'⚠ Antes elige la carpeta del Botiquín en ⚙'};
 $('hsur').onclick=()=>{$('surm').classList.remove('hidden');baseNote();renderSurt();rescanSurt()};
 $('hcap').onclick=()=>{$('capm').classList.remove('hidden');renderCap();rescanCap()};
+/* ---- Cargar presencia: copia del informe en la carpeta Presencia ---- */
+$('hpre').onclick=()=>$('hpref').click();
+$('hpref').onchange=async()=>{const f=$('hpref').files[0];$('hpref').value='';if(!f)return;
+ if(!/informe_Presencia/i.test(f.name)){alert('El archivo debe llamarse «informe_Presencia…»');return}
+ try{const d=await presDir();if(!d)throw new Error('elige antes la carpeta del Botiquín en ⚙');
+  const h=await d.getFileHandle(f.name,{create:true}),w=await h.createWritable();await w.write(await f.arrayBuffer());await w.close();
+  alert('✔ Guardado en '+((await kv('basedir').catch(()=>null))?.name||'')+'/Presencia/'+f.name)}
+ catch(x){alert('⚠ No se pudo guardar: '+x.message)}};
+const listPres=async()=>{const d=await presDir(false);if(!d)return [];const L=[];
+ for await(const [n,h] of d.entries())if(h.kind==='file'&&/informe_Presencia/i.test(n)){const f=await h.getFile();L.push({name:n,t:f.lastModified})}
+ return L.sort((a,b)=>b.t-a.t)};
+const getPres=async n=>{const d=await presDir(true);if(!d)throw new Error('elige la carpeta del Botiquín en ⚙ (o da permiso)');return await (await d.getFileHandle(n)).getFile()};
 /* lector genérico (worker) con copia optimizada opcional */
 const gsrc=document.getElementById('fastsrc').textContent+`
 onmessage=async e=>{const {buf,opts,mk}=e.data;const P=(p,t)=>postMessage({p,t});
@@ -1505,7 +1518,7 @@ async function rescanCap(){const dir=await surtDir(false);if(!dir)return;const m
  z.ondrop=e=>{e.preventDefault();z.classList.remove('over');[...e.dataTransfer.files].forEach(f=>loadCap(f,null))}}
 const listCaps=async()=>{const m=(await kv('caps').catch(()=>null))||{};const L=[];
  for(const g of CAPZ)for(const [c,n] of g.s){const z=m[czid(g,c)];if(z)L.push({file:z.file,label:c==='GA'?'Inventario General Alimentación':c==='GN'?'Inventario General NoAli':c==='F'?'Frescos':c.replace(',',' y ')+' · '+n,date:z.date,n:z.n})}return L};
-window.BOT={listCaps,getCap:f=>getSurt(f),listSurts,getSurt,savedSurt,surtDir,photosFor,photoCache,photoURL,ean13svg,id10:id=>id?String(id).slice(-10).padStart(10,'0'):''};
+window.BOT={listPres,getPres,listCaps,getCap:f=>getSurt(f),listSurts,getSurt,savedSurt,surtDir,photosFor,photoCache,photoURL,ean13svg,id10:id=>id?String(id).slice(-10).padStart(10,'0'):''};
 $('bprint').onclick=()=>{if(!result.length){$('beans').focus();return}printRep(false)};
 $('bprinti').onclick=()=>{if(!result.length){$('beans').focus();return}printRep(true)};
 })();
@@ -2434,7 +2447,11 @@ document.addEventListener('keydown',e=>{if($('app-hor').style.display==='none'||
 function showRes(){$('hzw').classList.add('hidden');$('hres').classList.remove('hidden');
  const secs=[...new Set(D.W.map(w=>w.sector))];$('hsec').innerHTML=`<option value="">Todos los sectores (${D.W.length})</option>`+secs.map(s=>`<option>${esc(s)}</option>`).join('');$('hsec').value=SEC='';
  const t=ymd(new Date());REF=dateOf(t<D.start?D.start:t>D.end?D.end:t);render()}
-$('hload').onclick=()=>{$('hres').classList.add('hidden');$('hzw').classList.remove('hidden')};
+const fillPres=async()=>{const sel=$('hpsel');if(!window.BOT||!BOT.listPres)return;const L=await BOT.listPres().catch(()=>[]);
+ sel.innerHTML=`<option value="">📂 ${L.length?'Informes de presencia guardados ('+L.length+')…':'No hay informes guardados (usa «Cargar presencia» en el inicio)'}</option>`+L.map(x=>`<option value="${esc(x.name)}">${esc(x.name)} · ${new Date(x.t).toLocaleDateString('es-ES')}</option>`).join('')};
+$('hpsel').onchange=async()=>{const n=$('hpsel').value;if(!n)return;try{await load(await BOT.getPres(n))}catch(x){z.querySelector('.fn').textContent='⚠ '+x.message}$('hpsel').value=''};
+$('hload').onclick=()=>{$('hres').classList.add('hidden');$('hzw').classList.remove('hidden');fillPres()};
+new MutationObserver(()=>{if($('app-hor').style.display!=='none')fillPres()}).observe($('app-hor'),{attributes:true,attributeFilter:['style']});
 /* ---------- carga ---------- */
 const z=$('hz'),inp=z.querySelector('input');
 async function load(f){const fn=z.querySelector('.fn');
