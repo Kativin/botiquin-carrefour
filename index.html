@@ -301,25 +301,25 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
 .hkpi{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}.hkpi div{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:8px 12px;font-size:12px;color:var(--mut)}.hkpi b{display:block;font-size:18px;color:var(--tx,#0f172a)}.hkpi .bad b{color:#dc2626}
 .hgaps{background:#fff7ed;border:1px solid #fed7aa;border-radius:12px;padding:10px 12px;margin-bottom:10px;font-size:13px}.hgaps.ok{background:#f0fdf4;border-color:#bbf7d0}
 .hgaps h4{margin:0 0 6px;font-size:14px}.hgaps .gl{max-height:150px;overflow:auto;display:flex;flex-wrap:wrap;gap:6px}.hgaps .gl span{background:#fff;border:1px solid #fdba74;border-radius:8px;padding:3px 8px;cursor:pointer}.hgaps .gl span:hover{background:#ffedd5}.hgaps .gl span b{color:#c2410c}
-.hwrap{overflow:auto;background:var(--card);border:1px solid var(--bd);border-radius:12px;max-height:calc(100vh - 290px)}
-.htb{border-collapse:separate;border-spacing:0;font-size:12px;width:100%}
+.hwrap{overflow:auto;background:var(--card);border:1px solid var(--bd);border-radius:12px}.hkpi div{padding:5px 12px!important}.hkpi b{font-size:16px!important}#app-hor{padding:10px 16px!important}
+.htb{border-collapse:separate;border-spacing:0;font-size:12px;width:100%;table-layout:fixed}.htb td,.htb th{overflow:hidden}
 .htb th,.htb td{border-bottom:1px solid #eef2f7;border-right:1px solid #eef2f7;padding:0;text-align:center}
 .htb thead th{position:sticky;top:0;background:#1e3a8a;color:#fff;z-index:2;padding:6px 4px;font-weight:700}
 .htb thead th.we{background:#334e9c}.htb thead th.gap{background:#b91c1c}.htb thead th.today{box-shadow:inset 0 -4px 0 #fbbf24}
-.htb .nm{position:sticky;left:0;background:#fff;z-index:1;text-align:left;padding:6px 10px;white-space:nowrap;min-width:190px;box-shadow:1px 0 0 #e2e8f0}
+.htb .nm{position:sticky;left:0;background:#fff;z-index:1;text-align:left;padding:0 10px;white-space:nowrap;text-overflow:ellipsis;font-size:12px;cursor:help;box-shadow:1px 0 0 #e2e8f0}
 .htb thead .nm{background:#1e3a8a;z-index:3}.htb .nm small{display:block;color:var(--mut);font-size:10.5px}
 .htb .sech td{background:#f1f5f9;text-align:left;font-weight:800;padding:5px 10px;color:#1e3a8a;position:sticky;left:0}
-.hc{min-width:64px;height:44px;cursor:default;font-weight:700;color:#0f172a}.hc .t{display:block;font-size:12.5px}.hc .h{display:block;font-size:10.5px;opacity:.75}
+.htb tbody tr{height:var(--rh,40px)}.hc{cursor:default;font-weight:700;color:#0f172a}.hc .t{display:block;font-size:12.5px}.hc .h{display:block;font-size:10.5px;opacity:.75}
 .hc.off{background:repeating-linear-gradient(135deg,#f8fafc 0 6px,#f1f5f9 6px 12px);color:#94a3b8;font-weight:600;font-size:10.5px}.hc.vac{background:#86efac;color:#14532d;font-weight:800;font-size:10.5px}
-.htb.mes .hc{min-width:34px;height:34px}.htb.ano .hc{min-width:22px;width:22px;height:26px;font-size:9.5px}.htb.ano thead th{padding:4px 0;font-size:9.5px}.htb.ano .hc.off,.htb.ano .hc.vac{font-size:0}
+.htb.mes .hc{font-size:11.5px}.htb.ano .hc,.htb.tri .hc{font-size:9.5px}.htb.tri thead th,.htb.tri .hmk{font-size:9.5px}.htb.ano thead th{padding:4px 0;font-size:9.5px}.htb.ano .hc.off,.htb.tri .hc.off{font-size:0}.htb.ano .hc.vac,.htb.tri .hc.vac{font-size:10px;font-weight:900}.htb.tri thead th{padding:4px 0}.htb.tri .hmk{display:flex;margin:2px auto 0;width:13px;height:13px;font-size:8px}
 .htb tfoot td{position:sticky;bottom:0;background:#f8fafc;font-weight:800;padding:4px 2px;font-size:11px;border-top:2px solid #cbd5e1}.htb tfoot .nm{background:#f8fafc}
 .cov{display:block;height:10px;margin:4px;border-radius:3px;background:#22c55e;position:relative;overflow:hidden}.cov i{position:absolute;top:0;bottom:0;background:#dc2626}
 .htb thead th small{display:block;font-weight:500;opacity:.8;font-size:10px}
 .htip{position:fixed;z-index:9999;background:#0f172a;color:#fff;border-radius:10px;padding:8px 11px;font-size:12.5px;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:320px;line-height:1.45}.htip b{color:#fbbf24}
 .htip .gp{color:#fca5a5}
 .htb .gapc{box-shadow:inset 3px 0 0 #dc2626,inset -3px 0 0 #dc2626}.htb thead th.gapc{box-shadow:inset 3px 0 0 #dc2626,inset -3px 0 0 #dc2626,inset 0 3px 0 #dc2626}.htb tbody tr:last-child .gapc{box-shadow:inset 3px 0 0 #dc2626,inset -3px 0 0 #dc2626,inset 0 -3px 0 #dc2626}
-#htri button{font-size:12.5px}
-.hhoy{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px 12px;margin-bottom:10px}.hhoy h4{margin:0 0 8px;font-size:14px}.hhoy .hl{display:flex;flex-wrap:wrap;gap:8px}.hhoy .hp{display:flex;align-items:center;gap:8px;border-radius:10px;padding:6px 10px;font-size:13px;border:1px solid #e2e8f0}.hhoy .hp b{font-size:13px}.hhoy .hp span{font-weight:800;padding:2px 8px;border-radius:6px;text-shadow:0 0 3px #fff}.hhoy .hx{margin-top:6px;font-size:12px;color:var(--mut)}
+#htri button{font-size:12.5px}.htb.ano tfoot td,.htb.tri tfoot td{font-size:8.5px;padding:4px 0;letter-spacing:-.3px}.htb.tri .hc{font-size:8.5px;letter-spacing:-.3px}
+.hhoy h4{margin:0 0 10px;font-size:16px}.hhoy .hl{display:flex;flex-direction:column;gap:6px}.hhoy .hp{display:flex;justify-content:space-between;align-items:center;gap:8px;border-radius:10px;padding:6px 10px;font-size:13px;border:1px solid #e2e8f0}.hhoy .hp b{font-size:13px}.hhoy .hp span{font-weight:800;padding:2px 8px;border-radius:6px;text-shadow:0 0 3px #fff}.hhoy .hx{margin-top:6px;font-size:12px;color:var(--mut)}
 .hmk{display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;border-radius:50%;font-style:normal;font-size:10px;font-weight:900;background:#fff;vertical-align:middle;margin-top:2px}.hmk.ok{color:#16a34a}.hmk.bad{color:#fff;background:#dc2626}.htb.mes .hmk,.htb.ano .hmk{display:flex;margin:2px auto 0;width:15px;height:15px;font-size:9px}.htb.ano .hmk{width:13px;height:13px;font-size:8px}
 </style>
 </head>
@@ -399,7 +399,7 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
   <div class="tile" data-go="dos"><span class="ver">v2.1<span class="pop"><b>Novedades v2.1</b><i>Dossier completo: todas las páginas, con las tablas sustituidas por las rehechas</i><i>Tablas rehechas: foto, código de barras grande, artículo, precios, stock y ubicación</i><i>Opción de ver el PDF original con los códigos</i><i>Códigos de barras justo sobre el EAN y stock en una columna alineada</i><i>Lee los EAN de un PDF (también dentro de imágenes)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 12v6M11 12v6M12.5 12v6M14.5 12v6M16 12v6"/></svg></div><b>Dossier con Stock</b><small>Códigos de barras y stock sobre un PDF</small></div>
   <div class="tile" data-go="top"><span class="ver">v1.3<span class="pop"><b>Novedades v1.3</b><i>Reporte impreso: todas las fichas alineadas y del mismo tamaño</i><i>El reporte impreso se ajusta siempre a una sola página</i><i>Listas en vertical: Top y Flop lado a lado</i><i>✕ en cada artículo para quitarlo y que entre el siguiente</i><i>Top 5 y Flop 5 por importe y por unidades</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg></div><b>TOP Ventas</b><small>Top y Flop 5 por importe y unidades</small></div>
-  <div class="tile locked" data-go="hor"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Vista por trimestres</i><i>«Hoy viene a trabajar» con entrada y salida</i><i>Orden por primer apellido, vacaciones en verde y días sin cubrir con borde rojo</i><i>✔ / ✖ en cada día según esté cubierto de 9:00 a 22:00</i><i>Cambio de semana o mes centrado encima del horario</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="15.5" cy="15.5" r="3.2"/><path d="M15.5 14v1.6l1 .8"/></svg></div><b>Horarios Sancho</b><small>Horarios del equipo y huecos sin personal</small></div>
+  <div class="tile locked" data-go="hor"><span class="ver">v1.5<span class="pop"><b>Novedades v1.5</b><i>Columnas del mismo ancho y todo en una pantalla, sin scroll vertical</i><i>«Hoy viene a trabajar» en una ventana aparte</i><i>V de vacaciones en vista anual y trimestral; función y horas al pasar el ratón por el nombre</i><i>Vista por trimestres</i><i>«Hoy viene a trabajar» con entrada y salida</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="15.5" cy="15.5" r="3.2"/><path d="M15.5 14v1.6l1 .8"/></svg></div><b>Horarios Sancho</b><small>Horarios del equipo y huecos sin personal</small></div>
   <div class="tile locked" data-go="tkt"><span class="ver">v1.5<span class="pop"><b>Novedades v1.5</b><i>No deja imprimir sin al menos un artículo</i><i>Imprime desde un PDF: sin fecha, título ni dirección</i><i>Impresión limpia: sin fecha, título ni dirección del navegador</i><i>Añadir artículo manual con designación y precio, sin surtido</i><i>Botón Imprimir en A4</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h14v18l-2.3-1.5L14.3 21 12 19.5 9.7 21l-2.4-1.5L5 21z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/></svg></div><b>Creador Ticket</b><small>Crear tickets</small></div>
  </div>
 </section>
@@ -621,15 +621,16 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
    <div class="seg" id="hview"><button data-v="sem" class="on">Semanal</button><button data-v="mes">Mensual</button><button data-v="ano">Anual</button></div>
    <div class="seg" id="htri" style="margin-left:14px"><button data-q="0">1er trimestre</button><button data-q="1">2º trimestre</button><button data-q="2">3er trimestre</button><button data-q="3">4º trimestre</button></div>
    <select id="hsec"></select>
+   <button class="btn" id="hhoyb">👷 Hoy viene a trabajar</button>
    <button class="btn sec" id="hload">📂 Otro archivo</button>
   </div>
-  <div class="hhoy" id="hhoy"></div>
-  <div class="hkpi" id="hkpi"></div>
+    <div class="hkpi" id="hkpi"></div>
   <div class="hgaps" id="hgaps"></div>
   <div class="hnav"><button class="btn sec" id="hprev">◀</button><b id="hper"></b><button class="btn sec" id="hnext">▶</button><button class="btn sec" id="htoday">Hoy</button></div>
   <div class="hwrap" id="hout"></div>
  </div>
  <div id="htip" class="htip hidden"></div>
+ <div id="hhoym" class="modal hidden"><div class="mbox" style="max-width:560px"><div class="hhoy" id="hhoy"></div><div style="text-align:right;margin-top:10px"><button class="btn" id="hhoyc">Cerrar</button></div></div></div>
 </main>
 <div id="printArea"></div>
 <style id="pgsz">@media print{@page{size:A4 landscape;margin:8mm}}</style>
@@ -2343,14 +2344,14 @@ function cell(w,date,mode){const r=cell0(w,date,mode);return GAPS.has(date)?r.re
 function cell0(w,date,mode){const d=w.days[date];
  if(!d)return `<td class="hc off"></td>`;
  const tipTxt=`<b>${esc(w.name)}</b><br>${fdate(date)}<br>`;
- if(d.code){const v=/^vac/i.test(d.code);return `<td class="hc ${v?'vac':'off'}" data-tip="${esc(tipTxt+(CODES[d.code]||d.code))}">${mode==='sem'?(v?'🌴 Vacaciones':esc(d.code)):(v?'VAC':esc(d.code))}</td>`}
+ if(d.code){const v=/^vac/i.test(d.code);return `<td class="hc ${v?'vac':'off'}" data-tip="${esc(tipTxt+(CODES[d.code]||d.code))}">${mode==='sem'?(v?'🌴 Vacaciones':esc(d.code)):mode==='mes'?(v?'VAC':esc(d.code)):(v?'V':'')}</td>`}
  const bg=`background:${grad(d)};text-shadow:0 0 3px #fff,0 0 2px #fff`,tt=esc(tipTxt+'🕘 '+d.s+'<br>⏱ '+fh(d.h)+' h');
  if(mode==='sem')return `<td class="hc" style="${bg}" data-tip="${tt}"><span class="t">${esc(d.s.replace(/\s*-\s*/,' – '))}</span><span class="h">${fh(d.h)} h</span></td>`;
  return `<td class="hc" style="${bg}" data-tip="${tt}">${fh(d.h)}</td>`}
 function head(dates,mode){return dates.map(s=>{const d=dateOf(s),g=gaps(s,list()),we=d.getDay()===0||d.getDay()===6,td=s===ymd(new Date());
  const g2=g;const t=!list().some(w=>w.days[s]?.a!=null)?`<b>${fdate(s)}</b><br>Nadie trabaja este día`:g2.length?`<b>${fdate(s)}</b><br><span class="gp">✖ Sin personal: ${g2.map(x=>hm(x[0])+'–'+hm(x[1])).join(', ')}</span>`:`<b>${fdate(s)}</b><br>✔ Cubierto de 9:00 a 22:00`;
  const work=list().some(w=>w.days[s]?.a!=null),mk=!work?'':g.length?'<i class="hmk bad">✖</i>':'<i class="hmk ok">✔</i>';
- const lab=mode==='ano'?`${DN[d.getDay()]}<small>${d.getDate()}</small>${mk}`:mode==='mes'?`${DN[d.getDay()]}<small>${d.getDate()}</small>${mk}`:`${mk} ${['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'][d.getDay()]}<small>${d.getDate()} ${MN[d.getMonth()].slice(0,3)}</small>`;
+ const lab=mode==='ano'||mode==='tri'?`${DN[d.getDay()]}<small>${d.getDate()}</small>${mk}`:mode==='mes'?`${DN[d.getDay()]}<small>${d.getDate()}</small>${mk}`:`${mk} ${['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'][d.getDay()]}<small>${d.getDate()} ${MN[d.getMonth()].slice(0,3)}</small>`;
  return `<th class="${we?'we ':''}${td?'today ':''}${GAPS.has(s)?'gapc':''}" data-tip="${esc(t)}">${lab}</th>`}).join('')}
 function foot(dates,ws,mode){return `<tr><td class="nm">${mode==='sem'?'Cobertura 9–22 h':'Total horas'}</td>${dates.map(s=>{
  if(mode==='sem'){const g=gaps(s,ws);return `<td data-tip="${esc(g.length?'<span class=gp>Sin personal: '+g.map(x=>hm(x[0])+'–'+hm(x[1])).join(', ')+'</span>':'Cubierto de 9:00 a 22:00')}"><span class="cov">${g.map(x=>`<i style="left:${(x[0]-OPEN)/(CLOSE-OPEN)*100}%;width:${(x[1]-x[0])/(CLOSE-OPEN)*100}%"></i>`).join('')}</span>${ws.reduce((a,w)=>a+(w.days[s]?.h||0),0)?fh(ws.reduce((a,w)=>a+(w.days[s]?.h||0),0))+' h':''}</td>`}
@@ -2358,8 +2359,9 @@ function foot(dates,ws,mode){return `<tr><td class="nm">${mode==='sem'?'Cobertur
 function table(dates,mode){const ws=list(),secs=[...new Set(ws.map(w=>w.sector))];let rows='';
  for(const sc of secs){if(secs.length>1)rows+=`<tr class="sech"><td colspan="${dates.length+2}">${esc(sc)}</td></tr>`;
   for(const w of ws.filter(x=>x.sector===sc)){const tot=dates.reduce((a,s)=>a+(w.days[s]?.h||0),0);
-   rows+=`<tr><td class="nm">${esc(w.name)}<small>${esc(w.skill)} · ${fh(tot)} h</small></td>${dates.map(s=>cell(w,s,mode)).join('')}${mode!=='sem'?`<td><b>${fh(tot)}</b></td>`:''}</tr>`}}
- return `<table class="htb ${mode}"><thead><tr><th class="nm">Trabajador</th>${head(dates,mode)}${mode!=='sem'?'<th>Total</th>':''}</tr></thead><tbody>${rows}</tbody><tfoot>${foot(dates,ws,mode)}</tfoot></table>`}
+   rows+=`<tr><td class="nm" data-tip="${esc('<b>'+esc(w.name)+'</b><br>'+esc(w.skill)+'<br>⏱ '+fh(tot)+' h en el periodo')}">${esc(w.name)}</td>${dates.map(s=>cell(w,s,mode)).join('')}${mode!=='sem'?`<td><b>${fh(tot)}</b></td>`:''}</tr>`}}
+ const nmw=mode==='sem'?230:mode==='mes'?200:175,cw=mode==='sem'||mode==='mes'?null:26,tw=mode==='ano'||mode==='tri'?nmw+dates.length*cw+56:null;
+ return `<table class="htb ${mode}" style="${tw?'width:'+tw+'px':''}"><colgroup><col style="width:${nmw}px">${dates.map(()=>`<col${cw?` style="width:${cw}px"`:''}>`).join('')}${mode!=='sem'?'<col style="width:56px">':''}</colgroup><thead><tr><th class="nm">Trabajador</th>${head(dates,mode)}${mode!=='sem'?'<th>Total</th>':''}</tr></thead><tbody>${rows}</tbody><tfoot>${foot(dates,ws,mode)}</tfoot></table>`}
 /* ---------- vistas ---------- */
 const inRange=s=>s>=D.start&&s<=D.end;
 function hoy(){const t=ymd(new Date()),ws=list(),el=$('hhoy');
@@ -2374,19 +2376,23 @@ function period(){const r=REF;
  if(VIEW==='mes'){const n=new Date(r.getFullYear(),r.getMonth()+1,0).getDate();return {ds:[...Array(n)].map((_,i)=>ymd(new Date(r.getFullYear(),r.getMonth(),i+1))),lab:MN[r.getMonth()]+' '+r.getFullYear()}}
  if(VIEW==='tri'){const q=Math.floor(r.getMonth()/3),y=r.getFullYear(),ds=[];for(let d=new Date(y,q*3,1);d<new Date(y,q*3+3,1);d=addD(d,1))ds.push(ymd(d));return {ds,lab:['1er','2º','3er','4º'][q]+' trimestre '+y+' ('+MN[q*3]+' – '+MN[q*3+2]+')'}}
  const y=r.getFullYear(),ds=[];for(let d=new Date(y,0,1);d.getFullYear()===y;d=addD(d,1))ds.push(ymd(d));return {ds,lab:'Año '+y}}
-function render(){if(!D)return;syncSeg();const {ds,lab}=period(),v=ds.filter(inRange),ws=list();$('hper').textContent=lab;GAPS=new Set(v.filter(x=>gaps(x,ws).length));hoy();
- $('hout').innerHTML=v.length?(VIEW==='ano'?annual(v):VIEW==='tri'?annual(v).replace('htb ano','htb ano tri'):table(v,VIEW)):'<div class="info" style="padding:30px;text-align:center">El informe no tiene datos de este periodo</div>';
+function fitH(){const w=$('hout'),t=w.querySelector('table');if(!t||$('app-hor').style.display==='none')return;
+ const av=innerHeight-w.getBoundingClientRect().top-12,th=t.tHead.offsetHeight,tf=t.tFoot?t.tFoot.offsetHeight:0,n=t.tBodies[0].rows.length,sb=w.scrollWidth>w.clientWidth?14:0;
+ const rh=Math.max(20,Math.min(VIEW==='sem'?46:40,Math.floor((av-th-tf-sb-2)/Math.max(1,n))));t.style.setProperty('--rh',rh+'px');w.style.maxHeight=av+'px'}
+addEventListener('resize',fitH);
+function render(){if(!D)return;syncSeg();const {ds,lab}=period(),v=ds.filter(inRange),ws=list();$('hper').textContent=lab;GAPS=new Set(v.filter(x=>gaps(x,ws).length));
+ $('hout').innerHTML=v.length?(VIEW==='ano'||VIEW==='tri'?annual(v,VIEW):table(v,VIEW)):'<div class="info" style="padding:30px;text-align:center">El informe no tiene datos de este periodo</div>';
  // KPIs y huecos del periodo
  const tot=v.reduce((a,s)=>a+ws.reduce((b,w)=>b+(w.days[s]?.h||0),0),0),G=v.map(s=>({s,g:gaps(s,ws)})).filter(x=>x.g.length);
  const vac=v.reduce((a,s)=>a+ws.filter(w=>/^vac/i.test(w.days[s]?.code||'')).length,0);
- $('hkpi').innerHTML=`<div><b>${ws.length}</b>trabajadores</div><div><b>${fh(tot)} h</b>trabajadas en el periodo</div><div><b>${ws.length?fh(tot/ws.length):0} h</b>media por persona</div><div><b>${vac}</b>días de vacaciones</div><div class="${G.some(x=>!(x.g.length===1&&x.g[0][0]===OPEN&&x.g[0][1]===CLOSE))?'bad':''}"><b>${G.filter(x=>!(x.g.length===1&&x.g[0][0]===OPEN&&x.g[0][1]===CLOSE)).length}</b>días con horas sin personal</div>`;
+ setTimeout(fitH);$('hkpi').innerHTML=`<div><b>${ws.length}</b>trabajadores</div><div><b>${fh(tot)} h</b>trabajadas en el periodo</div><div><b>${ws.length?fh(tot/ws.length):0} h</b>media por persona</div><div><b>${vac}</b>días de vacaciones</div><div class="${G.some(x=>!(x.g.length===1&&x.g[0][0]===OPEN&&x.g[0][1]===CLOSE))?'bad':''}"><b>${G.filter(x=>!(x.g.length===1&&x.g[0][0]===OPEN&&x.g[0][1]===CLOSE)).length}</b>días con horas sin personal</div>`;
  const full=G.filter(x=>x.g.length===1&&x.g[0][0]===OPEN&&x.g[0][1]===CLOSE),part=G.filter(x=>!full.includes(x));
  const chip=x=>`<span data-d="${x.s}" title="Ver la semana">${fdate(x.s)}: <b>${x.g.map(y=>hm(y[0])+'–'+hm(y[1])).join(', ')}</b></span>`;
  $('hgaps').className='hidden';$('hgaps').innerHTML=''}
-function annual(v){const ws=list(),months=[];v.forEach(s=>{const m=+s.slice(5,7)-1;(months[m]=months[m]||[]).push(s)});
+function annual(v,mode){const ws=list(),months=[];v.forEach(s=>{const m=+s.slice(5,7)-1;(months[m]=months[m]||[]).push(s)});
  // cabecera con los meses encima de los días
  const mh=months.map((ds,m)=>ds?`<th colspan="${ds.length}" style="border-left:2px solid #fff">${MN[m]}</th>`:'').join('');
- const t=table(v,'ano');return t.replace('<thead><tr>',`<thead><tr><th class="nm"></th>${mh}<th></th></tr><tr>`)}
+ const t=table(v,mode);return t.replace('<thead><tr>',`<thead><tr><th class="nm"></th>${mh}<th></th></tr><tr>`)}
 /* ---------- controles ---------- */
 const syncSeg=()=>{document.querySelectorAll('#hview button').forEach(b=>b.classList.toggle('on',b.dataset.v===VIEW));document.querySelectorAll('#htri button').forEach(b=>b.classList.toggle('on',VIEW==='tri'&&+b.dataset.q===Math.floor(REF.getMonth()/3)))};
 document.querySelectorAll('#htri button').forEach(b=>b.onclick=()=>{VIEW='tri';REF=new Date(REF.getFullYear(),3*b.dataset.q,1);syncSeg();render()});
@@ -2395,6 +2401,7 @@ const mv=k=>{const r=REF;REF=VIEW==='sem'?addD(r,7*k):VIEW==='mes'?new Date(r.ge
 $('hprev').onclick=()=>mv(-1);$('hnext').onclick=()=>mv(1);
 $('htoday').onclick=()=>{const t=ymd(new Date());REF=dateOf(t<D.start?D.start:t>D.end?D.end:t);render()};
 $('hsec').onchange=()=>{SEC=$('hsec').value;render()};
+$('hhoyb').onclick=()=>{hoy();$('hhoym').classList.remove('hidden')};$('hhoyc').onclick=()=>$('hhoym').classList.add('hidden');$('hhoym').onclick=e=>{if(e.target.id==='hhoym')$('hhoym').classList.add('hidden')};
 document.addEventListener('keydown',e=>{if($('app-hor').style.display==='none'||!D||/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName))return;if(e.key==='ArrowLeft')mv(-1);if(e.key==='ArrowRight')mv(1)});
 function showRes(){$('hzw').classList.add('hidden');$('hres').classList.remove('hidden');
  const secs=[...new Set(D.W.map(w=>w.sector))];$('hsec').innerHTML=`<option value="">Todos los sectores (${D.W.length})</option>`+secs.map(s=>`<option>${esc(s)}</option>`).join('');$('hsec').value=SEC='';
