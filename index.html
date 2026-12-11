@@ -329,7 +329,7 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
 <button id="home" class="hbtn" title="Volver al menú" style="display:none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg></button>
 <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M12 10v7M8.5 13.5h7"/></svg>
 <div><h1 id="htitle">Botiquín Todo en Uno Carrefour</h1><span id="hsub">Herramientas de tienda</span></div>
-<button class="btn hb2" id="hsur" style="margin-left:auto">📦 Cargar surtidos</button><button class="btn hb2" id="hcap">📋 Cargar Capturas Inventarios</button><button class="btn hb2" id="hpre">🗓 Cargar presencia</button><input type="file" id="hpref" accept=".csv,.xlsx,.xls" style="display:none">
+<button class="btn hb2" id="hsur" style="margin-left:auto">📦 Cargar surtidos</button><button class="btn hb2" id="hcap">📋 Cargar Capturas Inventarios</button>
 <button id="cfg" class="hbtn" title="Configuración" style="margin-left:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button><button id="lockb" class="hbtn" title="Desbloquear apps" style="margin-left:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path id="lockp" d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></button>
 <button class="btn hb3" id="bprint" style="margin-left:auto;display:none">🖨 Reporte PDF</button><button class="btn hb3" id="bprinti" style="display:none">🖼 Reporte con imágenes</button>
 <button class="btn" id="obal" style="margin-left:auto;display:none;background:#fff;color:#1e40af">🏷 Balizas Palets</button>
@@ -347,6 +347,8 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
  <p class="info" id="cfgfoto">Sin carpeta: elige una vez <b>T:\!RafaBazar\Botiquín Carrefour</b>.</p>
  <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="cfgpick">📁 Elegir carpeta del Botiquín</button></div>
  <p class="info">Dentro se usan las carpetas <b>Foto</b> (fotos de artículos, ID.jpg) y <b>Surtidos</b> (copias optimizadas). Se crean solas si no existen.</p>
+ <div class="f" style="color:var(--ink);font-size:14px;font-weight:600;margin-top:16px">Informes de presencia</div>
+ <div style="display:flex;gap:8px;align-items:center;margin-top:6px"><button class="btn sec" id="hpre">🗓 Cargar presencia</button><input type="file" id="hpref" accept=".csv,.xlsx,.xls" style="display:none"><span class="info" style="margin:0">Se guarda una copia en la carpeta <b>Presencia</b></span></div>
  <div class="f" style="color:var(--ink);font-size:14px;font-weight:600;margin-top:16px">Reportes online (Reporte Mapeo)</div>
  <div style="display:flex;gap:8px;align-items:center;margin-top:6px"><button class="btn sec" id="cfgtest">Probar conexión</button><span class="info" id="cfgtres" style="margin:0"></span></div>
  <p class="info">Configurado de serie: el móvil y el ordenador comparten los reportes sin hacer nada.</p>
@@ -652,7 +654,7 @@ const show=v=>{
  document.getElementById('app-hor').style.display=v==='hor'?'':'none';
  document.getElementById('home').style.display=v==='menu'?'none':'flex';
  document.getElementById('cfg').style.display=document.getElementById('lockb').style.display=v==='menu'?'flex':'none';
- document.getElementById('hsur').style.display=document.getElementById('hcap').style.display=document.getElementById('hpre').style.display=v==='menu'?'inline-block':'none';
+ document.getElementById('hsur').style.display=document.getElementById('hcap').style.display=v==='menu'?'inline-block':'none';
  document.getElementById('htitle').textContent=TT[v][0];document.getElementById('hsub').textContent=TT[v][1];
  document.getElementById('reload').style.visibility=v==='dif'?'visible':'hidden';
  document.getElementById('obal').style.display=v==='out'?'inline-block':'none';
