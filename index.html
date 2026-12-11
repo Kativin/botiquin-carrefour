@@ -400,7 +400,7 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
   <div class="tile" data-go="dos"><span class="ver">v2.1<span class="pop"><b>Novedades v2.1</b><i>Dossier completo: todas las páginas, con las tablas sustituidas por las rehechas</i><i>Tablas rehechas: foto, código de barras grande, artículo, precios, stock y ubicación</i><i>Opción de ver el PDF original con los códigos</i><i>Códigos de barras justo sobre el EAN y stock en una columna alineada</i><i>Lee los EAN de un PDF (también dentro de imágenes)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 12v6M11 12v6M12.5 12v6M14.5 12v6M16 12v6"/></svg></div><b>Dossier con Stock</b><small>Códigos de barras y stock sobre un PDF</small></div>
   <div class="tile" data-go="top"><span class="ver">v1.3<span class="pop"><b>Novedades v1.3</b><i>Reporte impreso: todas las fichas alineadas y del mismo tamaño</i><i>El reporte impreso se ajusta siempre a una sola página</i><i>Listas en vertical: Top y Flop lado a lado</i><i>✕ en cada artículo para quitarlo y que entre el siguiente</i><i>Top 5 y Flop 5 por importe y por unidades</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg></div><b>TOP Ventas</b><small>Top y Flop 5 por importe y unidades</small></div>
-  <div class="tile locked" data-go="hor"><span class="ver">v1.8<span class="pop"><b>Novedades v1.8</b><i>Desc. festivo como CF y desc. vacaciones como CV, en rojo</i><i>Compensaciones y descansos con texto en blanco</i><i>Compensaciones en rojo (CV, CD, CF), descansos en rosa (DS, FS, FS+) y Day Off en gris (DO)</i><i>Columnas del mismo ancho y todo en una pantalla, sin scroll vertical</i><i>«Hoy viene a trabajar» en una ventana aparte</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="15.5" cy="15.5" r="3.2"/><path d="M15.5 14v1.6l1 .8"/></svg></div><b>Horarios Sancho</b><small>Horarios del equipo y huecos sin personal</small></div>
+  <div class="tile locked" data-go="hor"><span class="ver">v1.9<span class="pop"><b>Novedades v1.9</b><i>Botón para exportar a PDF e imprimir el horario visible</i><i>Desc. festivo como CF y desc. vacaciones como CV, en rojo</i><i>Compensaciones y descansos con texto en blanco</i><i>Compensaciones en rojo (CV, CD, CF), descansos en rosa (DS, FS, FS+) y Day Off en gris (DO)</i><i>Columnas del mismo ancho y todo en una pantalla, sin scroll vertical</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="15.5" cy="15.5" r="3.2"/><path d="M15.5 14v1.6l1 .8"/></svg></div><b>Horarios Sancho</b><small>Horarios del equipo y huecos sin personal</small></div>
   <div class="tile locked" data-go="tkt"><span class="ver">v1.5<span class="pop"><b>Novedades v1.5</b><i>No deja imprimir sin al menos un artículo</i><i>Imprime desde un PDF: sin fecha, título ni dirección</i><i>Impresión limpia: sin fecha, título ni dirección del navegador</i><i>Añadir artículo manual con designación y precio, sin surtido</i><i>Botón Imprimir en A4</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h14v18l-2.3-1.5L14.3 21 12 19.5 9.7 21l-2.4-1.5L5 21z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/></svg></div><b>Creador Ticket</b><small>Crear tickets</small></div>
  </div>
 </section>
@@ -623,6 +623,7 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
    <div class="seg" id="htri" style="margin-left:14px"><button data-q="0">1er trimestre</button><button data-q="1">2º trimestre</button><button data-q="2">3er trimestre</button><button data-q="3">4º trimestre</button></div>
    <select id="hsec"></select>
    <button class="btn" id="hhoyb">👷 Hoy viene a trabajar</button>
+   <button class="btn sec" id="hpdf">🖨 PDF / Imprimir</button>
    <button class="btn sec" id="hload">📂 Otro archivo</button>
   </div>
     <div class="hkpi" id="hkpi"></div>
@@ -2404,6 +2405,23 @@ const mv=k=>{const r=REF;REF=VIEW==='sem'?addD(r,7*k):VIEW==='mes'?new Date(r.ge
 $('hprev').onclick=()=>mv(-1);$('hnext').onclick=()=>mv(1);
 $('htoday').onclick=()=>{const t=ymd(new Date());REF=dateOf(t<D.start?D.start:t>D.end?D.end:t);render()};
 $('hsec').onchange=()=>{SEC=$('hsec').value;render()};
+// exportar el horario visible a PDF (A4 apaisado) y abrir la impresión
+$('hpdf').onclick=async()=>{const b=$('hpdf'),t0=b.textContent,t=$('hout').querySelector('table');if(!t)return;b.disabled=true;b.textContent='⏳ Preparando…';
+ try{if(!window.html2canvas)await new Promise((ok,ko)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js';sc.onload=ok;sc.onerror=ko;document.head.appendChild(sc)});
+  const box=document.createElement('div');box.style.cssText='position:fixed;left:-20000px;top:0;background:#fff;padding:0;width:max-content';
+  const c=t.cloneNode(true);c.style.setProperty('--rh',VIEW==='sem'?'44px':'34px');if(VIEW==='sem'||VIEW==='mes')c.style.width=(VIEW==='sem'?1500:1700)+'px';
+  c.querySelectorAll('.nm,thead th,tfoot td').forEach(e=>e.style.position='static');box.appendChild(c);document.body.appendChild(box);
+  const cv=await html2canvas(c,{scale:2,backgroundColor:'#fff'});box.remove();
+  const {jsPDF}=window.jspdf,doc=new jsPDF({unit:'mm',format:'a4',orientation:'landscape'}),PW=297,PH=210,M=8,TOP=16;
+  const tit='Horarios Sancho · '+$('hper').textContent+(SEC?' · '+SEC:'');
+  const k=Math.min((PW-2*M)/cv.width,(PH-TOP-M)/cv.height); // mm por px
+  const sliceW=Math.floor((PW-2*M)/k);let x=0,pg=0;
+  while(x<cv.width){const w=Math.min(sliceW,cv.width-x),pc=document.createElement('canvas');pc.width=w;pc.height=cv.height;pc.getContext('2d').drawImage(cv,x,0,w,cv.height,0,0,w,cv.height);
+   if(pg)doc.addPage();doc.setFontSize(12);doc.setTextColor(30,58,138);doc.text(tit,M,10);doc.setFontSize(8);doc.setTextColor(120);doc.text('Pág. '+(pg+1),PW-M,10,{align:'right'});
+   doc.addImage(pc.toDataURL('image/jpeg',0.92),'JPEG',M,TOP,w*k,cv.height*k);x+=w;pg++}
+  doc.setProperties({title:tit});doc.autoPrint();const u=doc.output('bloburl'),wn=window.open(u,'_blank');if(!wn){const a=document.createElement('a');a.href=u;a.target='_blank';a.click()}}
+ catch(x){alert('No se pudo generar el PDF: '+(x.message||x))}
+ b.disabled=false;b.textContent=t0};
 $('hhoyb').onclick=()=>{hoy();$('hhoym').classList.remove('hidden')};$('hhoyc').onclick=()=>$('hhoym').classList.add('hidden');$('hhoym').onclick=e=>{if(e.target.id==='hhoym')$('hhoym').classList.add('hidden')};
 document.addEventListener('keydown',e=>{if($('app-hor').style.display==='none'||!D||/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName))return;if(e.key==='ArrowLeft')mv(-1);if(e.key==='ArrowRight')mv(1)});
 function showRes(){$('hzw').classList.add('hidden');$('hres').classList.remove('hidden');
