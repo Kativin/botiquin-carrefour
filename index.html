@@ -317,6 +317,11 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
 .htb thead th small{display:block;font-weight:500;opacity:.8;font-size:10px}
 .htip{position:fixed;z-index:9999;background:#0f172a;color:#fff;border-radius:10px;padding:8px 11px;font-size:12.5px;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:320px;line-height:1.45}.htip b{color:#fbbf24}
 .htip .gp{color:#fca5a5}
+.htb td.hc{position:relative}.hed{position:absolute;top:1px;right:1px;font-size:9px;line-height:1;cursor:pointer;opacity:.55;filter:grayscale(.3);z-index:1;text-shadow:none}.hed:hover{opacity:1;transform:scale(1.35)}.hed.edt{opacity:1;filter:none}
+.htb.ano .hed,.htb.tri .hed{font-size:7px;top:0;right:0}
+.hedo{display:flex;flex-direction:column;gap:8px}.hedo>label{display:flex;align-items:center;gap:8px;font-size:14px;cursor:pointer;padding:6px 8px;border:1px solid var(--bd);border-radius:10px}.hedo>label:has(input:checked){border-color:#2563eb;background:#eff6ff}
+.hedb{display:inline-block;min-width:34px;padding:3px 6px;border-radius:6px;text-align:center;font-size:11px}
+.hedl{display:flex;gap:8px;padding:0 4px 4px 30px}.hedl label{display:flex;flex-direction:column;font-size:12px;color:var(--mut);gap:2px}.hedl input{padding:6px;border:1px solid var(--bd);border-radius:8px;font-size:14px;width:105px}.hedl label:last-child input{width:70px}
 .hc.cd-r{background:#dc2626;color:#fff;font-weight:800;font-size:11px}.hc.cd-p{background:#ec4899;color:#fff;font-weight:800;font-size:11px}.hc.cd-g{background:#e5e7eb;color:#4b5563;font-weight:800;font-size:11px}.htb.ano .hc[class*=cd-],.htb.tri .hc[class*=cd-]{font-size:7.5px;letter-spacing:-.4px}
 .htb .gapc{box-shadow:inset 3px 0 0 #dc2626,inset -3px 0 0 #dc2626}.htb thead th.gapc{box-shadow:inset 3px 0 0 #dc2626,inset -3px 0 0 #dc2626,inset 0 3px 0 #dc2626}.htb tbody tr:last-child .gapc{box-shadow:inset 3px 0 0 #dc2626,inset -3px 0 0 #dc2626,inset 0 -3px 0 #dc2626}
 #htri button{font-size:12.5px}.htb.ano tfoot td,.htb.tri tfoot td{font-size:8.5px;padding:4px 0;letter-spacing:-.3px}.htb.tri .hc{font-size:8.5px;letter-spacing:-.3px}
@@ -402,7 +407,7 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
   <div class="tile" data-go="dos"><span class="ver">v2.1<span class="pop"><b>Novedades v2.1</b><i>Dossier completo: todas las páginas, con las tablas sustituidas por las rehechas</i><i>Tablas rehechas: foto, código de barras grande, artículo, precios, stock y ubicación</i><i>Opción de ver el PDF original con los códigos</i><i>Códigos de barras justo sobre el EAN y stock en una columna alineada</i><i>Lee los EAN de un PDF (también dentro de imágenes)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 12v6M11 12v6M12.5 12v6M14.5 12v6M16 12v6"/></svg></div><b>Dossier con Stock</b><small>Códigos de barras y stock sobre un PDF</small></div>
   <div class="tile" data-go="top"><span class="ver">v1.3<span class="pop"><b>Novedades v1.3</b><i>Reporte impreso: todas las fichas alineadas y del mismo tamaño</i><i>El reporte impreso se ajusta siempre a una sola página</i><i>Listas en vertical: Top y Flop lado a lado</i><i>✕ en cada artículo para quitarlo y que entre el siguiente</i><i>Top 5 y Flop 5 por importe y por unidades</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg></div><b>TOP Ventas</b><small>Top y Flop 5 por importe y unidades</small></div>
-  <div class="tile locked" data-go="hor"><span class="ver">v2.2<span class="pop"><b>Novedades v2.2</b><i>Se abre filtrado por Bazar</i><i>Desplegable con los informes guardados desde «Cargar presencia» del inicio</i><i>PDF en una hoja: trimestre con los 3 meses uno debajo de otro, año con los 4 trimestres</i><i>Botón para exportar a PDF e imprimir el horario visible</i><i>Desc. festivo como CF y desc. vacaciones como CV, en rojo</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="15.5" cy="15.5" r="3.2"/><path d="M15.5 14v1.6l1 .8"/></svg></div><b>Horarios Sancho</b><small>Horarios del equipo y huecos sin personal</small></div>
+  <div class="tile locked" data-go="hor"><span class="ver">v2.3<span class="pop"><b>Novedades v2.3</b><i>💬 en cada casilla para cambiar el día: laborable, DO, CF, CV o vacaciones</i><i>Se abre filtrado por Bazar</i><i>Desplegable con los informes guardados desde «Cargar presencia» del inicio</i><i>PDF en una hoja: trimestre con los 3 meses uno debajo de otro, año con los 4 trimestres</i><i>Botón para exportar a PDF e imprimir el horario visible</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="15.5" cy="15.5" r="3.2"/><path d="M15.5 14v1.6l1 .8"/></svg></div><b>Horarios Sancho</b><small>Horarios del equipo y huecos sin personal</small></div>
   <div class="tile locked" data-go="tkt"><span class="ver">v1.5<span class="pop"><b>Novedades v1.5</b><i>No deja imprimir sin al menos un artículo</i><i>Imprime desde un PDF: sin fecha, título ni dirección</i><i>Impresión limpia: sin fecha, título ni dirección del navegador</i><i>Añadir artículo manual con designación y precio, sin surtido</i><i>Botón Imprimir en A4</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h14v18l-2.3-1.5L14.3 21 12 19.5 9.7 21l-2.4-1.5L5 21z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/></svg></div><b>Creador Ticket</b><small>Crear tickets</small></div>
  </div>
 </section>
@@ -634,6 +639,19 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
   <div class="hwrap" id="hout"></div>
  </div>
  <div id="htip" class="htip hidden"></div>
+ <div id="hedm" class="modal hidden"><div class="mbox" style="max-width:420px">
+  <h3 style="margin:0 0 4px">✏️ Cambiar día</h3><div class="info" id="hedt" style="margin:0 0 12px"></div>
+  <div class="hedo">
+   <label><input type="radio" name="hedr" value="L"> 🕘 Día laborable</label>
+   <div id="hedl" class="hedl"><label>Entrada<input type="time" id="heda" step="900"></label><label>Salida<input type="time" id="hedb" step="900"></label><label>Horas<input type="number" id="hedh" step="0.25" min="0" max="24"></label></div>
+   <label><input type="radio" name="hedr" value="DO"> <b class="hc cd-g hedb">DO</b> Day Off</label>
+   <label><input type="radio" name="hedr" value="CF"> <b class="hc cd-r hedb">CF</b> Compensación festivo</label>
+   <label><input type="radio" name="hedr" value="CV"> <b class="hc cd-r hedb">CV</b> Compensación vacaciones</label>
+   <label><input type="radio" name="hedr" value="Vacaciones"> <b class="hc vac hedb">VAC</b> Vacaciones</label>
+  </div>
+  <div id="hede" style="color:#dc2626;font-weight:700;min-height:20px;margin-top:6px"></div>
+  <div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn sec" id="hedc">Cancelar</button><button class="btn" id="hedok">Guardar</button></div>
+ </div></div>
  <div id="hhoym" class="modal hidden"><div class="mbox" style="max-width:560px"><div class="hhoy" id="hhoy"></div><div style="text-align:right;margin-top:10px"><button class="btn" id="hhoyc">Cerrar</button></div></div></div>
 </main>
 <div id="printArea"></div>
@@ -2367,7 +2385,8 @@ $('hout').addEventListener('mouseleave',()=>tip.classList.add('hidden'));
 $('hgaps').addEventListener('click',e=>{const s=e.target.closest('[data-d]');if(!s)return;REF=dateOf(s.dataset.d);VIEW='sem';syncSeg();render()});
 /* ---------- celdas ---------- */
 const fdate=s=>{const d=dateOf(s);return DN[d.getDay()]+' '+d.getDate()+' '+MN[d.getMonth()].slice(0,3).toLowerCase()+' '+d.getFullYear()};
-function cell(w,date,mode){const r=cell0(w,date,mode);return GAPS.has(date)?r.replace('<td class="','<td class="gapc '):r}
+function cell(w,date,mode){let r=cell0(w,date,mode);if(GAPS.has(date))r=r.replace('<td class="','<td class="gapc ');
+ const ed=w.days[date]?.ed?' edt':'';return r.replace(/^<td([^>]*)>/,`<td$1><span class="hed${ed}" data-w="${esc(w.name)}" data-d="${date}" title="Cambiar">💬</span>`)}
 function cell0(w,date,mode){const d=w.days[date];
  if(!d)return `<td class="hc off"></td>`;
  const tipTxt=`<b>${esc(w.name)}</b><br>${fdate(date)}<br>`;
@@ -2452,6 +2471,26 @@ $('hpdf').onclick=async()=>{const b=$('hpdf'),t0=b.textContent,t=$('hout').query
   doc.setProperties({title:tit});doc.autoPrint();const u=doc.output('bloburl'),wn=window.open(u,'_blank');if(!wn){const a=document.createElement('a');a.href=u;a.target='_blank';a.click()}}
  catch(x){alert('No se pudo generar el PDF: '+(x.message||x))}
  b.disabled=false;b.textContent=t0};
+/* ---- editar una casilla ---- */
+let HE=null;
+const hedSync=()=>{const v=document.querySelector('input[name=hedr]:checked')?.value;$('hedl').style.display=v==='L'?'':'none'};
+const hedHrs=()=>{const a=tm($('heda').value),b=tm($('hedb').value);if(a!=null&&b!=null){let d=b-a;if(d<0)d+=1440;$('hedh').value=Math.round(d/60*100)/100}};
+$('hout').addEventListener('click',e=>{const ic=e.target.closest('.hed');if(!ic)return;e.stopPropagation();tip.classList.add('hidden');
+ const w=D.W.find(x=>x.name===ic.dataset.w),dt=ic.dataset.d,d=w.days[dt]||{};HE={w,dt};
+ $('hedt').innerHTML='<b>'+esc(w.name)+'</b> · '+fdate(dt);$('hede').textContent='';
+ const v=d.a!=null?'L':/^vac/i.test(d.code||'')?'Vacaciones':['DO','CF','CV'].includes((CSTY[d.code]||[d.code])[0])?(CSTY[d.code]||[d.code])[0]:(d.code?null:'L');
+ document.querySelectorAll('input[name=hedr]').forEach(r=>r.checked=r.value===v);
+ $('heda').value=d.a!=null?hm(d.a):'';$('hedb').value=d.b!=null?hm(d.b%1440):'';$('hedh').value=d.h??'';hedSync();$('hedm').classList.remove('hidden')});
+document.querySelectorAll('input[name=hedr]').forEach(r=>r.onchange=()=>{hedSync();if(r.value==='L')$('heda').focus()});
+$('heda').onchange=$('hedb').onchange=hedHrs;
+$('hedc').onclick=()=>$('hedm').classList.add('hidden');$('hedm').onclick=e=>{if(e.target.id==='hedm')$('hedm').classList.add('hidden')};
+$('hedok').onclick=()=>{const v=document.querySelector('input[name=hedr]:checked')?.value;if(!v){$('hede').textContent='Elige una opción';return}
+ const {w,dt}=HE;
+ if(v==='L'){const a=tm($('heda').value),b=tm($('hedb').value);if(a==null||b==null){$('hede').textContent='Indica la hora de entrada y de salida';return}
+  const h=parseFloat($('hedh').value)||Math.round(((b-a+1440)%1440)/60*100)/100;w.days[dt]={h,s:hm(a)+' - '+hm(b),a,b,ed:1}}
+ else w.days[dt]={code:v,ed:1};
+ try{localStorage.setItem('bot_hor',JSON.stringify(D))}catch(x){}
+ $('hedm').classList.add('hidden');render()};
 $('hhoyb').onclick=()=>{hoy();$('hhoym').classList.remove('hidden')};$('hhoyc').onclick=()=>$('hhoym').classList.add('hidden');$('hhoym').onclick=e=>{if(e.target.id==='hhoym')$('hhoym').classList.add('hidden')};
 document.addEventListener('keydown',e=>{if($('app-hor').style.display==='none'||!D||/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName))return;if(e.key==='ArrowLeft')mv(-1);if(e.key==='ArrowRight')mv(1)});
 function showRes(){$('hzw').classList.add('hidden');$('hres').classList.remove('hidden');
