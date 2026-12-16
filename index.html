@@ -364,6 +364,7 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
 .ixpick{position:relative;width:38px;height:42px;margin:4px 0 2px}.ixpick input{position:absolute;width:24px;height:24px;border:2px solid #9ca3af;border-radius:4px;padding:0;background:none;cursor:pointer}
 .ixpick #ixc1{left:2px;top:2px;z-index:2}.ixpick #ixc2{left:12px;top:13px}.ixpick button{position:absolute;background:none;border:0;color:#cbd5e1;font-size:10px;cursor:pointer;padding:0;width:12px;height:12px}.ixpick #ixswap{right:-2px;top:0}.ixpick #ixdef{left:0;bottom:-2px}
 .ixl.sel{background:#334155}
+#hidapps{display:none;gap:8px;margin-right:8px}#hidapps.vis{display:flex}body:not(.unl) .hidb{display:none!important}.tile.locked{display:none!important}
 </style>
 </head>
 <body>
@@ -371,7 +372,7 @@ body.unl .tile.locked{filter:none;opacity:1}body.unl .tile.locked::after{content
 <button id="home" class="hbtn" title="Volver al menú" style="display:none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg></button>
 <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M12 10v7M8.5 13.5h7"/></svg>
 <div><h1 id="htitle">Botiquín Todo en Uno Carrefour</h1><span id="hsub">Herramientas de tienda</span></div>
-<button class="btn hb2" id="hsur" style="margin-left:auto">📦 Cargar surtidos</button><button class="btn hb2" id="hcap">📋 Cargar Capturas Inventarios</button>
+<span id="hidapps" class="vis" style="margin-left:auto"><button class="hbtn hidb" data-go2="tkt" title="Creador Ticket" style="color:#fff"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h14v18l-2.3-1.5L14.3 21 12 19.5 9.7 21l-2.4-1.5L5 21z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/></svg></button><button class="hbtn hidb" data-go2="hor" title="Horarios Sancho" style="color:#fff"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="15.5" cy="15.5" r="3.2"/><path d="M15.5 14v1.6l1 .8"/></svg></button></span><button class="btn hb2" id="hsur">📦 Cargar surtidos</button><button class="btn hb2" id="hcap">📋 Cargar Capturas Inventarios</button>
 <button id="cfg" class="hbtn" title="Configuración" style="margin-left:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button><button id="lockb" class="hbtn" title="Desbloquear apps" style="margin-left:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path id="lockp" d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></button>
 <button class="btn hb3" id="bprint" style="margin-left:auto;display:none">🖨 Reporte PDF</button><button class="btn hb3" id="bprinti" style="display:none">🖼 Reporte con imágenes</button>
 <button class="btn" id="obal" style="margin-left:auto;display:none;background:#fff;color:#1e40af">🏷 Balizas Palets</button>
@@ -760,7 +761,7 @@ const show=v=>{
  document.getElementById('app-ima').style.display=v==='ima'?'':'none';
  document.getElementById('home').style.display=v==='menu'?'none':'flex';
  document.getElementById('cfg').style.display=document.getElementById('lockb').style.display=v==='menu'?'flex':'none';
- document.getElementById('hsur').style.display=document.getElementById('hcap').style.display=v==='menu'?'inline-block':'none';
+ document.getElementById('hidapps').classList.toggle('vis',v==='menu');document.getElementById('hsur').style.display=document.getElementById('hcap').style.display=v==='menu'?'inline-block':'none';
  document.getElementById('htitle').textContent=TT[v][0];document.getElementById('hsub').textContent=TT[v][1];
  document.getElementById('reload').style.visibility=v==='dif'?'visible':'hidden';
  document.getElementById('obal').style.display=v==='out'?'inline-block':'none';
@@ -771,6 +772,7 @@ const show=v=>{
 {const G=id=>document.getElementById(id);
 document.querySelectorAll('.tile.locked').forEach(t=>t.insertAdjacentHTML('beforeend','<div class="hidn"><span>🔒</span>App Oculta</div>'));
 const UNL=()=>document.body.classList.contains('unl');
+document.querySelectorAll('[data-go2]').forEach(b=>b.onclick=()=>show(b.dataset.go2));
 const setUnl=v=>{document.body.classList.toggle('unl',v);try{v?localStorage.setItem('botUnl','1'):localStorage.removeItem('botUnl')}catch(e){}
  G('lockb').classList.toggle('on',v);G('lockb').title=v?'Bloquear apps':'Desbloquear apps';G('lockp').setAttribute('d',v?'M8 11V7a4 4 0 0 1 7.5-2':'M8 11V7a4 4 0 0 1 8 0v4')};
 let pinGo=null;
