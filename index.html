@@ -382,6 +382,29 @@ header #ixmenu .ixdoc{color:#dbeafe}header #ixmenu .ixzoom button{background:rgb
 .ixpick #ixswap{right:-3px!important;top:-1px!important;width:14px!important;height:14px!important;display:flex;align-items:center;justify-content:center}.ixpick #ixswap:hover{color:#fff}
 .ixstatus{display:flex;align-items:center;justify-content:flex-end;gap:14px;height:22px;padding:0 10px;background:#16191d;border-top:1px solid #000;color:#9ca3af;font-size:11.5px;flex:none}
 .ixstatus .ixdoc{margin:0;color:#9ca3af;font-size:11.5px}.ixstatus .ixzoom{margin:0;gap:3px}.ixstatus .ixzoom button{width:18px;height:16px;font-size:11px;padding:0;background:#2f343b}.ixstatus .ixzoom b{min-width:40px;font-size:11.5px;color:#e5e7eb}
+#app-pde{padding:0!important}
+.pe{display:flex;flex-direction:column;height:calc(100vh - 80px);background:#e2e8f0}
+.pebar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:8px 12px;background:#fff;border-bottom:1px solid #cbd5e1}
+.pegrp{display:flex;align-items:center;gap:6px}.pegrp button{border:1px solid #cbd5e1;background:#f8fafc;border-radius:8px;padding:6px 10px;cursor:pointer;font-size:13px}.pegrp button:hover{background:#eef2ff}.pegrp button.on{background:#2563eb;color:#fff;border-color:#2563eb}
+.pegrp button.pri{background:#16a34a;color:#fff;border-color:#16a34a;font-weight:700}.pegrp label{display:flex;align-items:center;gap:4px;font-size:13px;color:#334155}
+.pegrp input[type=number]{width:58px;padding:4px;border:1px solid #cbd5e1;border-radius:6px}.pegrp input[type=color]{width:30px;height:26px;border:0;padding:0;background:none}.pegrp select{padding:4px;border:1px solid #cbd5e1;border-radius:6px}
+#pezv{min-width:46px;text-align:center;font-size:13px}
+.pemain{flex:1;overflow:auto;position:relative}
+.pedrop{max-width:620px;margin:40px auto}.pedrop.hidden{display:none}
+.pepages{display:flex;flex-direction:column;align-items:center;gap:18px;padding:20px}
+.pepage{position:relative;background:#fff;box-shadow:0 4px 18px rgba(0,0,0,.18)}.pepage canvas{display:block;width:100%;height:100%}
+.pepage .pnum{position:absolute;left:-44px;top:0;font-size:12px;color:#64748b}
+.peov{position:absolute;inset:0}
+.peti{position:absolute;cursor:text;border-radius:2px}.pe.m-edit .peti:hover{outline:1.5px dashed #2563eb;background:rgba(37,99,235,.08)}.pe:not(.m-edit) .peti{pointer-events:none}
+.peo{position:absolute;box-sizing:border-box}.peo.sel{outline:1.5px solid #2563eb}
+.peo .h{position:absolute;right:-6px;bottom:-6px;width:11px;height:11px;background:#fff;border:1.5px solid #2563eb;border-radius:2px;cursor:nwse-resize;display:none}.peo.sel .h{display:block}
+.peo .x{position:absolute;right:-9px;top:-9px;width:18px;height:18px;border-radius:50%;background:#dc2626;color:#fff;font-size:11px;display:none;align-items:center;justify-content:center;cursor:pointer}.peo.sel .x{display:flex}
+.peo.t{white-space:pre;line-height:1.2;outline-offset:2px;cursor:move;min-width:6px}.peo.t[contenteditable=true]{cursor:text;outline:1.5px dashed #2563eb}
+.peo img{width:100%;height:100%;display:block;pointer-events:none;user-select:none}
+.peo.r{border:1px dashed transparent}.peo.r.sel{border-color:#2563eb}
+.pe.m-text .pepage,.pe.m-rect .pepage{cursor:crosshair}
+.pestat{padding:4px 12px;font-size:12px;color:#475569;background:#fff;border-top:1px solid #cbd5e1;min-height:18px}
+#pesigc{width:100%;height:180px;border:1px dashed #94a3b8;border-radius:10px;background:#fff;touch-action:none;cursor:crosshair}
 </style>
 </head>
 <body>
@@ -463,6 +486,7 @@ header #ixmenu .ixdoc{color:#dbeafe}header #ixmenu .ixzoom button{background:rgb
   <div class="tile" data-go="dos"><span class="ver">v2.1<span class="pop"><b>Novedades v2.1</b><i>Dossier completo: todas las páginas, con las tablas sustituidas por las rehechas</i><i>Tablas rehechas: foto, código de barras grande, artículo, precios, stock y ubicación</i><i>Opción de ver el PDF original con los códigos</i><i>Códigos de barras justo sobre el EAN y stock en una columna alineada</i><i>Lee los EAN de un PDF (también dentro de imágenes)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 12v6M11 12v6M12.5 12v6M14.5 12v6M16 12v6"/></svg></div><b>Dossier con Stock</b><small>Códigos de barras y stock sobre un PDF</small></div>
   <div class="tile" data-go="top"><span class="ver">v1.3<span class="pop"><b>Novedades v1.3</b><i>Reporte impreso: todas las fichas alineadas y del mismo tamaño</i><i>El reporte impreso se ajusta siempre a una sola página</i><i>Listas en vertical: Top y Flop lado a lado</i><i>✕ en cada artículo para quitarlo y que entre el siguiente</i><i>Top 5 y Flop 5 por importe y por unidades</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg></div><b>TOP Ventas</b><small>Top y Flop 5 por importe y unidades</small></div>
   <div class="tile" data-go="ima"><span class="ver">v1.9<span class="pop"><b>Novedades v1.9</b><i>Exportar a PDF</i><i>«Ajustar al lienzo» con clic derecho</i><i>Imán con guías al mover o estirar objetos (Ctrl lo desactiva)</i><i>Selector de color más limpio y barra de estado inferior con tamaño y zoom</i><i>Pestañas en el encabezado azul; doble clic para renombrar; se exporta con ese nombre</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg></div><b>Imaxia</b><small>Editor de imagen ligero</small></div>
+  <div class="tile" data-go="pde"><span class="ver">v1.0<span class="pop"><b>Novedades v1.0</b><i>Editar textos de un PDF</i><i>Añadir textos, imágenes y firmas, y tapar zonas</i><i>Exportar de nuevo a PDF conservando la calidad</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 17l5.5-5.5 2 2L11 19H9z"/></svg></div><b>PDF Editor</b><small>Editar textos, imágenes y firmas en PDF</small></div>
   <div class="tile locked" data-go="hor"><span class="ver">v2.3<span class="pop"><b>Novedades v2.3</b><i>💬 en cada casilla para cambiar el día: laborable, DO, CF, CV o vacaciones</i><i>Se abre filtrado por Bazar</i><i>Desplegable con los informes guardados desde «Cargar presencia» del inicio</i><i>PDF en una hoja: trimestre con los 3 meses uno debajo de otro, año con los 4 trimestres</i><i>Botón para exportar a PDF e imprimir el horario visible</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="15.5" cy="15.5" r="3.2"/><path d="M15.5 14v1.6l1 .8"/></svg></div><b>Horarios Sancho</b><small>Horarios del equipo y huecos sin personal</small></div>
   <div class="tile locked" data-go="tkt"><span class="ver">v1.5<span class="pop"><b>Novedades v1.5</b><i>No deja imprimir sin al menos un artículo</i><i>Imprime desde un PDF: sin fecha, título ni dirección</i><i>Impresión limpia: sin fecha, título ni dirección del navegador</i><i>Añadir artículo manual con designación y precio, sin surtido</i><i>Botón Imprimir en A4</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h14v18l-2.3-1.5L14.3 21 12 19.5 9.7 21l-2.4-1.5L5 21z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/></svg></div><b>Creador Ticket</b><small>Crear tickets</small></div>
  </div>
@@ -759,11 +783,53 @@ header #ixmenu .ixdoc{color:#dbeafe}header #ixmenu .ixzoom button{background:rgb
  <div id="ixdlg" class="modal hidden"><div class="mbox" style="max-width:420px"><h3 id="ixdt"></h3><div id="ixdb"></div>
   <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:16px"><button class="btn sec" id="ixdc">Cancelar</button><button class="btn" id="ixdo">Aceptar</button></div></div></div>
 </main>
+<main id="app-pde" style="display:none">
+ <div class="pe">
+  <div class="pebar">
+   <div class="pegrp" id="petools">
+    <button data-m="sel" class="on" title="Seleccionar y mover objetos">🖱 Seleccionar</button>
+    <button data-m="edit" title="Clic sobre un texto del PDF para cambiarlo">✏️ Editar texto</button>
+    <button data-m="text" title="Clic donde quieras añadir un texto nuevo">🔤 Añadir texto</button>
+    <button data-m="rect" title="Arrastra para tapar una zona con un recuadro">⬜ Tapar</button>
+    <button id="peimg" title="Insertar imagen (JPG o PNG)">🖼 Imagen</button>
+    <button id="pesig" title="Crear e insertar una firma">✍️ Firma</button>
+   </div>
+   <div class="pegrp" id="peopt">
+    <label>Tamaño <input type="number" id="pefs" value="12" min="4" max="200" step="0.5"></label>
+    <label>Color <input type="color" id="pecol" value="#000000"></label>
+    <label><input type="checkbox" id="pebold"> <b>N</b></label>
+    <select id="pefont"><option value="Helvetica">Helvetica / Arial</option><option value="Times">Times</option><option value="Courier">Courier</option></select>
+   </div>
+   <div class="pegrp" style="margin-left:auto">
+    <button id="pezo">−</button><b id="pezv">100%</b><button id="pezi">+</button>
+    <button id="pedel" title="Eliminar el objeto seleccionado (Supr)">🗑</button>
+    <button id="peundo" title="Deshacer (Ctrl+Z)">↶</button>
+    <button id="pesave" class="pri">💾 Exportar PDF</button>
+    <button id="peclose" title="Cerrar documento">✕</button>
+   </div>
+  </div>
+  <div class="pemain" id="pemain">
+   <div class="pedrop" id="pedrop"><div class="zone" id="pez"><span class="n">📄</span><h3>PDF Editor</h3><div class="fn">Arrastra aquí un documento <b>PDF</b> o pulsa para elegirlo</div><input type="file" accept="application/pdf,.pdf"></div></div>
+   <div class="pepages" id="pepages"></div>
+  </div>
+  <div class="pestat" id="pestat"></div>
+ </div>
+ <input type="file" id="peimgf" accept="image/png,image/jpeg" style="display:none">
+ <div id="pesigm" class="modal hidden"><div class="mbox" style="max-width:560px">
+  <h3 style="margin:0 0 8px">✍️ Firma</h3>
+  <div class="seg" id="pesigt" style="margin-bottom:8px"><button data-t="d" class="on">Dibujar</button><button data-t="w">Escribir</button></div>
+  <div id="pesigd"><canvas id="pesigc" width="1000" height="320"></canvas>
+   <div style="display:flex;gap:10px;align-items:center;margin-top:6px"><label>Color <input type="color" id="pesigk" value="#0b2a8a"></label><label>Grosor <input type="range" id="pesigw" min="1" max="10" value="3"></label><button class="btn sec" id="pesigx">Borrar</button></div></div>
+  <div id="pesigw2" class="hidden"><input id="pesigtx" placeholder="Escribe tu nombre" style="width:100%;box-sizing:border-box;padding:10px;font-size:18px;border:1px solid var(--bd);border-radius:8px">
+   <div id="pesigprev" style="font:44px 'Segoe Script','Brush Script MT','Lucida Handwriting',cursive;color:#0b2a8a;padding:14px 6px;min-height:70px;border-bottom:1px solid #cbd5e1"></div></div>
+  <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:12px"><button class="btn sec" id="pesigc0">Cancelar</button><button class="btn" id="pesigok">Insertar firma</button></div>
+ </div></div>
+</main>
 <div id="printArea"></div>
 <style id="pgsz">@media print{@page{size:A4 landscape;margin:8mm}}</style>
 
 <script>
-const TT={ima:['Imaxia','Editor de imagen · Botiquín'],hor:['Horarios Sancho','Botiquín Todo en Uno Carrefour'],tkt:['Creador Ticket','Botiquín Todo en Uno Carrefour'],menu:['Botiquín Todo en Uno Carrefour','Herramientas de tienda'],dif:['Diferencias Inventario','Botiquín Todo en Uno Carrefour'],bus:['Buscador v2','Botiquín Todo en Uno Carrefour'],out:['Listado Outlet','Botiquín Todo en Uno Carrefour'],map:['Reporte Mapeo','Botiquín Todo en Uno Carrefour'],cmp:['Compara Surtido','Botiquín Todo en Uno Carrefour'],dos:['Dossier con Stock','Botiquín Todo en Uno Carrefour'],top:['TOP Ventas','Botiquín Todo en Uno Carrefour']};
+const TT={pde:['PDF Editor','Botiquín Todo en Uno Carrefour'],ima:['Imaxia','Editor de imagen · Botiquín'],hor:['Horarios Sancho','Botiquín Todo en Uno Carrefour'],tkt:['Creador Ticket','Botiquín Todo en Uno Carrefour'],menu:['Botiquín Todo en Uno Carrefour','Herramientas de tienda'],dif:['Diferencias Inventario','Botiquín Todo en Uno Carrefour'],bus:['Buscador v2','Botiquín Todo en Uno Carrefour'],out:['Listado Outlet','Botiquín Todo en Uno Carrefour'],map:['Reporte Mapeo','Botiquín Todo en Uno Carrefour'],cmp:['Compara Surtido','Botiquín Todo en Uno Carrefour'],dos:['Dossier con Stock','Botiquín Todo en Uno Carrefour'],top:['TOP Ventas','Botiquín Todo en Uno Carrefour']};
 const show=v=>{
  document.getElementById('menu').style.display=v==='menu'?'':'none';
  document.getElementById('app-dif').style.display=v==='dif'?'':'none';
@@ -776,6 +842,7 @@ const show=v=>{
  document.getElementById('app-tkt').style.display=v==='tkt'?'':'none';
  document.getElementById('app-hor').style.display=v==='hor'?'':'none';
  document.getElementById('app-ima').style.display=v==='ima'?'':'none';
+ document.getElementById('app-pde').style.display=v==='pde'?'':'none';
  document.getElementById('home').style.display=v==='menu'?'none':'flex';
  document.getElementById('cfg').style.display=document.getElementById('lockb').style.display=v==='menu'?'flex':'none';
  document.getElementById('hidapps').classList.toggle('vis',v==='menu');document.getElementById('hsur').style.display=document.getElementById('hcap').style.display=v==='menu'?'inline-block':'none';
@@ -3175,6 +3242,147 @@ addEventListener('resize',()=>{if(active()){fitIx();draw()}});
 fitIx();new MutationObserver(()=>{fitIx();document.documentElement.style.overflow=document.body.style.overflow=active()?'hidden':'';if(active()){scrollTo(0,0);setTimeout(()=>{fitIx();draw()},30)}}).observe($('app-ima'),{attributes:true,attributeFilter:['style']});
 setTool('brush');tabs();
 window.__ima={newDoc,act,setTool,get L(){return L},openFile,readPSD,writePSD};
+})();
+</script>
+<script>
+/* ===================== PDF EDITOR ===================== */
+(()=>{
+const $=id=>document.getElementById(id);
+const PE=document.querySelector('#app-pde .pe');
+let DOC=null,BYTES=null,NAME='',PAGES=[],OBJ=[],SEL=null,MODE='sel',Z=1,HIST=[],idc=0;
+const PDFJS='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/',PDFLIB='https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js';
+const load=src=>new Promise((ok,ko)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=()=>ko(new Error('Sin conexión para cargar '+src.split('/').pop()));document.head.appendChild(s)});
+async function pdfjs(){if(!window.pdfjsLib){await load(PDFJS+'pdf.min.js')}if(!pdfjsLib.GlobalWorkerOptions.workerSrc)pdfjsLib.GlobalWorkerOptions.workerSrc=PDFJS+'pdf.worker.min.js';return pdfjsLib}
+const stat=t=>$('pestat').textContent=t;
+const snap=()=>{HIST.push(JSON.stringify(OBJ));if(HIST.length>40)HIST.shift()};
+/* ---------- abrir ---------- */
+const z=$('pez'),inp=z.querySelector('input');
+z.onclick=()=>inp.click();inp.onclick=e=>e.stopPropagation();inp.onchange=()=>{inp.files[0]&&open(inp.files[0]);inp.value=''};
+z.ondragover=e=>{e.preventDefault();z.classList.add('over')};z.ondragleave=()=>z.classList.remove('over');
+z.ondrop=e=>{e.preventDefault();z.classList.remove('over');e.dataTransfer.files[0]&&open(e.dataTransfer.files[0])};
+$('pemain').ondragover=e=>e.preventDefault();$('pemain').ondrop=e=>{e.preventDefault();const f=e.dataTransfer.files[0];if(!f)return;if(DOC&&/^image\/(png|jpeg)/.test(f.type))addImageFile(f);else open(f)};
+async function open(f){const fn=z.querySelector('.fn');
+ try{const buf=new Uint8Array(await f.arrayBuffer());if(!(buf[0]===0x25&&buf[1]===0x50&&buf[2]===0x44&&buf[3]===0x46))throw new Error('solo se admiten documentos PDF');
+  fn.textContent='Analizando '+f.name+'…';const lib=await pdfjs();BYTES=buf.slice();NAME=f.name.replace(/\.pdf$/i,'');
+  DOC=await lib.getDocument({data:buf}).promise;OBJ=[];HIST=[];SEL=null;PAGES=[];
+  for(let n=1;n<=DOC.numPages;n++){const pg=await DOC.getPage(n),vp=pg.getViewport({scale:1}),tc=await pg.getTextContent();
+   const items=tc.items.filter(it=>it.str&&it.str.trim()).map(it=>{const [a,b,,,e,f2]=it.transform,fs=Math.hypot(a,b)||10,[x,y]=vp.convertToViewportPoint(e,f2);
+    const st=tc.styles[it.fontName]||{},fam=(st.fontFamily||'')+' '+(it.fontName||'');
+    return {s:it.str,x,base:y,w:it.width||fs*it.str.length*.5,fs,font:/serif/i.test(st.fontFamily||'')&&!/sans/i.test(st.fontFamily||'')?'Times':/mono/i.test(st.fontFamily||'')?'Courier':'Helvetica',bold:/bold|black|heavy/i.test(fam)}});
+   PAGES.push({pg,vp,items,w:vp.width,h:vp.height,vb:vp.viewBox,rot:pg.rotate})}
+  $('pedrop').classList.add('hidden');fn.innerHTML='Arrastra aquí un documento <b>PDF</b> o pulsa para elegirlo';
+  fitZoom();await renderAll();const nt=PAGES.reduce((a,p)=>a+p.items.length,0);
+  stat(NAME+'.pdf · '+PAGES.length+' página'+(PAGES.length>1?'s':'')+' · '+nt+' textos editables'+(nt?'':' (parece un PDF escaneado: no tiene texto, solo imagen)'))}
+ catch(x){fn.textContent='⚠ '+x.message}}
+function fitZoom(){const w=$('pemain').clientWidth-110,mw=Math.max(...PAGES.map(p=>p.w));Z=Math.max(.4,Math.min(1.6,w/mw));$('pezv').textContent=Math.round(Z*100)+'%'}
+/* ---------- pintar páginas ---------- */
+async function renderAll(){const box=$('pepages');box.innerHTML='';
+ for(let i=0;i<PAGES.length;i++){const P=PAGES[i],d=document.createElement('div');d.className='pepage';d.dataset.p=i;d.style.width=P.w*Z+'px';d.style.height=P.h*Z+'px';
+  const c=document.createElement('canvas'),dpr=Math.min(2,devicePixelRatio||1);c.width=P.w*Z*dpr;c.height=P.h*Z*dpr;d.innerHTML=`<span class="pnum">${i+1}</span>`;d.appendChild(c);
+  const ov=document.createElement('div');ov.className='peov';d.appendChild(ov);box.appendChild(d);P.cv=c;P.ov=ov;
+  P.task=P.pg.render({canvasContext:c.getContext('2d'),viewport:P.pg.getViewport({scale:Z*dpr})});}
+ for(const P of PAGES){try{await P.task.promise}catch(x){}}
+ drawOv()}
+function drawOv(){PAGES.forEach((P,i)=>{const ov=P.ov;ov.innerHTML='';
+  // textos originales (zonas clicables en modo «Editar texto»)
+  P.items.forEach((it,k)=>{if(OBJ.some(o=>o.type==='edit'&&o.page===i&&o.k===k))return;const e=document.createElement('div');e.className='peti';
+   Object.assign(e.style,{left:it.x*Z+'px',top:(it.base-it.fs*.92)*Z+'px',width:Math.max(4,it.w)*Z+'px',height:it.fs*1.18*Z+'px'});e.title=it.s;e.onpointerdown=ev=>{if(MODE!=='edit')return;ev.stopPropagation();ev.preventDefault();editItem(i,k)};ov.appendChild(e)});
+  OBJ.filter(o=>o.page===i).forEach(o=>ov.appendChild(objEl(o)))})}
+const css=(o,e)=>Object.assign(e.style,{left:o.x*Z+'px',top:o.y*Z+'px',width:o.type==='text'||o.type==='edit'?'auto':o.w*Z+'px',height:o.type==='text'||o.type==='edit'?'auto':o.h*Z+'px'});
+function objEl(o){const e=document.createElement('div');e.className='peo'+(o.type==='text'||o.type==='edit'?' t':o.type==='rect'?' r':'')+(SEL===o.id?' sel':'');e.dataset.id=o.id;css(o,e);
+ if(o.type==='img')e.innerHTML=`<img src="${o.src}">`;
+ if(o.type==='rect')e.style.background=o.color;
+ if(o.type==='text'||o.type==='edit'){e.textContent=o.text;Object.assign(e.style,{fontSize:o.fs*Z+'px',color:o.color,fontWeight:o.bold?'700':'400',fontFamily:o.font==='Times'?'"Times New Roman",serif':o.font==='Courier'?'"Courier New",monospace':'Arial,Helvetica,sans-serif'});
+  if(o.type==='edit'){e.style.background=o.bg;e.style.padding='0 1px'}
+  e.ondblclick=()=>startEdit(e,o)}
+ e.insertAdjacentHTML('beforeend','<i class="h"></i><b class="x" title="Eliminar">✕</b>');
+ e.querySelector('.x').onpointerdown=ev=>{ev.stopPropagation();select(o.id);del()};
+ e.onpointerdown=ev=>{if(e.isContentEditable)return;ev.stopPropagation();select(o.id);const h=ev.target.classList.contains('h'),sx=ev.clientX,sy=ev.clientY,o0={...o};let moved=false;
+  const mv=m=>{const dx=(m.clientX-sx)/Z,dy=(m.clientY-sy)/Z;if(!moved){snap();moved=true}
+   if(h){if(o.type==='text'||o.type==='edit'){o.fs=Math.max(4,o0.fs*(1+dy/Math.max(10,o0.fs*1.2)))}else{o.w=Math.max(4,o0.w+dx);o.h=o.type==='img'&&!m.shiftKey?o.w*o0.h/o0.w:Math.max(4,o0.h+dy)}}
+   else{o.x=o0.x+dx;o.y=o0.y+dy}const n=objEl(o);e.replaceWith(n)};
+  const up=()=>{removeEventListener('pointermove',mv);removeEventListener('pointerup',up);drawOv()};addEventListener('pointermove',mv);addEventListener('pointerup',up)};
+ return e}
+function startEdit(e,o){select(o.id);e.contentEditable='true';e.focus();const r=document.createRange();r.selectNodeContents(e);const s=getSelection();s.removeAllRanges();s.addRange(r);
+ e.querySelectorAll('.h,.x').forEach(x=>x.remove());
+ e.onkeydown=k=>{k.stopPropagation();if(k.key==='Escape'){e.blur()}};
+ e.onblur=()=>{const t=e.innerText.replace(/\n$/,'');if(t!==o.text){snap();o.text=t}if(!o.text.trim()&&o.type==='text')OBJ=OBJ.filter(x=>x!==o);drawOv()}}
+/* ---------- selección y opciones ---------- */
+function select(id){SEL=id;document.querySelectorAll('.peo').forEach(e=>e.classList.toggle('sel',+e.dataset.id===id));const o=OBJ.find(x=>x.id===id);
+ if(o&&(o.type==='text'||o.type==='edit')){$('pefs').value=Math.round(o.fs*10)/10;$('pecol').value=o.color;$('pebold').checked=!!o.bold;$('pefont').value=o.font}}
+const cur=()=>OBJ.find(x=>x.id===SEL);
+const optCh=()=>{const o=cur();if(!o||!(o.type==='text'||o.type==='edit'))return;snap();o.fs=+$('pefs').value||o.fs;o.color=$('pecol').value;o.bold=$('pebold').checked;o.font=$('pefont').value;drawOv()};
+['pefs','pecol','pebold','pefont'].forEach(id=>$(id).onchange=optCh);
+function del(){if(SEL==null)return;snap();OBJ=OBJ.filter(o=>o.id!==SEL);SEL=null;drawOv()}
+$('pedel').onclick=del;$('peundo').onclick=()=>{if(!HIST.length)return;OBJ=JSON.parse(HIST.pop());SEL=null;drawOv()};
+document.addEventListener('keydown',e=>{if($('app-pde').style.display==='none'||!DOC||/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName)||document.activeElement?.isContentEditable)return;
+ if((e.key==='Delete'||e.key==='Backspace')&&SEL!=null){e.preventDefault();del()}if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'){e.preventDefault();$('peundo').click()}});
+/* ---------- modos ---------- */
+document.querySelectorAll('#petools [data-m]').forEach(b=>b.onclick=()=>setMode(b.dataset.m));
+function setMode(m){MODE=m;PE.className='pe m-'+m;document.querySelectorAll('#petools [data-m]').forEach(b=>b.classList.toggle('on',b.dataset.m===m));
+ stat({sel:'Pulsa un objeto para seleccionarlo; arrástralo para moverlo y usa la esquina para cambiar su tamaño. Doble clic en un texto para escribir.',edit:'Pulsa sobre cualquier texto del PDF para cambiarlo.',text:'Pulsa en la página donde quieras escribir.',rect:'Arrastra sobre la página para tapar una zona (color elegido en «Color»).'}[m])}
+const pageAt=e=>{const d=e.target.closest('.pepage');if(!d)return null;const r=d.getBoundingClientRect();return {i:+d.dataset.p,x:(e.clientX-r.left)/Z,y:(e.clientY-r.top)/Z,d}};
+$('pepages').addEventListener('pointerdown',e=>{const p=pageAt(e);if(!p)return;
+ if(MODE==='sel'){SEL=null;document.querySelectorAll('.peo.sel').forEach(x=>x.classList.remove('sel'));return}
+ if(MODE==='text'){e.preventDefault();snap();const o={id:++idc,type:'text',page:p.i,x:p.x,y:p.y-(+$('pefs').value)*.6,fs:+$('pefs').value||12,color:$('pecol').value,bold:$('pebold').checked,font:$('pefont').value,text:'Texto'};OBJ.push(o);drawOv();
+  setMode('sel');startEdit(document.querySelector(`.peo[data-id="${o.id}"]`),o);return}
+ if(MODE==='rect'){e.preventDefault();const o={id:++idc,type:'rect',page:p.i,x:p.x,y:p.y,w:1,h:1,color:$('pecol').value==='#000000'?'#ffffff':$('pecol').value};snap();OBJ.push(o);const r=p.d.getBoundingClientRect();
+  const mv=m=>{const x=(m.clientX-r.left)/Z,y=(m.clientY-r.top)/Z;o.w=Math.abs(x-p.x);o.h=Math.abs(y-p.y);o.x=Math.min(x,p.x);o.y=Math.min(y,p.y);drawOv()};
+  const up=()=>{removeEventListener('pointermove',mv);removeEventListener('pointerup',up);if(o.w<3||o.h<3){OBJ=OBJ.filter(x=>x!==o);HIST.pop()}SEL=o.id;drawOv()};addEventListener('pointermove',mv);addEventListener('pointerup',up)}});
+/* editar un texto original: se tapa con su color de fondo y se escribe encima */
+function editItem(i,k){const P=PAGES[i],it=P.items[k];snap();
+ const c=P.cv,sc=c.width/P.w,px=(x,y)=>{const d=c.getContext('2d').getImageData(Math.max(0,Math.min(c.width-1,Math.round(x*sc))),Math.max(0,Math.min(c.height-1,Math.round(y*sc))),1,1).data;return '#'+[d[0],d[1],d[2]].map(v=>v.toString(16).padStart(2,'0')).join('')};
+ const bg=px(it.x-2,it.base-it.fs*.5);
+ // color del texto: el píxel más oscuro/contrastado dentro de la caja
+ let tc='#000000';try{const x0=Math.round(it.x*sc),y0=Math.round((it.base-it.fs*.8)*sc),w=Math.max(1,Math.round(it.w*sc)),h=Math.max(1,Math.round(it.fs*.8*sc)),d=c.getContext('2d').getImageData(x0,y0,w,h).data,[br,bg2,bb]=[1,3,5].map(n=>parseInt(bg.slice(n,n+2),16));let best=0;
+  for(let q=0;q<d.length;q+=16){const df=Math.abs(d[q]-br)+Math.abs(d[q+1]-bg2)+Math.abs(d[q+2]-bb);if(df>best){best=df;tc='#'+[d[q],d[q+1],d[q+2]].map(v=>v.toString(16).padStart(2,'0')).join('')}}}catch(x){}
+ const o={id:++idc,type:'edit',page:i,k,x:it.x,y:it.base-it.fs*.92,fs:it.fs,font:it.font,bold:it.bold,color:tc,bg,text:it.s,ow:it.w,obase:it.base};OBJ.push(o);drawOv();
+ startEdit(document.querySelector(`.peo[data-id="${o.id}"]`),o)}
+/* ---------- imágenes ---------- */
+$('peimg').onclick=()=>DOC&&$('peimgf').click();
+$('peimgf').onchange=()=>{const f=$('peimgf').files[0];if(f)addImageFile(f);$('peimgf').value=''};
+function addImageFile(f){const r=new FileReader();r.onload=()=>placeImg(r.result);r.readAsDataURL(f)}
+function placeImg(src,wPt){const im=new Image();im.onload=()=>{const i=visPage(),P=PAGES[i],w=wPt||Math.min(P.w*.5,im.naturalWidth*.75),h=w*im.naturalHeight/im.naturalWidth;snap();
+  const o={id:++idc,type:'img',page:i,x:(P.w-w)/2,y:Math.max(20,(P.h-h)/2),w,h,src};OBJ.push(o);SEL=o.id;setMode('sel');drawOv()};im.src=src}
+function visPage(){const m=$('pemain').getBoundingClientRect();let best=0,bd=1e9;document.querySelectorAll('.pepage').forEach((d,i)=>{const r=d.getBoundingClientRect(),c=Math.abs((r.top+r.bottom)/2-(m.top+m.bottom)/2);if(c<bd){bd=c;best=i}});return best}
+/* ---------- firma ---------- */
+const sc=$('pesigc'),sx=sc.getContext('2d');let sMode='d',sDraw=false,sAny=false;
+const sClear=()=>{sx.clearRect(0,0,sc.width,sc.height);sAny=false};
+$('pesig').onclick=()=>{if(!DOC)return;sClear();$('pesigtx').value='';$('pesigprev').textContent='';$('pesigm').classList.remove('hidden')};
+$('pesigx').onclick=sClear;$('pesigc0').onclick=()=>$('pesigm').classList.add('hidden');
+document.querySelectorAll('#pesigt button').forEach(b=>b.onclick=()=>{sMode=b.dataset.t;document.querySelectorAll('#pesigt button').forEach(x=>x.classList.toggle('on',x===b));$('pesigd').classList.toggle('hidden',sMode!=='d');$('pesigw2').classList.toggle('hidden',sMode!=='w');if(sMode==='w')$('pesigtx').focus()});
+$('pesigtx').oninput=()=>{$('pesigprev').textContent=$('pesigtx').value;$('pesigprev').style.color=$('pesigk').value};
+const sp=e=>{const r=sc.getBoundingClientRect();return [(e.clientX-r.left)*sc.width/r.width,(e.clientY-r.top)*sc.height/r.height]};
+sc.onpointerdown=e=>{sDraw=true;sc.setPointerCapture(e.pointerId);sx.strokeStyle=$('pesigk').value;sx.lineWidth=+$('pesigw').value*2;sx.lineCap=sx.lineJoin='round';sx.beginPath();sx.moveTo(...sp(e));sx.lineTo(...sp(e));sx.stroke();sAny=true};
+sc.onpointermove=e=>{if(!sDraw)return;sx.lineTo(...sp(e));sx.stroke()};sc.onpointerup=()=>sDraw=false;
+$('pesigok').onclick=()=>{let c=sc;
+ if(sMode==='w'){const t=$('pesigtx').value.trim();if(!t)return;c=document.createElement('canvas');c.width=1200;c.height=300;const x=c.getContext('2d');x.font="150px 'Segoe Script','Brush Script MT','Lucida Handwriting',cursive";x.fillStyle=$('pesigk').value;x.textBaseline='middle';x.fillText(t,20,150)}
+ else if(!sAny)return;
+ // recortar a lo dibujado
+ const d=c.getContext('2d').getImageData(0,0,c.width,c.height).data;let x0=c.width,y0=c.height,x1=0,y1=0;for(let y=0;y<c.height;y++)for(let x=0;x<c.width;x++)if(d[(y*c.width+x)*4+3]>10){if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y}
+ if(x1<=x0)return;const t=document.createElement('canvas');t.width=x1-x0+10;t.height=y1-y0+10;t.getContext('2d').drawImage(c,-x0+5,-y0+5);
+ $('pesigm').classList.add('hidden');placeImg(t.toDataURL('image/png'),160)};
+/* ---------- zoom ---------- */
+const rez=async z=>{if(!DOC)return;Z=Math.max(.3,Math.min(3,z));$('pezv').textContent=Math.round(Z*100)+'%';await renderAll()};
+$('pezi').onclick=()=>rez(Z*1.2);$('pezo').onclick=()=>rez(Z/1.2);
+$('peclose').onclick=()=>{if(!DOC)return;if(OBJ.length&&!confirm('¿Cerrar el documento? Se perderán los cambios no exportados.'))return;DOC=null;OBJ=[];PAGES=[];$('pepages').innerHTML='';$('pedrop').classList.remove('hidden');stat('')};
+/* ---------- exportar ---------- */
+const hexRGB=h=>{const v=[1,3,5].map(n=>parseInt(h.slice(n,n+2),16)/255);return PDFLib.rgb(...v)};
+$('pesave').onclick=async()=>{if(!DOC)return;document.activeElement?.blur?.();const b=$('pesave'),t0=b.textContent;b.disabled=true;b.textContent='⏳ Generando…';
+ try{if(!window.PDFLib)await load(PDFLIB);const {PDFDocument,StandardFonts}=PDFLib,pdf=await PDFDocument.load(BYTES,{ignoreEncryption:true}),pages=pdf.getPages(),FC={};
+  const font=async(f,bold)=>{const k={Helvetica:bold?'HelveticaBold':'Helvetica',Times:bold?'TimesRomanBold':'TimesRoman',Courier:bold?'CourierBold':'Courier'}[f]||'Helvetica';return FC[k]||(FC[k]=await pdf.embedFont(StandardFonts[k]))};
+  const clean=(s,fn)=>[...s].map(ch=>{try{fn.encodeText(ch);return ch}catch(x){return '?'}}).join('');
+  for(const o of OBJ){const P=PAGES[o.page],pg=pages[o.page];if(!pg)continue;const vb=P.vb,X=x=>vb[0]+x,Y=(y,h)=>vb[3]-y-h;
+   if(o.type==='rect')pg.drawRectangle({x:X(o.x),y:Y(o.y,o.h),width:o.w,height:o.h,color:hexRGB(o.color)});
+   if(o.type==='img'){const bytes=Uint8Array.from(atob(o.src.split(',')[1]),c=>c.charCodeAt(0)),im=/image\/png/.test(o.src)?await pdf.embedPng(bytes):await pdf.embedJpg(bytes);pg.drawImage(im,{x:X(o.x),y:Y(o.y,o.h),width:o.w,height:o.h})}
+   if(o.type==='text'||o.type==='edit'){const fn=await font(o.font,o.bold),ls=o.text.split('\n'),lh=o.fs*1.2;
+    if(o.type==='edit'){const w=Math.max(o.ow,...ls.map(l=>fn.widthOfTextAtSize(clean(l,fn),o.fs)))+2;pg.drawRectangle({x:X(o.x)-1,y:Y(o.y,o.fs*1.18*ls.length),width:w,height:o.fs*1.18*ls.length+o.fs*.08,color:hexRGB(o.bg)})}
+    ls.forEach((l,n)=>pg.drawText(clean(l,fn),{x:X(o.x),y:vb[3]-(o.y+o.fs*.92+n*lh),size:o.fs,font:fn,color:hexRGB(o.color)}))}}
+  const out=await pdf.save(),a=document.createElement('a');a.href=URL.createObjectURL(new Blob([out],{type:'application/pdf'}));a.download=NAME+'_editado.pdf';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+  stat('✔ Exportado '+NAME+'_editado.pdf')}
+ catch(x){alert('No se pudo exportar: '+x.message)}
+ b.disabled=false;b.textContent=t0};
+setMode('sel');window.__pde={open,get OBJ(){return OBJ},get PAGES(){return PAGES},setMode,editItem};
 })();
 </script>
 </body>
