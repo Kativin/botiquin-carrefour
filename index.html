@@ -371,6 +371,10 @@ header #ixmenu .ixdoc{color:#dbeafe}header #ixmenu .ixzoom button{background:rgb
 .ixnp{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 10px}.ixnp button{display:flex;flex-direction:column;align-items:center;gap:4px;border:2px solid #e2e8f0;background:#fff;border-radius:10px;padding:8px 6px 6px;cursor:pointer;font-weight:700;font-size:12px;color:#334155;min-width:62px}
 .ixnp button i{display:block;border:2px solid #64748b;border-radius:2px;background:#f8fafc}.ixnp button.on{border-color:#2563eb;background:#eff6ff;color:#1d4ed8}.ixnp button.on i{border-color:#2563eb}
 .ixor{display:flex;gap:6px}.ixor button{border:2px solid #e2e8f0;background:#fff;border-radius:8px;padding:6px 10px;cursor:pointer;display:flex;align-items:center;gap:6px;font-size:12px}.ixor button.on{border-color:#2563eb;background:#eff6ff}.ixor i{display:inline-block;border:2px solid #475569;border-radius:2px}
+.ixtabs{display:flex;align-items:flex-end;gap:2px;background:#16191d;padding:4px 6px 0;height:32px;box-sizing:border-box;overflow:hidden}
+.ixtab{display:flex;align-items:center;gap:8px;max-width:200px;padding:5px 8px 6px 12px;background:#24282e;color:#9ca3af;border-radius:7px 7px 0 0;cursor:pointer;font-size:12.5px}.ixtab span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ixtab.on{background:#2a2e34;color:#fff}.ixtab b{font-weight:400;font-size:15px;line-height:1;padding:0 3px;border-radius:4px;color:#9ca3af}.ixtab b:hover{background:#dc2626;color:#fff}
+.ixtabn{background:none;border:0;color:#9ca3af;font-size:16px;cursor:pointer;padding:2px 8px 6px}.ixtabn:hover{color:#fff}
 </style>
 </head>
 <body>
@@ -451,7 +455,7 @@ header #ixmenu .ixdoc{color:#dbeafe}header #ixmenu .ixzoom button{background:rgb
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
   <div class="tile" data-go="dos"><span class="ver">v2.1<span class="pop"><b>Novedades v2.1</b><i>Dossier completo: todas las páginas, con las tablas sustituidas por las rehechas</i><i>Tablas rehechas: foto, código de barras grande, artículo, precios, stock y ubicación</i><i>Opción de ver el PDF original con los códigos</i><i>Códigos de barras justo sobre el EAN y stock en una columna alineada</i><i>Lee los EAN de un PDF (también dentro de imágenes)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 12v6M11 12v6M12.5 12v6M14.5 12v6M16 12v6"/></svg></div><b>Dossier con Stock</b><small>Códigos de barras y stock sobre un PDF</small></div>
   <div class="tile" data-go="top"><span class="ver">v1.3<span class="pop"><b>Novedades v1.3</b><i>Reporte impreso: todas las fichas alineadas y del mismo tamaño</i><i>El reporte impreso se ajusta siempre a una sola página</i><i>Listas en vertical: Top y Flop lado a lado</i><i>✕ en cada artículo para quitarlo y que entre el siguiente</i><i>Top 5 y Flop 5 por importe y por unidades</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/><path d="M15 8h4v4"/></svg></div><b>TOP Ventas</b><small>Top y Flop 5 por importe y unidades</small></div>
-  <div class="tile" data-go="ima"><span class="ver">v1.5<span class="pop"><b>Novedades v1.5</b><i>Abre archivos InDesign (.indd): vista previa e imágenes incrustadas</i><i>Ordenar capas arrastrando o con clic derecho</i><i>Clic derecho sobre un objeto para eliminarlo; Supr elimina el objeto seleccionado</i><i>Menús en el encabezado azul y barra de opciones fija</i><i>Nuevo lienzo con iconos A5–A2 y medidas en px o cm</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg></div><b>Imaxia</b><small>Editor de imagen ligero</small></div>
+  <div class="tile" data-go="ima"><span class="ver">v1.6<span class="pop"><b>Novedades v1.6</b><i>Varios proyectos en pestañas</i><i>Exportar a Adobe Illustrator (.ai)</i><i>Tipografías instaladas y selección de texto arrastrando o con doble clic</i><i>Abre archivos InDesign (.indd): vista previa e imágenes incrustadas</i><i>Ordenar capas arrastrando o con clic derecho</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg></div><b>Imaxia</b><small>Editor de imagen ligero</small></div>
   <div class="tile locked" data-go="hor"><span class="ver">v2.3<span class="pop"><b>Novedades v2.3</b><i>💬 en cada casilla para cambiar el día: laborable, DO, CF, CV o vacaciones</i><i>Se abre filtrado por Bazar</i><i>Desplegable con los informes guardados desde «Cargar presencia» del inicio</i><i>PDF en una hoja: trimestre con los 3 meses uno debajo de otro, año con los 4 trimestres</i><i>Botón para exportar a PDF e imprimir el horario visible</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="15.5" cy="15.5" r="3.2"/><path d="M15.5 14v1.6l1 .8"/></svg></div><b>Horarios Sancho</b><small>Horarios del equipo y huecos sin personal</small></div>
   <div class="tile locked" data-go="tkt"><span class="ver">v1.5<span class="pop"><b>Novedades v1.5</b><i>No deja imprimir sin al menos un artículo</i><i>Imprime desde un PDF: sin fecha, título ni dirección</i><i>Impresión limpia: sin fecha, título ni dirección del navegador</i><i>Añadir artículo manual con designación y precio, sin surtido</i><i>Botón Imprimir en A4</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h14v18l-2.3-1.5L14.3 21 12 19.5 9.7 21l-2.4-1.5L5 21z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/></svg></div><b>Creador Ticket</b><small>Crear tickets</small></div>
  </div>
@@ -704,7 +708,7 @@ header #ixmenu .ixdoc{color:#dbeafe}header #ixmenu .ixzoom button{background:rgb
   <div class="ixmenu" id="ixmenu">
    <div class="ixm"><button>Archivo</button><div class="ixdd">
     <a data-a="new">Nuevo… <kbd>Ctrl+N</kbd></a><a data-a="open">Abrir… <kbd>Ctrl+O</kbd></a><a data-a="place">Colocar como capa…</a><hr>
-    <a data-a="exp-png">Exportar PNG</a><a data-a="exp-jpg">Exportar JPG…</a><a data-a="exp-webp">Exportar WEBP</a><a data-a="exp-psd">Exportar PSD (con capas)</a>
+    <a data-a="exp-png">Exportar PNG</a><a data-a="exp-jpg">Exportar JPG…</a><a data-a="exp-webp">Exportar WEBP</a><a data-a="exp-psd">Exportar PSD (con capas)</a><a data-a="exp-ai">Exportar Adobe Illustrator (.ai)</a>
    </div></div>
    <div class="ixm"><button>Editar</button><div class="ixdd">
     <a data-a="undo">Deshacer <kbd>Ctrl+Z</kbd></a><a data-a="redo">Rehacer <kbd>Ctrl+Y</kbd></a><hr>
@@ -730,6 +734,7 @@ header #ixmenu .ixdoc{color:#dbeafe}header #ixmenu .ixzoom button{background:rgb
    <span class="ixdoc" id="ixdoc"></span>
    <span class="ixzoom"><button data-a="zout">−</button><b id="ixz">100%</b><button data-a="zin">+</button><button data-a="zfit" title="Ajustar a pantalla (Ctrl+0)">⤢</button></span>
   </div>
+  <div class="ixtabs" id="ixtabs"></div>
   <div class="ixopts" id="ixopts"></div>
   <div class="ixbody">
    <div class="ixtools" id="ixtools"></div>
@@ -2643,7 +2648,20 @@ const push=()=>{undo.push(snap());if(undo.length>25)undo.shift();redo=[]};
 const doUndo=()=>{if(float)return cancelFloat();if(!undo.length)return;redo.push(snap());restore(undo.pop())};
 const doRedo=()=>{if(!redo.length)return;undo.push(snap());restore(redo.pop())};
 /* ---------- documento ---------- */
-function newDoc(w,h,bg){W=w;H=h;L=[newLayer('Fondo',bg)];cur=0;sel=null;selEdge=null;float=null;undo=[];redo=[];crop=null;$('ixempty').classList.add('hidden');fit();ui()}
+/* ---------- pestañas: varios proyectos abiertos ---------- */
+let PROJ=[],pi=-1,untitled=0;
+function saveP(){if(pi<0||!PROJ[pi])return;if(float)commitFloat();Object.assign(PROJ[pi],{W,H,L,cur,zoom,panX,panY,sel,selEdge,undo,redo,SELL})}
+function loadP(i){if(TX)endText(true);pi=i;const p=PROJ[i];({W,H,L,cur,zoom,panX,panY,sel,selEdge,undo,redo,SELL}=p);float=null;crop=null;drag=null;live=null;
+ $('ixempty').classList.toggle('hidden',!!W);ui();tabs()}
+function tabs(){$('ixtabs').innerHTML=PROJ.map((p,i)=>`<div class="ixtab${i===pi?' on':''}" data-i="${i}" title="${p.name.replace(/"/g,'&quot;')}"><span>${p.name.replace(/</g,'&lt;')}</span><b data-x="${i}" title="Cerrar">×</b></div>`).join('')+'<button class="ixtabn" title="Nuevo lienzo (Ctrl+N)">＋</button>';
+ $('ixtabs').querySelectorAll('.ixtab').forEach(t=>t.onclick=e=>{const x=e.target.dataset.x;if(x!=null){closeTab(+x);return}const i=+t.dataset.i;if(i===pi)return;saveP();loadP(i)});
+ $('ixtabs').querySelector('.ixtabn').onclick=()=>act('new')}
+function closeTab(i){if(PROJ[i].undo?.length&&!confirm('¿Cerrar «'+PROJ[i].name+'»? Se perderán los cambios que no hayas exportado.'))return;
+ if(i===pi&&TX)endText(false);saveP();PROJ.splice(i,1);
+ if(!PROJ.length){pi=-1;W=0;H=0;L=[];sel=null;selEdge=null;float=null;undo=[];redo=[];$('ixempty').classList.remove('hidden');$('ixdoc').textContent='';$('ixlayers').innerHTML='';tabs();draw();return}
+ loadP(i<pi||pi>=PROJ.length?Math.min(PROJ.length-1,Math.max(0,pi-(i<pi?1:0))):Math.min(i,PROJ.length-1))}
+function newDoc(w,h,bg,name){if(TX)endText(true);saveP();W=w;H=h;L=[newLayer('Fondo',bg)];cur=0;sel=null;selEdge=null;float=null;undo=[];redo=[];crop=null;SELL=new Set();
+ PROJ.push({name:name||('Sin título '+(++untitled))});pi=PROJ.length-1;$('ixempty').classList.add('hidden');fit();saveP();ui();tabs()}
 function fit(){const r=V.getBoundingClientRect();zoom=Math.min(1,(r.width-40)/W,(r.height-40)/H)||1;panX=(r.width-W*zoom)/2;panY=(r.height-H*zoom)/2;draw()}
 const setZoom=(z,cx,cy)=>{const r=V.getBoundingClientRect();cx??=r.width/2;cy??=r.height/2;z=Math.max(.05,Math.min(32,z));
  const dx=(cx-panX)/zoom,dy=(cy-panY)/zoom;zoom=z;panX=cx-dx*zoom;panY=cy-dy*zoom;draw()};
@@ -2770,13 +2788,19 @@ function opts(){const o=$('ixopts'),rng=(k,l,a,b,u='')=>`<label>${l}<input type=
   grad:'<span>Arrastra: del color principal al secundario</span>'+rng('op','Opacidad',1,100,'%'),
   shape:`<label>Forma<select data-o="shp"><option value="rect">Rectángulo</option><option value="rrect">Rect. redondeado</option><option value="ell">Elipse</option></select></label>`+chk('fill','Relleno (principal)')+chk('stroke','Borde (secundario)')+`<label>Grosor<input type="number" data-o="sw" min="1" max="200" value="${O.sw}"></label>`,
   line:`<label>Grosor<input type="number" data-o="sw" min="1" max="200" value="${O.sw}"></label><span>Mayús: ángulos de 45°</span>`,
-  text:`<label>Fuente<select data-o="font">${['Arial','Verdana','Tahoma','Trebuchet MS','Georgia','Times New Roman','Courier New','Impact','Comic Sans MS'].map(f=>`<option ${O.font===f?'selected':''}>${f}</option>`).join('')}</select></label><label>Tamaño<input type="number" data-o="fs" min="4" max="800" value="${O.fs}"></label>`+chk('bold','<b>N</b>')+chk('ital','<i>K</i>')+'<span>Clic para escribir · Ctrl+Intro para terminar · doble clic en un texto para editarlo</span>',
+  text:`<label>Fuente<select data-o="font" style="max-width:170px">${FONTS.map(f=>`<option ${O.font===f?'selected':''}>${f}</option>`).join('')}</select></label><label>Tamaño<input type="number" data-o="fs" min="4" max="800" value="${O.fs}"></label>`+chk('bold','<b>N</b>')+chk('ital','<i>K</i>')+`<button data-a="fonts" title="Leer las tipografías instaladas en este ordenador">🔤 Fuentes del sistema</button>`+'<span>Clic para escribir · Ctrl+Intro para terminar · arrastra o doble clic para seleccionar</span>',
   pick:'<span>Clic: color principal · Alt+clic: secundario</span>',hand:'<span>Arrastra para desplazar · rueda para zoom</span>',zoom:'<span>Clic para acercar · Alt+clic para alejar</span>'};
  o.innerHTML=T[tool]||'';if(tool==='shape')o.querySelector('[data-o=shp]').value=O.shp||'rect';
  o.querySelectorAll('[data-o]').forEach(i=>i.oninput=i.onchange=()=>{const k=i.dataset.o;O[k]=i.type==='checkbox'?i.checked:i.type==='range'||i.type==='number'?+i.value:i.value;const v=o.querySelector(`[data-v="${k}"]`);if(v)v.textContent=i.value+(v.textContent.match(/[^\d.]+$/)||[''])[0];
   if(tool==='text'&&TX)styleTxt();draw()});
  o.querySelectorAll('[data-sm]').forEach(b=>b.onclick=()=>{O.selMode=b.dataset.sm;opts()});
  o.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>act(b.dataset.a))}
+/* tipografías: las instaladas en el equipo (API de fuentes locales de Chrome) o, si no, las comunes que estén disponibles */
+const FBASE=['Arial','Arial Black','Calibri','Cambria','Candara','Century Gothic','Comic Sans MS','Consolas','Constantia','Corbel','Courier New','Franklin Gothic Medium','Garamond','Georgia','Helvetica','Impact','Lucida Console','Lucida Sans Unicode','Palatino Linotype','Segoe UI','Segoe Print','Segoe Script','Tahoma','Times New Roman','Trebuchet MS','Verdana','Roboto','Open Sans','Montserrat','Lato','Poppins'];
+let FONTS=(()=>{try{const f=JSON.parse(localStorage.getItem('ixfonts')||'null');if(f&&f.length)return f}catch(x){}return FBASE.filter(f=>{try{return document.fonts.check('12px "'+f+'"')}catch(x){return true}})})();
+async function loadFonts(){try{if(!window.queryLocalFonts){alert('Este navegador no permite leer las fuentes instaladas (usa Chrome o Edge). Se muestran las fuentes comunes disponibles.');return}
+ const fs=await queryLocalFonts(),fam=[...new Set(fs.map(f=>f.family))].sort((a,b)=>a.localeCompare(b));if(!fam.length)return;FONTS=fam;try{localStorage.setItem('ixfonts',JSON.stringify(fam))}catch(x){}opts();alert('✔ '+fam.length+' tipografías instaladas cargadas')}
+ catch(x){alert('No se pudo leer las fuentes: '+(x.message||x)+'\nAcepta el permiso «Fuentes locales» cuando el navegador lo pida.')}}
 /* pincel: genera un “sello” circular con dureza */
 let tip=null,tipKey='';
 function getTip(col){const k=O.size+'|'+O.hard+'|'+col;if(k===tipKey)return tip;tipKey=k;const s=Math.max(1,O.size),c=mk(s,s),x=c.getContext('2d'),r=s/2;
@@ -2812,12 +2836,12 @@ function endText(keep){if(!TX)return;const s=TA.value;TA.classList.add('hidden')
 TA.oninput=styleTxt;TA.onkeydown=e=>{e.stopPropagation();if(e.key==='Escape')endText(false);if(e.key==='Enter'&&(e.ctrlKey||e.metaKey))endText(true)};
 /* ---------- ratón ---------- */
 let spaceDown=false;
-V.addEventListener('pointerdown',e=>{if(!W)return;try{V.setPointerCapture(e.pointerId)}catch(x){}const p=pt(e);document.querySelectorAll('.ixm.open').forEach(m=>m.classList.remove('open'));
+V.addEventListener('pointerdown',e=>{if(!W||e.target===TA)return;try{V.setPointerCapture(e.pointerId)}catch(x){}const p=pt(e);document.querySelectorAll('.ixm.open').forEach(m=>m.classList.remove('open'));
  const mode=e.shiftKey?'add':e.altKey?'sub':O.selMode;
  if(spaceDown||tool==='hand'||e.button===1){drag={k:'pan',sx:p.sx,sy:p.sy,px:panX,py:panY};return}
  if(tool==='zoom'){setZoom(zoom*(e.altKey?.5:2),p.sx,p.sy);return}
  if(tool==='text'){if(TX){endText(true);return}let li=-1;for(let i=L.length-1;i>=0;i--){const l=L[i];if(l.text&&l.vis&&p.x>=l.text.x-4&&p.y>=l.text.y-4&&hitText(l,p)){li=i;break}}
-  if(li>=0){cur=li;startText(p,li)}else startText(p,null);return}
+  if(li>=0){cur=li;startText(p,li);const a=txtIdx(TX.t,TA.value,p);drag={k:'tsel',a};TA.setSelectionRange(a,a)}else startText(p,null);return}
  if(tool==='pick'){const f=flatten().getContext('2d').getImageData(Math.floor(p.x),Math.floor(p.y),1,1).data;$(e.altKey?'ixc2':'ixc1').value=toHex(f[0],f[1],f[2]);return}
  if(e.button===2)return;
  if(tool==='move'&&!float&&!sel){const b0=vecOn()&&vbox(lay()),onH=b0&&vHandles(b0).some(q=>Math.hypot((q.x-p.x)*zoom,(q.y-p.y)*zoom)<9);if(!onH){const i=hitLayer(p);if(i>=0&&i!==cur){cur=i;ui()}}}
@@ -2842,6 +2866,7 @@ V.addEventListener('pointermove',e=>{if(!W)return;const p=pt(e);brushPos=p;
   if((e.shiftKey||lay().text)&&h.a!==.5&&h.b!==.5){const r=b.w/b.h,nh=Math.abs(x1-x0)/r;if(h.b===0)y0=y1-nh;else y1=y0+nh}
   vApply(lay(),b,{x:Math.min(x0,x1),y:Math.min(y0,y1),w:Math.max(1,Math.abs(x1-x0)),h:Math.max(1,Math.abs(y1-y0))},drag.p0);draw();return}
  if(drag.k==='vmove'){const b=drag.b0;vApply(lay(),b,{x:b.x+p.x-drag.p.x,y:b.y+p.y-drag.p.y,w:b.w,h:b.h},drag.p0);draw();return}
+ if(drag.k==='tsel'){if(!TX)return;const b=txtIdx(TX.t,TA.value,p);TA.setSelectionRange(Math.min(drag.a,b),Math.max(drag.a,b),b<drag.a?'backward':'forward');return}
  if(drag.k==='pan'){panX=drag.px+p.sx-drag.sx;panY=drag.py+p.sy-drag.sy;draw();return}
  if(drag.k==='fmove'){float.x=Math.round(drag.fx+p.x-drag.p.x);float.y=Math.round(drag.fy+p.y-drag.p.y);draw();return}
  if(drag.k==='scale'){const f=drag.f,h=drag.h;let x0=f.x,y0=f.y,x1=f.x+f.w,y1=f.y+f.h;
@@ -2862,6 +2887,7 @@ V.addEventListener('pointerup',e=>{if(!drag)return;const d=drag;drag=null;
   const r=rectOf(g.a,g.b);if(r.w<2||r.h<2){if(d.mode==='new')desel();return}
   const m=shapeMask(g.kind,g.a,g.b);setSel(m,d.mode==='int'?'int':d.mode);return}
  if(d.k==='paint'){stamp(live.c,live.erase?'destination-out':'source-over');if(live.op<1){/* opacidad: ya aplicada abajo */}live=null;thumbs();draw();return}
+ if(d.k==='tsel'){TA.focus();return}
  if(d.k==='vscale'||d.k==='vmove'){thumbs();return}
  if(d.k==='mk'&&tool!=='grad'){if(Math.hypot(d.b.x-d.a.x,d.b.y-d.a.y)<2){live=null;draw();return}push();live=null;const l=newLayer(tool==='line'?'Línea':{rect:'Rectángulo',rrect:'Rect. redondeado',ell:'Elipse'}[O.shp||'rect']);l.shape=shapeProps(d.a,d.b);renderShape(l);L.splice(cur+1,0,l);cur++;ui();return}
  if(d.k==='mk'){if(Math.hypot(d.b.x-d.a.x,d.b.y-d.a.y)<2){live=null;draw();return}push();const x=lay().c.getContext('2d');x.globalAlpha=live.op;x.drawImage(masked(live.c),0,0);x.globalAlpha=1;live=null;thumbs();draw();return}
@@ -2871,6 +2897,12 @@ V.addEventListener('pointerup',e=>{if(!drag)return;const d=drag;drag=null;
 stamp=(tmp,comp)=>{const x=lay().c.getContext('2d');x.save();x.globalAlpha=live?live.op:1;x.globalCompositeOperation=comp||'source-over';x.drawImage(masked(tmp),0,0);x.restore()};
 V.addEventListener('wheel',e=>{if(!W)return;e.preventDefault();const p=pt(e);if(e.ctrlKey||e.metaKey||(!e.deltaX&&!e.shiftKey)){setZoom(zoom*(e.deltaY<0?1.15:1/1.15),p.sx,p.sy)}else{panX-=e.deltaX||(e.shiftKey?e.deltaY:0);panY-=e.shiftKey?0:e.deltaY;draw()}},{passive:false});
 const rectOf=(a,b)=>({x:Math.round(Math.min(a.x,b.x)),y:Math.round(Math.min(a.y,b.y)),w:Math.round(Math.abs(b.x-a.x)),h:Math.round(Math.abs(b.y-a.y))});
+function txtIdx(t,str,p){const ls=str.split('\n'),x=mk(1,1).getContext('2d');x.font=fontStr(t);const li=Math.max(0,Math.min(ls.length-1,Math.floor((p.y-t.y)/(t.fs*1.2))));
+ const s=ls[li];let best=0,bd=1e9;for(let i=0;i<=s.length;i++){const d=Math.abs(t.x+x.measureText(s.slice(0,i)).width-p.x);if(d<bd){bd=d;best=i}}
+ return ls.slice(0,li).reduce((a,q)=>a+q.length+1,0)+best}
+V.addEventListener('dblclick',e=>{if(!W||e.target===TA)return;const p=pt(e);let li=-1;for(let i=L.length-1;i>=0;i--){const l=L[i];if(l.text&&(l.vis||TX)&&p.x>=l.text.x-4&&p.y>=l.text.y-4&&hitText(l,p)){li=i;break}}
+ if(li<0)return;if(!TX||TX.li!==li){if(tool!=='text')setTool('text');cur=li;startText(p,li)}drag=null;setTimeout(()=>{TA.focus();
+  const v=TA.value,i=txtIdx(TX.t,v,p);let a=i,b=i;while(a>0&&/\S/.test(v[a-1]))a--;while(b<v.length&&/\S/.test(v[b]))b++;if(a===b){a=0;b=v.length}TA.setSelectionRange(a,b)},10)});
 function hitText(l,p){const x=mk(1,1).getContext('2d');x.font=fontStr(l.text);const ls=l.text.s.split('\n'),w=Math.max(...ls.map(s=>x.measureText(s).width));return p.x<=l.text.x+w+4&&p.y<=l.text.y+ls.length*l.text.fs*1.2+4}
 function shapeProps(a,b){const r=rectOf(a,b);return tool==='line'?{k:'line',x1:a.x,y1:a.y,x2:b.x,y2:b.y,sw:O.sw,c1:c1()}:{k:O.shp||'rect',x:r.x,y:r.y,w:r.w,h:r.h,fill:O.fill,stroke:O.stroke,sw:O.sw,c1:c1(),c2:c2()}}
 function renderShape(l){const s=l.shape,x=l.c.getContext('2d');x.clearRect(0,0,W,H);x.beginPath();
@@ -2941,7 +2973,7 @@ const sl=(id,l,a,b,v)=>`<div class="ixf"><span>${l}</span><input type="range" id
 function copySel(cut){if(!W)return;commitFloat();const src=masked(lay().c),bb=bbox(src);if(!bb)return;const c=mk(bb.w,bb.h);c.getContext('2d').drawImage(src,-bb.x,-bb.y);clip={c,x:bb.x,y:bb.y};
  try{c.toBlob(b=>navigator.clipboard?.write?.([new ClipboardItem({'image/png':b})]).catch(()=>{}))}catch(x){}
  if(cut){push();const x=lay().c.getContext('2d');if(sel){x.save();x.globalCompositeOperation='destination-out';x.drawImage(sel,0,0);x.restore()}else x.clearRect(0,0,W,H);thumbs();draw()}}
-function pasteCanvas(c,x,y,name){if(!W){newDoc(c.width,c.height,null);L[0].c.getContext('2d').drawImage(c,0,0);L[0].name=name||'Capa 1';ui();return}
+function pasteCanvas(c,x,y,name){if(!W){newDoc(c.width,c.height,null,name);L[0].c.getContext('2d').drawImage(c,0,0);L[0].name=name||'Capa 1';ui();return}
  commitFloat();push();const l=newLayer(name||'Pegado');L.splice(cur+1,0,l);cur++;
  x??=Math.round((W-c.width)/2);y??=Math.round((H-c.height)/2);sel=null;selEdge=null;float={c,x,y,w:c.width,h:c.height,mode:'paste'};setTool('move');ui()}
 document.addEventListener('paste',e=>{if(!active()||TX)return;const it=[...(e.clipboardData?.items||[])].find(i=>i.type.startsWith('image/'));
@@ -2949,7 +2981,7 @@ document.addEventListener('paste',e=>{if(!active()||TX)return;const it=[...(e.cl
 /* ---------- abrir / importar ---------- */
 const imgFromBlob=b=>new Promise((ok,ko)=>{const u=URL.createObjectURL(b),i=new Image();i.onload=()=>{ok(i);URL.revokeObjectURL(u)};i.onerror=()=>ko(new Error('Formato no reconocido'));i.src=u});
 async function openFile(f,as){try{const n=(f.name||'imagen').toLowerCase(),buf=await f.arrayBuffer(),u8=new Uint8Array(buf);
-  if(n.endsWith('.psd')||(u8[0]===0x38&&u8[1]===0x42&&u8[2]===0x50&&u8[3]===0x53)){const p=readPSD(buf);if(as==='layer'){p.layers.forEach(l=>pasteCanvas(l.c,0,0,l.name));commitFloat()}else{newDoc(p.w,p.h,null);L=p.layers.map(l=>({...newLayer(l.name),c:l.c,vis:l.vis,op:l.op,blend:l.blend}));cur=L.length-1;ui()}return}
+  if(n.endsWith('.psd')||(u8[0]===0x38&&u8[1]===0x42&&u8[2]===0x50&&u8[3]===0x53)){const p=readPSD(buf);if(as==='layer'){p.layers.forEach(l=>pasteCanvas(l.c,0,0,l.name));commitFloat()}else{newDoc(p.w,p.h,null,f.name);L=p.layers.map(l=>({...newLayer(l.name),c:l.c,vis:l.vis,op:l.op,blend:l.blend}));cur=L.length-1;saveP();ui()}return}
   if(n.endsWith('.indd')||(u8[0]===0x06&&u8[1]===0x06&&u8[2]===0xED&&u8[3]===0xF5)){await openINDD(u8,f.name,as);return}
   if(n.endsWith('.ai')||n.endsWith('.pdf')||(u8[0]===0x25&&u8[1]===0x50&&u8[2]===0x44&&u8[3]===0x46)){const c=await pdfToCanvas(buf);place(c,f.name,as);return}
   const im=await imgFromBlob(new Blob([buf],{type:f.type||(n.endsWith('.svg')?'image/svg+xml':'')}));const c=mk(im.naturalWidth||im.width||800,im.naturalHeight||im.height||600);c.getContext('2d').drawImage(im,0,0,c.width,c.height);place(c,f.name,as)}
@@ -2966,7 +2998,7 @@ async function openINDD(u8,name,as){const txt=new TextDecoder('latin1').decode(u
  place(base,(prev.length?'Vista previa · ':'')+name,as);
  ims.slice(prev.length?1:0).filter(im=>!(prev.length===0&&toC(im).width===base.width&&toC(im).height===base.height)).forEach((im,k)=>{const c=toC(im);const l=newLayer('Imagen incrustada '+(k+1));l.vis=false;const x=l.c.getContext('2d'),sc=Math.min(1,W/c.width,H/c.height);x.drawImage(c,(W-c.width*sc)/2,(H-c.height*sc)/2,c.width*sc,c.height*sc);L.push(l)});
  ui();setTimeout(()=>alert('InDesign (.indd) es un formato cerrado: se ha abierto la vista previa que guarda el archivo'+(ims.length>1?' y '+(ims.length-1)+' imagen(es) incrustada(s) como capas ocultas':'')+'.\n\nPara editarlo con calidad completa, exporta desde InDesign a PDF y ábrelo en Imaxia.'),50)}
-function place(c,name,as){if(as==='layer'&&W)pasteCanvas(c,null,null,name);else{newDoc(c.width,c.height,null);L[0].c.getContext('2d').drawImage(c,0,0);L[0].name=name||'Fondo';ui()}}
+function place(c,name,as){if(as==='layer'&&W)pasteCanvas(c,null,null,name);else{newDoc(c.width,c.height,null,name);L[0].c.getContext('2d').drawImage(c,0,0);L[0].name=name||'Fondo';ui()}}
 async function pdfToCanvas(buf){if(!window.pdfjsLib){await new Promise((ok,ko)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';s.onload=ok;s.onerror=()=>ko(new Error('Sin conexión para leer AI/PDF'));document.head.appendChild(s)});
   pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js'}
  const pdf=await pdfjsLib.getDocument({data:buf}).promise,pg=await pdf.getPage(1),v0=pg.getViewport({scale:1}),sc=Math.min(4,Math.max(1,2000/Math.max(v0.width,v0.height))),vp=pg.getViewport({scale:sc});
@@ -3022,6 +3054,18 @@ function exportAs(t){if(!W)return;commitFloat();const f=flatten();
  if(t==='webp')f.toBlob(b=>dl(b,expName()+'.webp'),'image/webp',.92);
  if(t==='jpg')dlg('Exportar JPG',sl('jq','Calidad',10,100,O.jpgq)+'<div class="ixf"><span>Fondo</span><input type="color" id="jbg" value="#ffffff"></div>',q=>{O.jpgq=+q('#jq').value;const c=mk(W,H),x=c.getContext('2d');x.fillStyle=q('#jbg').value;x.fillRect(0,0,W,H);x.drawImage(f,0,0);c.toBlob(b=>dl(b,expName()+'.jpg'),'image/jpeg',O.jpgq/100)});
  if(t==='psd')dl(writePSD(),expName()+'.psd')}
+/* AI: Illustrator abre los .ai compatibles con PDF. Las formas van como vectores y el resto como imagen, cada capa por separado */
+function exportAI(){if(!W)return;commitFloat();if(!window.jspdf){alert('Sin conexión: no se pudo cargar el generador de PDF');return}
+ const k=.75,{jsPDF}=window.jspdf,doc=new jsPDF({unit:'pt',format:[W*k,H*k],orientation:W>H?'landscape':'portrait'});
+ const rgb=h=>hex(h);
+ L.forEach(l=>{if(!l.vis)return;const gs=l.op<1&&doc.GState?new doc.GState({opacity:l.op,'stroke-opacity':l.op}):null;if(gs)doc.setGState(gs);
+  if(l.shape&&l.blend==='source-over'){const s=l.shape;
+   if(s.k==='line'){doc.setDrawColor(...rgb(s.c1));doc.setLineWidth(s.sw*k);doc.setLineCap('round');doc.line(s.x1*k,s.y1*k,s.x2*k,s.y2*k)}
+   else{const st=(s.fill?'F':'')+(s.stroke?'D':'');if(st){if(s.fill)doc.setFillColor(...rgb(s.c1));if(s.stroke){doc.setDrawColor(...rgb(s.c2));doc.setLineWidth(s.sw*k)}
+    if(s.k==='ell')doc.ellipse((s.x+s.w/2)*k,(s.y+s.h/2)*k,s.w/2*k,s.h/2*k,st);else if(s.k==='rrect'){const r=Math.min(s.w,s.h)*.18*k;doc.roundedRect(s.x*k,s.y*k,s.w*k,s.h*k,r,r,st)}else doc.rect(s.x*k,s.y*k,s.w*k,s.h*k,st)}}}
+  else{const b=bbox(l.c);if(b){const c=mk(b.w,b.h);c.getContext('2d').drawImage(l.c,-b.x,-b.y);doc.addImage(c.toDataURL('image/png'),'PNG',b.x*k,b.y*k,b.w*k,b.h*k,undefined,'FAST')}}
+  if(gs)doc.setGState(new doc.GState({opacity:1,'stroke-opacity':1}))});
+ doc.setProperties({title:PROJ[pi]?.name||'Imaxia',creator:'Imaxia'});doc.save(expName()+'.ai')}
 /* ---------- acciones ---------- */
 function act(a){const need=!['new','open','zin','zout','zfit'].includes(a);if(need&&!W&&a!=='paste')return;
  switch(a){
@@ -3043,7 +3087,8 @@ function act(a){const need=!['new','open','zin','zout','zfit'].includes(a);if(ne
   q('#nd').onchange=()=>setWH();['#nw','#nh'].forEach(id=>q(id).oninput=()=>{if(pr){pr='';D.querySelectorAll('[data-p]').forEach(x=>x.classList.toggle('on',!x.dataset.p))}info()});info();break}
  case 'open':$('ixfile').dataset.as='open';$('ixfile').click();break;
  case 'place':$('ixfile').dataset.as='layer';$('ixfile').click();break;
- case 'exp-png':exportAs('png');break;case 'exp-jpg':exportAs('jpg');break;case 'exp-webp':exportAs('webp');break;case 'exp-psd':exportAs('psd');break;
+ case 'fonts':loadFonts();break;
+ case 'exp-png':exportAs('png');break;case 'exp-jpg':exportAs('jpg');break;case 'exp-webp':exportAs('webp');break;case 'exp-psd':exportAs('psd');break;case 'exp-ai':exportAI();break;
  case 'undo':doUndo();break;case 'redo':doRedo();break;
  case 'copy':copySel(false);break;case 'cut':copySel(true);break;case 'paste':if(clip)pasteCanvas(cl(clip.c),clip.x,clip.y);else navigator.clipboard?.read?.().then(async it=>{for(const i of it){const t=i.types.find(t=>t.startsWith('image/'));if(t){openFile(new File([await i.getType(t)],'pegado.png'),'layer');return}}}).catch(()=>{});break;
  case 'del':if(float){float=null;draw();break}if(!sel&&L.length>1){act('ldel');break}push();{const x=lay().c.getContext('2d');if(sel){x.save();x.globalCompositeOperation='destination-out';x.drawImage(sel,0,0);x.restore()}else x.clearRect(0,0,W,H)}thumbs();draw();break;
@@ -3107,7 +3152,7 @@ const ixMenu=$('ixmenu');document.querySelector('header #htitle').parentElement.
 const fitIx=()=>{ixMenu.style.display=active()?'':'none';const ix=document.querySelector('#app-ima .ix');ix.style.height=Math.max(300,innerHeight-ix.getBoundingClientRect().top-window.scrollY)+'px'};
 addEventListener('resize',()=>{if(active()){fitIx();draw()}});
 fitIx();new MutationObserver(()=>{fitIx();document.documentElement.style.overflow=document.body.style.overflow=active()?'hidden':'';if(active()){scrollTo(0,0);setTimeout(()=>{fitIx();draw()},30)}}).observe($('app-ima'),{attributes:true,attributeFilter:['style']});
-setTool('brush');
+setTool('brush');tabs();
 window.__ima={newDoc,act,setTool,get L(){return L},openFile,readPSD,writePSD};
 })();
 </script>
