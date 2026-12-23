@@ -406,6 +406,18 @@ header #ixmenu .ixdoc{color:#dbeafe}header #ixmenu .ixzoom button{background:rgb
 .pe.m-text .pepage,.pe.m-rect .pepage{cursor:crosshair}
 .pestat{padding:4px 12px;font-size:12px;color:#475569;background:#fff;border-top:1px solid #cbd5e1;min-height:18px}
 #pesigc{width:100%;height:180px;border:1px dashed #94a3b8;border-radius:10px;background:#fff;touch-action:none;cursor:crosshair}
+#bhead{display:none;align-items:center;gap:8px;margin-left:18px;flex:1;min-width:0;flex-wrap:wrap}
+#bhead .zone{display:flex;align-items:center;gap:6px;padding:5px 9px;border:1.5px dashed rgba(255,255,255,.55);background:rgba(255,255,255,.12);color:#fff;border-radius:10px;text-align:left;max-width:340px;min-height:0;margin:0}
+#bhead .zone,#bhead .bcz{flex-direction:row!important;justify-content:flex-start!important}#bhead .bcz>div:not(.spick):not(.fn):not(.pb){display:none}#app-bus{overflow:hidden}
+#bhead .zone.over{background:rgba(255,255,255,.3)}#bhead .zone svg,#bhead .zone h3,#bhead .zone>b,#bhead .zone .n{display:none}
+#bhead .zone::before{font-weight:800;font-size:12.5px;white-space:nowrap}#bzone::before{content:'📄 Surtido'}#bcap::before{content:'📋 Capturas'}
+#bhead .zone .fn{font-size:11.5px;color:#dbeafe;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:95px;margin:0}
+#bhead .spick{margin:0;display:flex;align-items:center}#bhead .spick select{max-width:135px;font-size:12px;padding:3px 4px;border-radius:7px;border:0}#bhead .spick .info{display:none}
+#bhead .zone .pb{position:absolute;left:8px;right:8px;bottom:2px;height:3px;margin:0}#bhead .zone .pt{display:none!important}
+#beanb{background:#fff;color:#1e40af;font-weight:800;padding:8px 14px}.bimgt{display:flex;align-items:center;gap:3px;font-size:17px;cursor:pointer;background:rgba(255,255,255,.14);padding:4px 8px;border-radius:8px}
+#bhead .bcnt{font-size:12px;color:#dbeafe;white-space:nowrap}#bfclr{display:none!important}
+#app-bus{padding-top:8px!important}#app-bus .tw{max-height:calc(100vh - 110px)}#app-bus #bres{margin-top:0}
+.fpop .fcol{display:flex;align-items:center;gap:6px;padding:8px 12px;font-weight:700;border-bottom:1px solid var(--bd);cursor:pointer}
 </style>
 </head>
 <body>
@@ -415,7 +427,7 @@ header #ixmenu .ixdoc{color:#dbeafe}header #ixmenu .ixzoom button{background:rgb
 <div><h1 id="htitle">Botiquín Todo en Uno Carrefour</h1><span id="hsub">Herramientas de tienda</span></div>
 <span id="hidapps" class="vis" style="margin-left:auto"><button class="hbtn hidb" data-go2="tkt" title="Creador Ticket" style="color:#fff"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h14v18l-2.3-1.5L14.3 21 12 19.5 9.7 21l-2.4-1.5L5 21z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/></svg></button><button class="hbtn hidb" data-go2="hor" title="Horarios Sancho" style="color:#fff"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="15.5" cy="15.5" r="3.2"/><path d="M15.5 14v1.6l1 .8"/></svg></button></span><button class="btn hb2" id="hsur">📦 Cargar surtidos</button><button class="btn hb2" id="hcap">📋 Cargar Capturas Inventarios</button>
 <button id="cfg" class="hbtn" title="Configuración" style="margin-left:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button><button id="lockb" class="hbtn" title="Desbloquear apps" style="margin-left:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path id="lockp" d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></button>
-<button class="btn hb3" id="bprint" style="margin-left:auto;display:none">🖨 Reporte PDF</button><button class="btn hb3" id="bprinti" style="display:none">🖼 Reporte con imágenes</button><button class="btn hb3" id="bpdfx" style="display:none">📊 Exportar Excel</button>
+<button class="btn hb3" id="bprint" style="margin-left:auto;display:none">🖨 Reporte PDF</button><button class="btn hb3" id="bprinti" style="display:none">🖼 Reporte con imágenes</button><button class="btn hb3" id="bpdfx" style="display:none;padding:6px 9px" title="Exportar a Excel"><svg width="22" height="22" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="3" fill="#1d6f42"/><rect x="12" y="5" width="8" height="14" rx="1" fill="#fff" opacity=".9"/><path d="M13.5 8h5M13.5 11h5M13.5 14h5M13.5 17h5" stroke="#1d6f42" stroke-width="1.2"/><path d="M5 8l5 8M10 8l-5 8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></button>
 <button class="btn" id="obal" style="margin-left:auto;display:none;background:#fff;color:#1e40af">🏷 Balizas Palets</button>
 <button class="btn" id="reload" style="margin-left:10px;display:none;background:#fff;color:#1e40af">📂 Cargar documentos</button>
 </header>
@@ -480,7 +492,7 @@ header #ixmenu .ixdoc{color:#dbeafe}header #ixmenu .ixzoom button{background:rgb
  <div id="basew" class="basew hidden"><div><b id="basewt">⚠ Falta seleccionar la carpeta del Botiquín</b><span id="basews">Elígela antes de empezar: ahí se guardan los surtidos y las fotos (T:\!RafaBazar\Botiquín Carrefour).</span></div><button class="btn" id="basewb">📁 Seleccionar carpeta</button></div>
  <div class="grid">
   <div class="tile" data-go="dif"><span class="ver">v2.3<span class="pop"><b>Novedades v2.3</b><i>Stock Teórico desde «Cantidad teórica» o «Buchmenge»</i><i>PDF: si no cabe en una página, negativos en una página y positivos en otra</i><i>Columnas renombradas: «Diferencia Unids.» y «Diferencia PVP»</i><i>PDF: columnas reajustadas, cada dato en una sola línea</i><i>EAN desde «Codi EAN/UPC» o «EAN/UPC-Code»</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg></div><b>Diferencias Inventario</b><small>Cruce de diferencias, surtido y capturas</small></div>
-  <div class="tile" data-go="bus"><span class="ver">v4.1<span class="pop"><b>Novedades v4.1</b><i>Columna Proveedor (Descr. Proveedor)</i><i>Exportar el listado a Excel con las columnas marcadas</i><i>Al cargar el surtido se muestra entero en pantalla, con filtros y buscador de EAN</i><i>El cuadro del surtido se pone en verde al cargarlo</i><i>Flecha ▾ en cada columna: ordenar y filtrar en el mismo menú</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M8.5 9v4M11 9v4M13.5 9v4"/></svg></div><b>Buscador v2</b><small>Búsqueda de EAN en el surtido</small></div>
+  <div class="tile" data-go="bus"><span class="ver">v4.2<span class="pop"><b>Novedades v4.2</b><i>Surtido y capturas en la barra superior y botón BUSCAR EAN en ventana</i><i>Reporte a pantalla completa; Secc y Fam en columnas separadas</i><i>Mostrar/ocultar columna dentro del filtro ▾</i><i>Columna Proveedor (Descr. Proveedor)</i><i>Exportar el listado a Excel con las columnas marcadas</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M8.5 9v4M11 9v4M13.5 9v4"/></svg></div><b>Buscador v2</b><small>Búsqueda de EAN en el surtido</small></div>
   <div class="tile" data-go="out"><span class="ver">v3.2<span class="pop"><b>Novedades v3.2</b><i>Balizas: se imprimen desde un PDF, sin fecha, título ni dirección</i><i>Balizas: el destino es obligatorio y empieza vacío en cada envío nuevo</i><i>Balizas: se puede añadir la misma sección varias veces con distinta unidad</i><i>Balizas: secciones del sector con «Añadir sección»; extras solo de otros sectores; unidad 1/2 Box</i><i>Balizas: las secciones a 0 no salen en la impresión</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><b>Listado Outlet</b><small>Artículos outlet por centro con stock y ubicación</small></div>
   <div class="tile" data-go="map"><span class="ver">v2.9<span class="pop"><b>Novedades v2.9</b><i>Avisa si el script de Google no está actualizado para borrar</i><i>Reportes online configurados de serie en todos los dispositivos</i><i>Eliminar reportes del historial (también online)</i><i>Segundo método de conexión para ordenadores con cuenta de Google de empresa</i><i>Conexión con Google más compatible con iPhone (requiere actualizar el script)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 17h3v4h-3"/></svg></div><b>Reporte Mapeo</b><small>Captura QR de ubicaciones y reporte para chequear</small></div>
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
@@ -529,36 +541,21 @@ header #ixmenu .ixdoc{color:#dbeafe}header #ixmenu .ixzoom button{background:rgb
 </section>
 </main>
 <main id="app-bus" style="display:none">
- <div class="bgrid">
-  <div class="card">
-   <h3 class="ct">1 · Surtido y capturas</h3>
-   <div class="bzrow">
-   <div class="zone" id="bzone"><span class="n">📄</span>
+ <div id="bhead"><div class="zone" id="bzone"><span class="n">📄</span>
     <svg viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="1.6"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M12 11v5M9.5 13.5 12 11l2.5 2.5"/></svg>
     <h3>Cargar informe de surtido</h3><div class="fn">Arrastra aquí o pulsa la carpeta (nombre con "REPORT_SURT")</div>
     <div class="pb"><i></i></div><div class="pt"></div>
     <input type="file" accept=".xlsx,.xls">
-   </div>
-   <div class="zone bcz" id="bcap"><svg viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="1.6" style="margin:0 auto 6px"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v3h6V3M9 11h6M9 15h4"/></svg><b>Reporte de capturas (opcional)</b><div class="fn">Arrastra aquí o pulsa (nombre con "Inventario-") para ver la cantidad contada y el pasillo</div><div class="pb"><i></i></div><div class="pt"></div><input type="file" accept=".xlsx,.xls"></div>
-   </div>
-   <div class="info" id="binfo">Sin surtido guardado.</div>
-  </div>
-  <div class="card">
-   <h3 class="ct">2 · Códigos EAN a buscar</h3>
-   <textarea id="beans" placeholder="Pega o escribe uno o varios EAN (uno por línea, o separados por espacios o comas)"></textarea>
-   <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
-    <button class="btn" id="bgo" disabled>🔍 Buscar</button>
-    <button class="btn sec" id="bclr">Limpiar</button>
-    <label class="f" style="flex-direction:row;align-items:center;gap:6px;margin-left:auto"><input type="checkbox" id="bimg"> Mostrar imágenes</label>
-   </div>
-  </div>
+   </div><div class="zone bcz" id="bcap"><svg viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="1.6" style="margin:0 auto 6px"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v3h6V3M9 11h6M9 15h4"/></svg><b>Reporte de capturas (opcional)</b><div class="fn">Arrastra aquí o pulsa (nombre con "Inventario-") para ver la cantidad contada y el pasillo</div><div class="pb"><i></i></div><div class="pt"></div><input type="file" accept=".xlsx,.xls"></div>
+  <button class="btn" id="beanb">🔍 BUSCAR EAN</button>
+  <label class="bimgt" title="Mostrar imágenes en el reporte"><input type="checkbox" id="bimg"> 🖼</label>
+  <span class="bcnt" id="bcnt"></span><span id="bfclr"></span><span id="binfo" hidden></span>
  </div>
+ <div id="beanm" class="modal hidden"><div class="mbox" style="max-width:560px"><h3 style="margin:0 0 8px">🔍 Buscar EAN</h3>
+  <textarea id="beans" placeholder="Pega o escribe uno o varios EAN (uno por línea, o separados por espacios o comas)" style="width:100%;box-sizing:border-box;height:220px"></textarea>
+  <div style="display:flex;gap:8px;margin-top:10px"><button class="btn sec" id="bclr">Limpiar (ver todo el surtido)</button><button class="btn sec" id="beanc" style="margin-left:auto">Cerrar</button><button class="btn" id="bgo" disabled>🔍 Buscar</button></div>
+ </div></div>
  <section id="bres" class="hidden">
-  <div class="filters">
-   <span style="font-size:13px;color:var(--mut)">Casilla = columna en el reporte · ▾ ordenar y filtrar</span>
-   <span class="msg" id="bcnt"></span>
-   <button class="btn sec" id="bfclr" style="display:none">✕ Quitar filtros</button>
-  </div>
   <div class="tw"><table><thead id="bth"></thead><tbody id="btb"></tbody></table></div>
  </section>
 </main>
@@ -1258,7 +1255,7 @@ document.getElementById('pdf').onclick=()=>{
 const $=id=>document.getElementById(id);
 const DROP=['um base','tipo almacen','balanza','mostrador','s lactosa','premium','bio','varios','nac-reg-lo','gourmet','navidad','prov. nac.','sin gluten','contep','artic. estructurado'];
 const COPY='Surtido_optimizado.xlsx';
-const BCOLS=[['img','Imagen'],['id','ID'],['ean','EAN'],['des','Designación'],['prov','Proveedor'],['sur','Surtido'],['sf','Secc/Fam'],['promo','Promo'],['pmp','PMP'],['pvp','PVP'],['pvpa','PVP Ant'],['pcb','PCB'],['stk','Stock'],['stknd','Stock ND'],['ubi','Ubicación'],['cc','Contado'],['pas','Pasillo'],['fap','FAP']];
+const BCOLS=[['img','Imagen'],['id','ID'],['ean','EAN'],['des','Designación'],['prov','Proveedor'],['sur','Surtido'],['sec','Secc'],['fam','Fam'],['promo','Promo'],['pmp','PMP'],['pvp','PVP'],['pvpa','PVP Ant'],['pcb','PCB'],['stk','Stock'],['stknd','Stock ND'],['ubi','Ubicación'],['cc','Contado'],['pas','Pasillo'],['fap','FAP']];
 const colOn={};BCOLS.forEach(c=>colOn[c[0]]=true);
 let dir=null,index=null,result=[],photoCache={};
 const nm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim();
@@ -1397,7 +1394,7 @@ let ALL=false,LIM=300; // sin EAN escritos se muestra el surtido completo (en pa
 $('bgo').onclick=()=>{
  const codes=$('beans').value.split(/[\s,;]+/).map(s=>s.trim()).filter(Boolean);ALL=!codes.length;LIM=300;
  const src=ALL?Object.keys(index.ix):codes;
- result=src.map(c=>{const r=index.ix[ek(c)];const o=r?{...r}:{nf:true,ean:c};
+ result=src.map(c=>{const r=index.ix[ek(c)];const o=r?{...r}:{nf:true,ean:c};if(r){const q=String(r.sf||'').split(' / ');o.sec=q[0]||'';o.fam=q[1]||''}
   const cp=CAP&&CAP.get(ek(c));if(cp){o.ccl=cp;o.cc=cp.reduce((a,x)=>a+x.cc,0);o.pas=cp.map(x=>x.pas).filter(Boolean)}else if(CAP){o.cc='';o.pas=[]}
   return o});
  $('bres').classList.remove('hidden');renderB();
@@ -1433,7 +1430,7 @@ function tableHTML(screen){
  const off=k=>screen&&!colOn[k]?' off':'';
  const sb=k=>k==='img'?'':`<button class="bfb${(bFil[k]&&bFil[k].size)||bSort===k||bSort==='-'+k?' on':''}" data-f="${k}" title="Ordenar y filtrar">${bSort===k?'▲':bSort==='-'+k?'▼':''}${bFil[k]&&bFil[k].size?'⧩':''}▾</button>`;
 const frow='';
- return {th:'<tr>'+c.map(x=>screen?`<th class="hc${off(x[0])}"><span class="sth"><label><input type="checkbox" data-c="${x[0]}" ${colOn[x[0]]?'checked':''}> ${x[1]}</label>${sb(x[0])}</span></th>`:`<th>${x[1]}</th>`).join('')+'</tr>'+frow,
+ return {th:'<tr>'+c.map(x=>screen?`<th class="hc${off(x[0])}" title="${colOn[x[0]]?'':'Columna oculta en el reporte impreso'}"><span class="sth"><span>${x[1]}</span>${sb(x[0])}</span></th>`:`<th>${x[1]}</th>`).join('')+'</tr>'+frow,
   tb:(screen?sortedRes().slice(0,LIM):sortedRes()).map(r=>`<tr class="${r.nf?'nf':''}">`+c.map(x=>`<td class="${cls(r,x[0])}${off(x[0])}">${cell(r,x[0])}</td>`).join('')+'</tr>').join('')};
 }
 const more=()=>{const n=sortedRes().length;if(n<=LIM)return '';const nc=BCOLS.filter(c=>c[0]!=='img'||$('bimg').checked).length;
@@ -1450,8 +1447,9 @@ function openFil(btn){const k=btn.dataset.f,set=bFil[k]||(bFil[k]=new Set());
  const cnt=new Map();result.forEach(r=>vals(r,k).forEach(v=>cnt.set(v,(cnt.get(v)||0)+1)));
  const L=[...cnt.keys()].sort((a,b)=>String(a).localeCompare(String(b),'es',{numeric:true}));
  const esc2=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
- fpop.innerHTML=`<div class="fso"><a data-o="asc"${bSort===k?' class="on"':''}>↑ Ordenar ascendente (A→Z, 0→9)</a><a data-o="desc"${bSort==='-'+k?' class="on"':''}>↓ Ordenar descendente (Z→A, 9→0)</a>${bSort===k||bSort==='-'+k?'<a data-o="none">✕ Quitar orden</a>':''}</div><input class="fsr" placeholder="Buscar valor…"><div class="msa"><a data-a="1">Marcar todos</a> · <a data-a="0">Desmarcar todos</a></div><div class="fls">${L.map(v=>`<label><input type="checkbox" value="${esc2(v)}" ${set.has(v)?'':'checked'}> ${esc2(v)} <small>(${cnt.get(v)})</small></label>`).join('')}</div>`;
+ fpop.innerHTML=`<label class="fcol"><input type="checkbox" id="fcolc" ${colOn[k]?'checked':''}> Mostrar columna en el reporte</label><div class="fso"><a data-o="asc"${bSort===k?' class="on"':''}>↑ Ordenar ascendente (A→Z, 0→9)</a><a data-o="desc"${bSort==='-'+k?' class="on"':''}>↓ Ordenar descendente (Z→A, 9→0)</a>${bSort===k||bSort==='-'+k?'<a data-o="none">✕ Quitar orden</a>':''}</div><input class="fsr" placeholder="Buscar valor…"><div class="msa"><a data-a="1">Marcar todos</a> · <a data-a="0">Desmarcar todos</a></div><div class="fls">${L.map(v=>`<label><input type="checkbox" value="${esc2(v)}" ${set.has(v)?'':'checked'}> ${esc2(v)} <small>(${cnt.get(v)})</small></label>`).join('')}</div>`;
  const r=btn.getBoundingClientRect();fpop.style.left=Math.min(r.left,innerWidth-280)+'px';fpop.style.top=(r.bottom+4)+'px';fpop.classList.remove('hidden');
+ $('fcolc').onchange=e=>{colOn[k]=e.target.checked;renderB()};
  fpop.querySelectorAll('[data-o]').forEach(a=>a.onclick=()=>{bSort=a.dataset.o==='asc'?k:a.dataset.o==='desc'?'-'+k:null;fpop.classList.add('hidden');renderB()});
  const apply=()=>{renderBody();const nb=$('bth').querySelector(`[data-f="${k}"]`);if(nb){const on=set.size||bSort===k||bSort==='-'+k;nb.classList.toggle('on',!!on);nb.textContent=(bSort===k?'▲':bSort==='-'+k?'▼':'')+(set.size?'⧩':'')+'▾'}};
  fpop.querySelectorAll('.fls input').forEach(c=>c.onchange=()=>{c.checked?set.delete(c.value):set.add(c.value);apply()});
@@ -1517,7 +1515,7 @@ function cardsHTML(){
    <div class="pr">${colOn.img?`<img src="${img}" onerror="this.style.visibility='hidden'">`:''}
     ${colOn.stk?`<div class="stk">Stock: <b>${r.stk}</b>${colOn.stknd&&+r.stknd?` <span class="nd">ND ${r.stknd}</span>`:''}</div>`:''}
     ${colOn.pvp?`<div class="pvp">${oferta&&colOn.pvpa?`<s>${eur(r.pvpa)}</s>`:''}${eur(r.pvp)}<small>€</small></div>`:''}</div>
-   <div class="pf">${[colOn.id?id10(r.id):'',colOn.sf?r.sf:''].filter(Boolean).join(' &nbsp;·&nbsp; ')}${colOn.ean?'<div class="bcw">'+ean13svg(r.ean)+'</div>':''}</div>
+   <div class="pf">${[colOn.id?id10(r.id):'',colOn.sec||colOn.fam?r.sf:''].filter(Boolean).join(' &nbsp;·&nbsp; ')}${colOn.ean?'<div class="bcw">'+ean13svg(r.ean)+'</div>':''}</div>
   </div>`}).join('')+'</div>').join('');
 }
 async function printRep(withImg){
@@ -1724,6 +1722,15 @@ const listCaps=async()=>{const m=(await kv('caps').catch(()=>null))||{};const L=
 window.BOT={listPres,getPres,listCaps,getCap:f=>getSurt(f),listSurts,getSurt,savedSurt,surtDir,photosFor,photoCache,photoURL,ean13svg,id10:id=>id?String(id).slice(-10).padStart(10,'0'):''};
 $('bprint').onclick=()=>{if(!result.length){$('beans').focus();return}printRep(false)};
 // exporta el listado (filtrado y ordenado) a Excel con las columnas marcadas
+{const bh=$('bhead');document.querySelector('header #htitle').parentElement.insertAdjacentElement('afterend',bh);
+ const vis=()=>{const on=$('app-bus').style.display!=='none';bh.style.display=on?'flex':'none';if(on)fitB()};
+ new MutationObserver(vis).observe($('app-bus'),{attributes:true,attributeFilter:['style']});vis();
+ $('beanb').onclick=()=>{$('beanm').classList.remove('hidden');setTimeout(()=>$('beans').focus(),50)};
+ $('beanc').onclick=()=>$('beanm').classList.add('hidden');$('beanm').onclick=e=>{if(e.target.id==='beanm')$('beanm').classList.add('hidden')};
+ $('bgo').addEventListener('click',()=>$('beanm').classList.add('hidden'));$('bclr').addEventListener('click',()=>$('beanm').classList.add('hidden'));
+ new MutationObserver(()=>{const t=$('binfo').textContent;$('bzone').title=t}).observe($('binfo'),{childList:true,subtree:true,characterData:true});
+ window.fitB=()=>{const w=document.querySelector('#app-bus .tw');if(!w)return;const t=w.getBoundingClientRect().top;if(t>0)w.style.maxHeight=(innerHeight-t-10)+'px'};
+ addEventListener('resize',()=>{if($('app-bus').style.display!=='none')fitB()});new MutationObserver(()=>setTimeout(fitB,30)).observe($('bres'),{attributes:true})}
 $('bpdfx').onclick=()=>{if(!result.length){$('beans').focus();return}if(!window.XLSX){alert('Sin conexión: no se pudo cargar el generador de Excel');return}
  const c=cols().filter(x=>x[0]!=='img'),rows=sortedRes(),num=['pmp','pvp','pvpa','pcb','stk','stknd','cc'];
  const val=(r,k)=>{if(r.nf)return k==='ean'?r.ean:k==='des'?'No encontrado en el surtido':'';
