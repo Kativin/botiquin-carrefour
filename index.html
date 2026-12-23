@@ -418,6 +418,11 @@ header #ixmenu .ixdoc{color:#dbeafe}header #ixmenu .ixzoom button{background:rgb
 #bhead .bcnt{font-size:12px;color:#dbeafe;white-space:nowrap}#bfclr{display:none!important}
 #app-bus{padding-top:8px!important}#app-bus .tw{max-height:calc(100vh - 110px)}#app-bus #bres{margin-top:0}
 .fpop .fcol{display:flex;align-items:center;gap:6px;padding:8px 12px;font-weight:700;border-bottom:1px solid var(--bd);cursor:pointer}
+#bhead{flex-wrap:nowrap!important;align-items:stretch!important;gap:8px!important}
+#bhead .zone,#bhead .bcz{flex-direction:column!important;justify-content:center!important;align-items:center!important;width:150px;max-width:150px!important;height:74px;padding:6px!important;gap:3px!important;text-align:center;box-sizing:border-box}
+#bhead .zone::before{font-size:13px}#bhead .zone .fn{max-width:136px!important;font-size:10.5px}#bhead .spick select{max-width:138px!important;width:138px;font-size:11px}
+#beanb{width:110px;height:74px;display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:2px;line-height:1.15;font-size:13px;padding:6px!important;border-radius:10px}#beanb span{font-size:22px}
+#bhead .bimgt,#bhead .bcnt{align-self:center}
 </style>
 </head>
 <body>
@@ -492,7 +497,7 @@ header #ixmenu .ixdoc{color:#dbeafe}header #ixmenu .ixzoom button{background:rgb
  <div id="basew" class="basew hidden"><div><b id="basewt">⚠ Falta seleccionar la carpeta del Botiquín</b><span id="basews">Elígela antes de empezar: ahí se guardan los surtidos y las fotos (T:\!RafaBazar\Botiquín Carrefour).</span></div><button class="btn" id="basewb">📁 Seleccionar carpeta</button></div>
  <div class="grid">
   <div class="tile" data-go="dif"><span class="ver">v2.3<span class="pop"><b>Novedades v2.3</b><i>Stock Teórico desde «Cantidad teórica» o «Buchmenge»</i><i>PDF: si no cabe en una página, negativos en una página y positivos en otra</i><i>Columnas renombradas: «Diferencia Unids.» y «Diferencia PVP»</i><i>PDF: columnas reajustadas, cada dato en una sola línea</i><i>EAN desde «Codi EAN/UPC» o «EAN/UPC-Code»</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg></div><b>Diferencias Inventario</b><small>Cruce de diferencias, surtido y capturas</small></div>
-  <div class="tile" data-go="bus"><span class="ver">v4.2<span class="pop"><b>Novedades v4.2</b><i>Surtido y capturas en la barra superior y botón BUSCAR EAN en ventana</i><i>Reporte a pantalla completa; Secc y Fam en columnas separadas</i><i>Mostrar/ocultar columna dentro del filtro ▾</i><i>Columna Proveedor (Descr. Proveedor)</i><i>Exportar el listado a Excel con las columnas marcadas</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M8.5 9v4M11 9v4M13.5 9v4"/></svg></div><b>Buscador v2</b><small>Búsqueda de EAN en el surtido</small></div>
+  <div class="tile" data-go="bus"><span class="ver">v4.3<span class="pop"><b>Novedades v4.3</b><i>Fam desde «Descripción Familia»; cajas de carga cuadradas</i><i>Surtido y capturas en la barra superior y botón BUSCAR EAN en ventana</i><i>Reporte a pantalla completa; Secc y Fam en columnas separadas</i><i>Mostrar/ocultar columna dentro del filtro ▾</i><i>Columna Proveedor (Descr. Proveedor)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M8.5 9v4M11 9v4M13.5 9v4"/></svg></div><b>Buscador v2</b><small>Búsqueda de EAN en el surtido</small></div>
   <div class="tile" data-go="out"><span class="ver">v3.2<span class="pop"><b>Novedades v3.2</b><i>Balizas: se imprimen desde un PDF, sin fecha, título ni dirección</i><i>Balizas: el destino es obligatorio y empieza vacío en cada envío nuevo</i><i>Balizas: se puede añadir la misma sección varias veces con distinta unidad</i><i>Balizas: secciones del sector con «Añadir sección»; extras solo de otros sectores; unidad 1/2 Box</i><i>Balizas: las secciones a 0 no salen en la impresión</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><b>Listado Outlet</b><small>Artículos outlet por centro con stock y ubicación</small></div>
   <div class="tile" data-go="map"><span class="ver">v2.9<span class="pop"><b>Novedades v2.9</b><i>Avisa si el script de Google no está actualizado para borrar</i><i>Reportes online configurados de serie en todos los dispositivos</i><i>Eliminar reportes del historial (también online)</i><i>Segundo método de conexión para ordenadores con cuenta de Google de empresa</i><i>Conexión con Google más compatible con iPhone (requiere actualizar el script)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 17h3v4h-3"/></svg></div><b>Reporte Mapeo</b><small>Captura QR de ubicaciones y reporte para chequear</small></div>
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
@@ -547,7 +552,7 @@ header #ixmenu .ixdoc{color:#dbeafe}header #ixmenu .ixzoom button{background:rgb
     <div class="pb"><i></i></div><div class="pt"></div>
     <input type="file" accept=".xlsx,.xls">
    </div><div class="zone bcz" id="bcap"><svg viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="1.6" style="margin:0 auto 6px"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v3h6V3M9 11h6M9 15h4"/></svg><b>Reporte de capturas (opcional)</b><div class="fn">Arrastra aquí o pulsa (nombre con "Inventario-") para ver la cantidad contada y el pasillo</div><div class="pb"><i></i></div><div class="pt"></div><input type="file" accept=".xlsx,.xls"></div>
-  <button class="btn" id="beanb">🔍 BUSCAR EAN</button>
+  <button class="btn" id="beanb"><span>🔍</span>BUSCAR EAN</button>
   <label class="bimgt" title="Mostrar imágenes en el reporte"><input type="checkbox" id="bimg"> 🖼</label>
   <span class="bcnt" id="bcnt"></span><span id="bfclr"></span><span id="binfo" hidden></span>
  </div>
@@ -1298,7 +1303,7 @@ function buildIndex(aoa){
   const sc=String(g(row,'codigo seccion')).trim();if(sc&&!secs.has(sc))secs.set(sc,String(g(row,'seccion')).trim());
   const k=ek(g(row,'ean'));if(!k)continue;
   if(!ix[k])ix[k]={
-   id:String(g(row,'id')).replace(/\D/g,''),ean:String(g(row,'ean')).replace(/\D/g,''),des:g(row,'descripcion articulo'),prov:String(g(row,'descr. proveedor')).trim(),
+   id:String(g(row,'id')).replace(/\D/g,''),ean:String(g(row,'ean')).replace(/\D/g,''),des:g(row,'descripcion articulo'),prov:String(g(row,'descr. proveedor')).trim(),famd:String(g(row,'descripcion familia')).trim(),
    sur:g(row,'car.planif.nec.'),sf:[g(row,'codigo seccion'),g(row,'codigo familia')].filter(x=>x!=='').join(' / '),
    promo:g(row,'clase condicion desc'),pmp:g(row,'pmp'),pvp:g(row,'pvp vigor'),pvpa:g(row,'pvp normal'),pcb:g(row,'pcb: unidades/caja'),
    stk:g(row,'stock disp'),stknd:g(row,'stock no disp'),ubis:[],fap:g(row,'fap')};
@@ -1394,7 +1399,7 @@ let ALL=false,LIM=300; // sin EAN escritos se muestra el surtido completo (en pa
 $('bgo').onclick=()=>{
  const codes=$('beans').value.split(/[\s,;]+/).map(s=>s.trim()).filter(Boolean);ALL=!codes.length;LIM=300;
  const src=ALL?Object.keys(index.ix):codes;
- result=src.map(c=>{const r=index.ix[ek(c)];const o=r?{...r}:{nf:true,ean:c};if(r){const q=String(r.sf||'').split(' / ');o.sec=q[0]||'';o.fam=q[1]||''}
+ result=src.map(c=>{const r=index.ix[ek(c)];const o=r?{...r}:{nf:true,ean:c};if(r){const q=String(r.sf||'').split(' / ');o.sec=q[0]||'';o.fam=r.famd||q[1]||''}
   const cp=CAP&&CAP.get(ek(c));if(cp){o.ccl=cp;o.cc=cp.reduce((a,x)=>a+x.cc,0);o.pas=cp.map(x=>x.pas).filter(Boolean)}else if(CAP){o.cc='';o.pas=[]}
   return o});
  $('bres').classList.remove('hidden');renderB();
