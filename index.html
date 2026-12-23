@@ -423,6 +423,10 @@ header #ixmenu .ixdoc{color:#dbeafe}header #ixmenu .ixzoom button{background:rgb
 #bhead .zone::before{font-size:13px}#bhead .zone .fn{max-width:136px!important;font-size:10.5px}#bhead .spick select{max-width:138px!important;width:138px;font-size:11px}
 #beanb{width:110px;height:74px;display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:2px;line-height:1.15;font-size:13px;padding:6px!important;border-radius:10px}#beanb span{font-size:22px}
 #bhead .bimgt,#bhead .bcnt{align-self:center}
+#bhead .zone.ok{background:#16a34a!important;border:1.5px solid #bbf7d0!important}#bhead .zone.ok .fn{color:#ecfdf5!important}
+#bimgl{font-size:12px!important;color:#fff;background:rgba(255,255,255,.14);padding:3px 8px;border-radius:7px;justify-content:center;gap:5px;cursor:pointer}
+#app-bus th{position:sticky}.crz{position:absolute;top:0;right:-3px;width:7px;height:100%;cursor:col-resize;z-index:3}.crz:hover,.crz.on{background:rgba(37,99,235,.45)}
+#app-bus td.cw{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -432,7 +436,7 @@ header #ixmenu .ixdoc{color:#dbeafe}header #ixmenu .ixzoom button{background:rgb
 <div><h1 id="htitle">Botiquín Todo en Uno Carrefour</h1><span id="hsub">Herramientas de tienda</span></div>
 <span id="hidapps" class="vis" style="margin-left:auto"><button class="hbtn hidb" data-go2="tkt" title="Creador Ticket" style="color:#fff"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 3h14v18l-2.3-1.5L14.3 21 12 19.5 9.7 21l-2.4-1.5L5 21z"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4"/></svg></button><button class="hbtn hidb" data-go2="hor" title="Horarios Sancho" style="color:#fff"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><circle cx="15.5" cy="15.5" r="3.2"/><path d="M15.5 14v1.6l1 .8"/></svg></button></span><button class="btn hb2" id="hsur">📦 Cargar surtidos</button><button class="btn hb2" id="hcap">📋 Cargar Capturas Inventarios</button>
 <button id="cfg" class="hbtn" title="Configuración" style="margin-left:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button><button id="lockb" class="hbtn" title="Desbloquear apps" style="margin-left:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path id="lockp" d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></button>
-<button class="btn hb3" id="bprint" style="margin-left:auto;display:none">🖨 Reporte PDF</button><button class="btn hb3" id="bprinti" style="display:none">🖼 Reporte con imágenes</button><button class="btn hb3" id="bpdfx" style="display:none;padding:6px 9px" title="Exportar a Excel"><svg width="22" height="22" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="3" fill="#1d6f42"/><rect x="12" y="5" width="8" height="14" rx="1" fill="#fff" opacity=".9"/><path d="M13.5 8h5M13.5 11h5M13.5 14h5M13.5 17h5" stroke="#1d6f42" stroke-width="1.2"/><path d="M5 8l5 8M10 8l-5 8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+<span id="bpw" style="margin-left:auto;display:flex;flex-direction:column;align-items:stretch;gap:4px"><button class="btn hb3" id="bprint" style="display:none">🖨 Reporte PDF</button><label class="bimgt" id="bimgl" style="display:none"><input type="checkbox" id="bimg"> Mostrar imágenes</label></span><button class="btn hb3" id="bprinti" style="display:none">🖼 Reporte con imágenes</button><button class="btn hb3" id="bpdfx" style="display:none;padding:6px 9px" title="Exportar a Excel"><svg width="22" height="22" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="3" fill="#1d6f42"/><rect x="12" y="5" width="8" height="14" rx="1" fill="#fff" opacity=".9"/><path d="M13.5 8h5M13.5 11h5M13.5 14h5M13.5 17h5" stroke="#1d6f42" stroke-width="1.2"/><path d="M5 8l5 8M10 8l-5 8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></button>
 <button class="btn" id="obal" style="margin-left:auto;display:none;background:#fff;color:#1e40af">🏷 Balizas Palets</button>
 <button class="btn" id="reload" style="margin-left:10px;display:none;background:#fff;color:#1e40af">📂 Cargar documentos</button>
 </header>
@@ -497,7 +501,7 @@ header #ixmenu .ixdoc{color:#dbeafe}header #ixmenu .ixzoom button{background:rgb
  <div id="basew" class="basew hidden"><div><b id="basewt">⚠ Falta seleccionar la carpeta del Botiquín</b><span id="basews">Elígela antes de empezar: ahí se guardan los surtidos y las fotos (T:\!RafaBazar\Botiquín Carrefour).</span></div><button class="btn" id="basewb">📁 Seleccionar carpeta</button></div>
  <div class="grid">
   <div class="tile" data-go="dif"><span class="ver">v2.3<span class="pop"><b>Novedades v2.3</b><i>Stock Teórico desde «Cantidad teórica» o «Buchmenge»</i><i>PDF: si no cabe en una página, negativos en una página y positivos en otra</i><i>Columnas renombradas: «Diferencia Unids.» y «Diferencia PVP»</i><i>PDF: columnas reajustadas, cada dato en una sola línea</i><i>EAN desde «Codi EAN/UPC» o «EAN/UPC-Code»</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg></div><b>Diferencias Inventario</b><small>Cruce de diferencias, surtido y capturas</small></div>
-  <div class="tile" data-go="bus"><span class="ver">v4.3<span class="pop"><b>Novedades v4.3</b><i>Fam desde «Descripción Familia»; cajas de carga cuadradas</i><i>Surtido y capturas en la barra superior y botón BUSCAR EAN en ventana</i><i>Reporte a pantalla completa; Secc y Fam en columnas separadas</i><i>Mostrar/ocultar columna dentro del filtro ▾</i><i>Columna Proveedor (Descr. Proveedor)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M8.5 9v4M11 9v4M13.5 9v4"/></svg></div><b>Buscador v2</b><small>Búsqueda de EAN en el surtido</small></div>
+  <div class="tile" data-go="bus"><span class="ver">v4.4<span class="pop"><b>Novedades v4.4</b><i>Ancho de columnas ajustable (doble clic en el borde para restaurar)</i><i>Cajas en verde cuando hay surtido o capturas cargados</i><i>Fam desde «Descripción Familia»; cajas de carga cuadradas</i><i>Surtido y capturas en la barra superior y botón BUSCAR EAN en ventana</i><i>Reporte a pantalla completa; Secc y Fam en columnas separadas</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M8.5 9v4M11 9v4M13.5 9v4"/></svg></div><b>Buscador v2</b><small>Búsqueda de EAN en el surtido</small></div>
   <div class="tile" data-go="out"><span class="ver">v3.2<span class="pop"><b>Novedades v3.2</b><i>Balizas: se imprimen desde un PDF, sin fecha, título ni dirección</i><i>Balizas: el destino es obligatorio y empieza vacío en cada envío nuevo</i><i>Balizas: se puede añadir la misma sección varias veces con distinta unidad</i><i>Balizas: secciones del sector con «Añadir sección»; extras solo de otros sectores; unidad 1/2 Box</i><i>Balizas: las secciones a 0 no salen en la impresión</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><b>Listado Outlet</b><small>Artículos outlet por centro con stock y ubicación</small></div>
   <div class="tile" data-go="map"><span class="ver">v2.9<span class="pop"><b>Novedades v2.9</b><i>Avisa si el script de Google no está actualizado para borrar</i><i>Reportes online configurados de serie en todos los dispositivos</i><i>Eliminar reportes del historial (también online)</i><i>Segundo método de conexión para ordenadores con cuenta de Google de empresa</i><i>Conexión con Google más compatible con iPhone (requiere actualizar el script)</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 17h3v4h-3"/></svg></div><b>Reporte Mapeo</b><small>Captura QR de ubicaciones y reporte para chequear</small></div>
   <div class="tile" data-go="cmp"><span class="ver">v1.4<span class="pop"><b>Novedades v1.4</b><i>Imagen centrada entre la designación y el stock</i><i>Imágenes más grandes en el reporte</i><i>Botón para ordenar en cada columna</i><i>Columnas «Stock Tienda 1» y «Stock Tienda 2»</i><i>Filtro múltiple por surtido</i></span></span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/><path d="M10 9h4M12 7l2 2-2 2M14 15h-4M12 13l-2 2 2 2"/></svg></div><b>Compara Surtido</b><small>Diferencias de surtido entre dos tiendas</small></div>
@@ -553,7 +557,7 @@ header #ixmenu .ixdoc{color:#dbeafe}header #ixmenu .ixzoom button{background:rgb
     <input type="file" accept=".xlsx,.xls">
    </div><div class="zone bcz" id="bcap"><svg viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="1.6" style="margin:0 auto 6px"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v3h6V3M9 11h6M9 15h4"/></svg><b>Reporte de capturas (opcional)</b><div class="fn">Arrastra aquí o pulsa (nombre con "Inventario-") para ver la cantidad contada y el pasillo</div><div class="pb"><i></i></div><div class="pt"></div><input type="file" accept=".xlsx,.xls"></div>
   <button class="btn" id="beanb"><span>🔍</span>BUSCAR EAN</button>
-  <label class="bimgt" title="Mostrar imágenes en el reporte"><input type="checkbox" id="bimg"> 🖼</label>
+  
   <span class="bcnt" id="bcnt"></span><span id="bfclr"></span><span id="binfo" hidden></span>
  </div>
  <div id="beanm" class="modal hidden"><div class="mbox" style="max-width:560px"><h3 style="margin:0 0 8px">🔍 Buscar EAN</h3>
@@ -1323,12 +1327,12 @@ const saveMeta=()=>{try{localStorage.setItem('bot_sur',JSON.stringify({date:inde
 
 try{surInfo(JSON.parse(localStorage.getItem('bot_sur')))}catch(x){surInfo(null)}
 // el último surtido queda guardado en el navegador: se puede buscar nada más abrir, sin reconectar la carpeta
-kv('index').then(async ix=>{if(ix&&ix.ix&&!index){index=ix;surInfo(index);$('bgo').disabled=false;$('bgo').click();return}
+kv('index').then(async ix=>{if(ix&&ix.ix&&!index){index=ix;surInfo(index);z.classList.add('ok');z.querySelector('.fn').textContent='✔ Surtido del '+ix.date;$('bgo').disabled=false;$('bgo').click();return}
  // si el navegador no lo tiene, se recupera la copia de la carpeta de ⚙ (sin pedir permiso al abrir)
  try{const f=await surtDir(false);if(!f||index)return;
   const file=await (await f.getFileHandle(COPY)).getFile();z.classList.add('loading');prog(20,'Abriendo surtido guardado…');
   const d=await runWorker(await file.arrayBuffer(),false,prog);index=buildIndex(d.aoa);saveMeta();prog(100,'Completado 100%');setTimeout(hideP,700);
-  surInfo(index,'<br>✔ Recuperado de la carpeta <b>'+f.name+'</b>');$('bgo').disabled=false;$('bgo').click()}catch(x){hideP()}finally{z.classList.remove('loading')}}).catch(()=>{});
+  surInfo(index,'<br>✔ Recuperado de la carpeta <b>'+f.name+'</b>');z.classList.add('ok');z.querySelector('.fn').textContent='✔ '+f.name;$('bgo').disabled=false;$('bgo').click()}catch(x){hideP()}finally{z.classList.remove('loading')}}).catch(()=>{});
 
 /* ---- zona de carga con barra de progreso ---- */
 const z=$('bzone'),inp=z.querySelector('input'),pb=z.querySelector('.pb'),fill=pb.querySelector('i'),pt=z.querySelector('.pt');
@@ -1430,13 +1434,15 @@ const sortedRes=()=>{const base=result.filter(passF);if(!bSort)return base;const
  const val=r=>k==='ubi'?(r.ubi||''):k==='id'||k==='ean'?String(r[k]||''):r[k];
  return [...base].sort((a,b)=>{if(a.nf!==b.nf)return a.nf?1:-1;const p=val(a),q=val(b);const np=parseFloat(String(p).replace(',','.')),nq=parseFloat(String(q).replace(',','.'));
   return(!isNaN(np)&&!isNaN(nq)&&!/[a-z]/i.test(p+q)?np-nq:String(p??'').localeCompare(String(q??''),'es',{numeric:true}))*d})};
+let colW={};try{colW=JSON.parse(localStorage.getItem('bus_colw')||'{}')}catch(x){}
+const wst=k=>colW[k]?`width:${colW[k]}px;min-width:${colW[k]}px;max-width:${colW[k]}px`:'';
 function tableHTML(screen){
  const c=screen?BCOLS.filter(c=>c[0]!=='img'||$('bimg').checked):cols();
  const off=k=>screen&&!colOn[k]?' off':'';
  const sb=k=>k==='img'?'':`<button class="bfb${(bFil[k]&&bFil[k].size)||bSort===k||bSort==='-'+k?' on':''}" data-f="${k}" title="Ordenar y filtrar">${bSort===k?'▲':bSort==='-'+k?'▼':''}${bFil[k]&&bFil[k].size?'⧩':''}▾</button>`;
 const frow='';
- return {th:'<tr>'+c.map(x=>screen?`<th class="hc${off(x[0])}" title="${colOn[x[0]]?'':'Columna oculta en el reporte impreso'}"><span class="sth"><span>${x[1]}</span>${sb(x[0])}</span></th>`:`<th>${x[1]}</th>`).join('')+'</tr>'+frow,
-  tb:(screen?sortedRes().slice(0,LIM):sortedRes()).map(r=>`<tr class="${r.nf?'nf':''}">`+c.map(x=>`<td class="${cls(r,x[0])}${off(x[0])}">${cell(r,x[0])}</td>`).join('')+'</tr>').join('')};
+ return {th:'<tr>'+c.map(x=>screen?`<th class="hc${off(x[0])}" data-k="${x[0]}" style="${wst(x[0])}" title="${colOn[x[0]]?'':'Columna oculta en el reporte impreso'}"><span class="sth"><span>${x[1]}</span>${sb(x[0])}</span><i class="crz"></i></th>`:`<th>${x[1]}</th>`).join('')+'</tr>'+frow,
+  tb:(screen?sortedRes().slice(0,LIM):sortedRes()).map(r=>`<tr class="${r.nf?'nf':''}">`+c.map(x=>screen&&colW[x[0]]?`<td class="${cls(r,x[0])}${off(x[0])} cw" style="${wst(x[0])}">${cell(r,x[0])}</td>`:`<td class="${cls(r,x[0])}${off(x[0])}">${cell(r,x[0])}</td>`).join('')+'</tr>').join('')};
 }
 const more=()=>{const n=sortedRes().length;if(n<=LIM)return '';const nc=BCOLS.filter(c=>c[0]!=='img'||$('bimg').checked).length;
  return `<tr class="bmore"><td colspan="${nc}" style="text-align:center;padding:12px;background:#f8fafc">Mostrando ${LIM} de ${n} artículos · usa los filtros ▾ o busca EAN arriba &nbsp;<button class="btn sec" id="bmorebtn" style="padding:5px 12px">Mostrar ${Math.min(300,n-LIM)} más</button></td></tr>`};
@@ -1463,6 +1469,10 @@ function openFil(btn){const k=btn.dataset.f,set=bFil[k]||(bFil[k]=new Set());
  fpop.querySelector('.fsr').focus()}
 function renderB(){const t=tableHTML(true);$('bth').innerHTML=t.th;$('btb').innerHTML=t.tb+more();bindMore();
  $('bth').querySelectorAll('.bfb').forEach(b=>b.onclick=e=>{e.preventDefault();e.stopPropagation();openFil(b)});
+ $('bth').querySelectorAll('.crz').forEach(h=>{h.onclick=e=>e.stopPropagation();h.ondblclick=e=>{e.stopPropagation();delete colW[h.parentElement.dataset.k];try{localStorage.setItem('bus_colw',JSON.stringify(colW))}catch(x){}renderB()};
+  h.onpointerdown=e=>{e.preventDefault();e.stopPropagation();const th=h.parentElement,k=th.dataset.k,x0=e.clientX,w0=th.getBoundingClientRect().width;h.classList.add('on');
+   const mv=m=>{const w=Math.max(30,Math.round(w0+m.clientX-x0));colW[k]=w;th.style.cssText=wst(k);const i=[...th.parentElement.children].indexOf(th);$('btb').querySelectorAll('tr').forEach(tr=>{const td=tr.children[i];if(td&&!td.colSpan||td&&td.colSpan===1){td.style.cssText=wst(k);td.classList.add('cw')}})};
+   const up=()=>{h.classList.remove('on');removeEventListener('pointermove',mv);removeEventListener('pointerup',up);try{localStorage.setItem('bus_colw',JSON.stringify(colW))}catch(x){}};addEventListener('pointermove',mv);addEventListener('pointerup',up)}});
  $('bth').querySelectorAll('input[data-c]').forEach(i=>i.onchange=()=>{colOn[i.dataset.c]=i.checked;renderB()});
  cntB()}
 
@@ -1728,7 +1738,7 @@ window.BOT={listPres,getPres,listCaps,getCap:f=>getSurt(f),listSurts,getSurt,sav
 $('bprint').onclick=()=>{if(!result.length){$('beans').focus();return}printRep(false)};
 // exporta el listado (filtrado y ordenado) a Excel con las columnas marcadas
 {const bh=$('bhead');document.querySelector('header #htitle').parentElement.insertAdjacentElement('afterend',bh);
- const vis=()=>{const on=$('app-bus').style.display!=='none';bh.style.display=on?'flex':'none';if(on)fitB()};
+ const vis=()=>{const on=$('app-bus').style.display!=='none';bh.style.display=on?'flex':'none';$('bimgl').style.display=on?'flex':'none';$('bpw').style.marginLeft=on?'auto':'0';if(on)fitB()};
  new MutationObserver(vis).observe($('app-bus'),{attributes:true,attributeFilter:['style']});vis();
  $('beanb').onclick=()=>{$('beanm').classList.remove('hidden');setTimeout(()=>$('beans').focus(),50)};
  $('beanc').onclick=()=>$('beanm').classList.add('hidden');$('beanm').onclick=e=>{if(e.target.id==='beanm')$('beanm').classList.add('hidden')};
