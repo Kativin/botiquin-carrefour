@@ -64,6 +64,12 @@ main{padding:18px 14px;max-width:1900px;margin:auto}
 .pb i{display:block;height:100%;width:0;background:linear-gradient(90deg,#2563eb,#60a5fa);border-radius:6px;transition:width .25s}
 .pb.busy i{background:repeating-linear-gradient(45deg,#2563eb 0 10px,#60a5fa 10px 20px);background-size:28px 28px;animation:mv .8s linear infinite}
 @keyframes mv{to{background-position:28px 0}}
+/* transición suave al abrir una app y al volver al inicio */
+@keyframes vin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes vhd{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
+.vin{animation:vin .32s cubic-bezier(.2,.7,.3,1)}
+#htitle.vhd{animation:vhd .32s ease-out}
+@media (prefers-reduced-motion:reduce){.vin,#htitle.vhd{animation:none}}
 .pt{display:none;font-size:12px;color:var(--pri);font-weight:600}
 .zone.loading{pointer-events:none;border-color:var(--pri)}
 .btn{background:var(--pri);color:#fff;border:0;border-radius:9px;padding:9px 16px;font-size:14px;cursor:pointer;font-weight:500}
@@ -867,7 +873,12 @@ const show=v=>{
  document.getElementById('bprint').style.display=document.getElementById('bprinti').style.display=document.getElementById('bpdfx').style.display=v==='bus'?'inline-block':'none';
  document.title=v==='menu'?TT.menu[0]:TT[v][0]+' · Botiquín';
  window.scrollTo(0,0);
+ anim(document.getElementById(v==='menu'?'menu':'app-'+v),'vin',v==='bus'?()=>window.fitB&&fitB():null);
+ anim(document.getElementById('htitle'),'vhd');
 };
+/* reinicia la animación; al terminar quita la clase para no afectar a las ventanas flotantes */
+const anim=(el,c,end)=>{if(!el)return;el.classList.remove(c);void el.offsetWidth;el.classList.add(c);
+ el.onanimationend=e=>{if(e.target!==el)return;el.classList.remove(c);end&&end()}};
 {const G=id=>document.getElementById(id);
 document.querySelectorAll('.tile.locked').forEach(t=>t.insertAdjacentHTML('beforeend','<div class="hidn"><span>🔒</span>App Oculta</div>'));
 const UNL=()=>document.body.classList.contains('unl');
